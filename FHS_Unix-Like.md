@@ -4,17 +4,20 @@
 
 <!-- toc -->
 
+- [Qué es el File Hierarchy Standard (FHS)](#que-es-el-file-hierarchy-standard-fhs)
 - [Estructura de Directorios](#estructura-de-directorios)
 - [Recursos Recomendados](#recursos-recomendados)
 - [Referencias](#referencias)
 
 <!-- tocstop -->
 
-- El **Filesystem Hierarchy Standard (FHS)**, o **Jerarquía Estándar del Sistema
-  de Archivos** es una referencia que define las convenciones usadas por los
-  sistemas Unix-like. Es popular entre las distribuciones de Linux. Es mantenido
-  por la **Linux Foundation**. La versión más reciente es la 3.0, lanzada el 03
-  de junio de 2015.
+## Qué es el File Hierarchy Standard (FHS)
+
+El **Filesystem Hierarchy Standard (FHS)**, o **Jerarquía Estándar del Sistema
+de Archivos** es una referencia que define las convenciones usadas por los
+sistemas Unix-like. Es popular entre las distribuciones de Linux. Es mantenido
+por la **Linux Foundation**. La versión más reciente es la 3.0, lanzada el 03 de
+junio de 2015.
 
 ## Estructura de Directorios
 

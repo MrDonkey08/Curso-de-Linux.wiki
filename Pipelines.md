@@ -4,6 +4,7 @@
 
 <!-- toc -->
 
+- [Qué son los Pipelines](#que-son-los-pipelines)
 - [Filtros](#filtros)
   - [El Comando `sort`](#el-comando-sort)
   - [El Comando `uniq`](#el-comando-uniq)
@@ -19,6 +20,8 @@
 - [Referencias](#referencias)
 
 <!-- tocstop -->
+
+## Qué son los Pipelines
 
 Los **pipelines** son una funcionalidad de los shells que permite enviar el
 _stdout_ de un comando como _stdin_ de otro comando. Esto se efectúa mediante el

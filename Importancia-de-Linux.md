@@ -4,11 +4,14 @@
 
 <!-- toc -->
 
+- [Áreas en la que Linux Destaca](#areas-en-la-que-linux-destaca)
 - [Por Qué Usar Linux (Ventajas)](#por-que-usar-linux-ventajas)
 - [Por Qué No Usar Linux (Desventajas)](#por-que-no-usar-linux-desventajas)
 - [Referencias](#referencias)
 
 <!-- tocstop -->
+
+## Áreas en la que Linux Destaca
 
 Linux es el **sistema operativo (SO)** más importante a nivel profesional,
 especialmente en áreas relacionadas con la computación, informática, sistemas y

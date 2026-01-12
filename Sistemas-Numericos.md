@@ -4,6 +4,7 @@
 
 <!-- toc -->
 
+- [Importancia de los Sistemas Numéricos](#importancia-de-los-sistemas-numericos)
 - [Qué es un Sistema Numérico](#que-es-un-sistema-numerico)
   - [Cómo Calcular el Valor Relativo de un Número](#como-calcular-el-valor-relativo-de-un-numero)
   - [Notación Matemática de los Sistemas Numéricos](#notacion-matematica-de-los-sistemas-numericos)
@@ -27,6 +28,8 @@
 - [Referencias](#referencias)
 
 <!-- tocstop -->
+
+## Importancia de los Sistemas Numéricos
 
 Si bien en Linux no es esencial aprender sobre los sistemas numéricos, considero
 importante aprender sobre ellos al momento de trabajar con archivos o texto,

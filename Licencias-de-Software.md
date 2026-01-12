@@ -4,6 +4,7 @@
 
 <!-- toc -->
 
+- [Qué es una Licencia de Software](#que-es-una-licencia-de-software)
 - [Software de Código Abierto y Libre (FOSS)](#software-de-codigo-abierto-y-libre-foss)
   - [Free Software Foundation (FSF)](#free-software-foundation-fsf)
     - [Licencias de la FSF](#licencias-de-la-fsf)
@@ -16,6 +17,8 @@
 - [Referencias](#referencias)
 
 <!-- tocstop -->
+
+## Qué es una Licencia de Software
 
 Una **licencia de software** es un contrato legal que establece los términos y
 condiciones bajo los cuales se permite el uso, copia, modificación y

@@ -4,6 +4,7 @@
 
 <!-- toc -->
 
+- [Qué es una Interfaz de Usuario](#que-es-una-interfaz-de-usuario)
 - [Tipos de Interfaces](#tipos-de-interfaces)
   - [Interfaz Gráfica de Usuario (GUI)](#interfaz-grafica-de-usuario-gui)
   - [Interfaz de Línea de Comandos (CLI)](#interfaz-de-linea-de-comandos-cli)
@@ -15,6 +16,8 @@
 - [Referencias](#referencias)
 
 <!-- tocstop -->
+
+## Qué es una Interfaz de Usuario
 
 En los sistemas operativos (SO), una **interfaz de usuario** es simplemente un
 conjunto de programas que permiten a un usuario interactuar y comunicarse con
