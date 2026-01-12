@@ -5,17 +5,17 @@
 <!-- toc -->
 
 - [Antecedentes de Linux](#antecedentes-de-linux)
-  * [Los Sistemas Mainframes](#los-sistemas-mainframes)
-    + [Interfaces en los Mainframes](#interfaces-en-los-mainframes)
+  - [Los Sistemas Mainframes](#los-sistemas-mainframes)
+    - [Interfaces en los Mainframes](#interfaces-en-los-mainframes)
       - [Teletipo (TTY)](#teletipo-tty)
       - [Terminal de Video (VT)](#terminal-de-video-vt)
-  * [El Sistema Operativo Multics](#el-sistema-operativo-multics)
-  * [El Proyecto Unix](#el-proyecto-unix)
-    + [Innovaciones de Unix](#innovaciones-de-unix)
+  - [El Sistema Operativo Multics](#el-sistema-operativo-multics)
+  - [El Proyecto Unix](#el-proyecto-unix)
+    - [Innovaciones de Unix](#innovaciones-de-unix)
 - [Orígenes de Linux](#origenes-de-linux)
-  * [El Proyecto GNU](#el-proyecto-gnu)
-  * [El Proyecto Linux](#el-proyecto-linux)
-  * [GNU/Linux](#gnulinux)
+  - [El Proyecto GNU](#el-proyecto-gnu)
+  - [El Proyecto Linux](#el-proyecto-linux)
+  - [GNU/Linux](#gnulinux)
 - [Referencias](#referencias)
 
 <!-- tocstop -->
@@ -52,12 +52,12 @@ de escribir. Los comandos se escribían en papel, se enviaban al mainframe, y el
 resultado se imprimía. Eran lentos, pero representaban la primera forma de
 interacción remota con una computadora.
 
-  <div align="center">
-    <img
-      src="./img/tty.webp"
-      alt="Teletipo"
-    >
-  </div>
+<div align="center">
+  <img
+    src="./img/tty.webp"
+    alt="Teletipo"
+  >
+</div>
 
 ##### Terminal de Video (VT)
 
@@ -66,12 +66,12 @@ imprimir la información en papel, la mostraba en una pantalla. Los comandos y
 las respuestas se visualizan directamente, y se ingresa texto mediante un
 teclado. Algunos modelos famosos fueron las **VT100** de DEC.
 
-  <div align="center">
-    <img
-      src="./img/vt.webp"
-      alt="Terminal de video VT100"
-    >
-  </div>
+<div align="center">
+  <img
+    src="./img/vt.webp"
+    alt="Terminal de video VT100"
+  >
+</div>
 
 ### El Sistema Operativo Multics
 
@@ -96,12 +96,12 @@ arquitecturas. Sin embargo, con la llegada del lenguaje de programación C y con
 el pasar del tiempo, **Ken Thompson** y **Dennis Ritchie** fueron capaz de
 desarrollar un UNIX portable.
 
-  <div align="center">
-    <img
-      src="./img/ken-thompson_dennis-ritchie.webp"
-      alt="Ken Thompson y Dennis Ritchie"
-    >
-  </div>
+<div align="center">
+  <img
+    src="./img/ken-thompson_dennis-ritchie.webp"
+    alt="Ken Thompson y Dennis Ritchie"
+  >
+</div>
 
 #### Innovaciones de Unix
 
