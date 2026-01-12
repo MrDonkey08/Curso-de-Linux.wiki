@@ -7,6 +7,9 @@
 - [Documentación de Comandos](#documentacion-de-comandos)
 - [Búsqueda de Comandos](#busqueda-de-comandos)
 - [Consulta de Comandos](#consulta-de-comandos)
+- [Recursos Recomendados](#recursos-recomendados)
+  - [Documentación de Comandos](#documentacion-de-comandos-1)
+  - [Más Tipo de Documentación](#mas-tipo-de-documentacion)
 - [Referencias](#referencias)
 
 <!-- tocstop -->
@@ -18,13 +21,22 @@ general proporcionan documentación que puede incluir información sobre su
 propósito, sintaxis, opciones, ejemplos y más. A continuación, se listan algunos
 comandos utilizados para consultar dicha documentación:
 
-| Comando                 | Descripción                                                                                                                                                  | Ejemplo                  |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------ |
-| `-h`<br>`--help`        | Muchos comandos proporcionan la opción `-h` o `--help`. Estas opciones muestran información básica de uso, incluyendo la sintaxis y las opciones disponibles | `cal -h`<br>`cal --help` |
-| `man comando`           | Muestra _man page_ del comando. Se busca en orden por sección: 1, 8, 6, 2, 3, 5, 7, 4, 9, 3p (este orden puede variar según el sistema)                      | `man ls`                 |
-| `man [sección] comando` | Muestra el _man page_ correspondiente a una sección específica. Útil cuando el mismo nombre existe en varias secciones                                       | `man 3 printf`           |
-| `info comando`          | Muestra la documentación en formato `info`. Suele ser más extensa y estructurada que las _man pages_                                                         | `info mkdir`             |
-| `help comando`          | Muestra ayuda sobre los comandos internos (_built-in_) de Bash. Es una utilidad propia del shell, no un ejecutable independiente                             | `help cd`                |
+| Comando                 | Descripción                                                                                                                                                                                       | Ejemplo                    |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- |
+| `-h`<br>`--help`        | Muchos comandos proporcionan la opción `-h` o `--help`. Estas opciones muestran información básica de uso, incluyendo la sintaxis y las opciones disponibles                                      | `cal -h`<br>`cal --help`   |
+| `man comando`           | Muestra el _man page_ del comando. Se busca en orden por sección: 1, 8, 6, 2, 3, 5, 7, 4, 9, 3p (este orden puede variar según el sistema)                                                        | `man ls`                   |
+| `man [sección] comando` | Muestra el _man page_ correspondiente a una sección específica. Útil cuando el mismo nombre existe en varias secciones                                                                            | `man 3 printf`             |
+| `info comando`          | Muestra el _info document_ del comando. Suele ser más extenso y estructurado que las _man pages_                                                                                                  | `info mkdir`               |
+| `help comando`          | Muestra ayuda sobre los comandos internos (_built-in_) de Bash. Es una utilidad propia del shell, no un ejecutable independiente                                                                  | `help cd`                  |
+| `run-help comando`      | Comando equivalente de `help`, pero para Zsh                                                                                                                                                      | `run-help cd`              |
+| `tldr comando`          | Muestra el _tldr-page_ del comando. Los _tldr-pages_ son _help pages_ mantenidos por la comunidad para herramientas CLI). Básicamente muestra una breve descripción y ejemplos de uso del comando | `tldr grep`<br>`tldr tldr` |
+
+> [!NOTE]
+>
+> El comando `tldr` no viene preinstalado. Puedes instalar
+> [tldr](https://github.com/tldr-pages/tldr) o
+> [tealdeer](https://tealdeer-rs.github.io/tealdeer/), la implementación de
+> **tldr** escrita en Rust (mucho más rápida y eficiente).
 
 ## Búsqueda de Comandos
 
@@ -55,6 +67,28 @@ está usando, o dónde se encuentra su ejecutable. Para eso existen:
 | `type comando`    | Indica el tipo del comando: si es interno (_built-in_), función, alias o ejecutable externo | `type ls`      |
 | `which comando`   | Muestra la ruta completa del ejecutable que se ejecutaría (según el `$PATH`)                | `which python` |
 | `whereis comando` | Muestra las ubicaciones del binario, el código fuente y las _man pages_ (si existen)        | `whereis ls`   |
+
+## Recursos Recomendados
+
+### Documentación de Comandos
+
+- [Manned.org](https://manned.org/) ― Colección de man pages de varias distros
+  de Linux, BSD, etc., y man pages correspondientes para varias versiones de los
+  programas (_package versions_)
+- [Linux.die.net](https://linux.die.net/man/) ― Man pages de Linux
+- [Tldr Pages](https://tldr.sh/)
+- [Arch Linux Wiki ― Man pages](https://wiki.archlinux.org/title/Man_page)
+- [Arch Linux Wiki - Info documents](https://wiki.archlinux.org/title/GNU#Texinfo)
+
+### Más Tipo de Documentación
+
+- [Die.net](https://linux.die.net/) ― Documentación de Linux
+- [Linux Docs](http://linuxdocs.org/) ― Documentación para entusiastas de Linux
+- [Linux Docs ― HOWTOs](http://linuxdocs.org/HOWTOs/) ― Documentación de cómo
+  hacer varias cosas en Linux
+- [Arch Linux Wiki](https://wiki.archlinux.org) ― Wiki con una extensa
+  documentación con soporte para varios idiomas. Puede ser útil incluso para
+  usuarios de otras distros
 
 ## Referencias
 
