@@ -1,0 +1,56 @@
+## Introducción a los Sistemas Operativos
+
+- [Sistemas Operativos](./Sistemas-Operativos)
+- [Interfaces en los Sistemas Operativos](./Interfaces-en-los-Sistemas-Operativos)
+
+## Introducción a Linux
+
+- [Historia de Linux](./Historia-de-Linux)
+- [Importancia de Linux](./Importancia-de-Linux)
+- [Distribuciones de Linux](./Distribuciones-de-Linux)
+- [Instalación de Linux](./Instalacion-de-Linux)
+
+## Licencias de Software
+
+- [Licencias de Software](./Licencias-de-Software)
+
+## Archivos y Directorios
+
+- [Introducción a los Archivos](./Introduccion-a-los-Archivos)
+- [Archivos de Texto Plano y Binarios](./Archivos-de-Texto-Plano-y-Binarios)
+- [Rutas Absolutas y Relativas](./Rutas-Absolutas-y-Relativas)
+
+## Introducción a la CLI
+
+- [Definición y Estructura de un Shell](./Definicion-y-Estructura-de-un-Shell)
+- [Los Diferentes Tipos de Shell](./Los-Diferentes-Tipos-de-Shell)
+- [Definición y Sintaxis de un Comando](./Definicion-y-Sintaxis-de-un-Comando)
+- [Variables, Alias, y Funciones](./Variables,-Alias-,y-Funciones)
+
+## Manipulación de Archivos y Directorios
+
+- [Comandos de Navegación y Gestión de Archivos](./Comandos-de-Navegacion-y-Gestion-de-Archivos)
+- [Wildcards](./Wildcards)
+
+## Documentación y Exploración de Comandos
+
+- [El Comando type y los Tipos de Comandos](./El-Comando-type-y-los-Tipos-de-Comandos)
+- [Man Pages](./Man-Pages)
+- [Documentación, Búsqueda, y Consulta de Comandos](./Documentacion,-Busqueda,-y-Consulta-de-Comandos)
+
+## Redirección
+
+- [Standard Input, Output, y Error](./Standard-Input-Output-y-Error)
+- [Redirección de Output](./Redireccion-de-Output)
+- [Pipelines](./Pipelines)
+
+## Herramientas Esenciales
+
+- [Package Management](./Package-Management)
+- [Compresión y Archivado de Archivos](./Compresion-y-Archivado-de-Archivos)
+- [Optimización y Conversion de Archivos](./Optimizacion-y-Conversion-de-Archivos)
+
+---
+
+- [Sistemas Numéricos](./Sistemas-Numericos)
+- [Jerarquía Estándar del Sistema de Archivos (FHS) - Unix-like](./FHS_Unix-Like)
