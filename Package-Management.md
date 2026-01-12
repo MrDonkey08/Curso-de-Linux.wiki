@@ -1,5 +1,32 @@
 # Package Management (Gestión de Paquetes)
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Qué es el Package Management](#que-es-el-package-management)
+- [Conceptos Básicos](#conceptos-basicos)
+  - [Dependencias de Software](#dependencias-de-software)
+    - [Tipos de Dependencias](#tipos-de-dependencias)
+  - [Paquetes](#paquetes)
+  - [Repositorios](#repositorios)
+- [Tipos de Package Managers (Gestores de Paquetes)](#tipos-de-package-managers-gestores-de-paquetes)
+  - [Package Managers de Bajo Nivel](#package-managers-de-bajo-nivel)
+  - [Package Managers de Alto Nivel](#package-managers-de-alto-nivel)
+- [Formatos de Paquetes](#formatos-de-paquetes)
+- [Operaciones Básicas](#operaciones-basicas)
+  - [Operaciones Básicas de Package Managers de Bajo Nivel](#operaciones-basicas-de-package-managers-de-bajo-nivel)
+  - [Operaciones Básicas de Package Managers de Alto Nivel](#operaciones-basicas-de-package-managers-de-alto-nivel)
+- [Ejemplos Prácticos de Uso de Package Managers](#ejemplos-practicos-de-uso-de-package-managers)
+  - [1. Instalar un Editor de Texto](#1-instalar-un-editor-de-texto)
+  - [2. Buscar Paquetes Relacionados con Desarrollo Web](#2-buscar-paquetes-relacionados-con-desarrollo-web)
+  - [3. Actualizar el Sistema Completo](#3-actualizar-el-sistema-completo)
+  - [Ejemplo 4: Instalar un Paquete Local](#ejemplo-4-instalar-un-paquete-local)
+- [Recursos Recomendados](#recursos-recomendados)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 ## Qué es el Package Management
 
 El **package management**, o **gestión de paquetes** es la tarea de instalar y

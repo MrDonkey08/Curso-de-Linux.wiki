@@ -1,5 +1,19 @@
 # Definición y Sintaxis de un Comando
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Qué es un Comando](#que-es-un-comando)
+- [Sintaxis de un Comando](#sintaxis-de-un-comando)
+  - [Nombre del Comando](#nombre-del-comando)
+  - [Opciones](#opciones)
+  - [Argumentos](#argumentos)
+- [Ejemplo de Comando con Argumentos y Opciones](#ejemplo-de-comando-con-argumentos-y-opciones)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 ## Qué es un Comando
 
 Un **comando** en una _instrucción_ que enviamos a través de la _terminal_ hacia

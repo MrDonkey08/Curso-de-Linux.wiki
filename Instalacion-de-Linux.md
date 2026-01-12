@@ -1,5 +1,23 @@
 # Tipos de Instalación de Linux
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Instalación Nativa (Bare Metal)](#instalacion-nativa-bare-metal)
+  - [Dual-Boot/Multi-Boot](#dual-bootmulti-boot)
+    - [Dual-Boot/Multi-Boot Layouts](#dual-bootmulti-boot-layouts)
+      - [UEFI/GPT](#uefigpt)
+      - [BIOS/MBR](#biosmbr)
+      - [BIOS/GPT](#biosgpt)
+- [Máquina Virtual (Virtualización)](#maquina-virtual-virtualizacion)
+  - [Hypervisor Tipo 1](#hypervisor-tipo-1)
+  - [Hypervisor Tipo 2](#hypervisor-tipo-2)
+- [Live USB/CD](#live-usbcd)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 ## Instalación Nativa (Bare Metal)
 
 La **instalación nativa (bare metal)** es aquella en la que el SO es instalado

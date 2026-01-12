@@ -1,5 +1,16 @@
 # Definición y Estructura de un Shell
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Qué es el Shell](#que-es-el-shell)
+- [Bash](#bash)
+  - [Prompt](#prompt)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 ## Qué es el Shell
 
 El **shell** es un programa que provee una interfaz de usuario que permite, a

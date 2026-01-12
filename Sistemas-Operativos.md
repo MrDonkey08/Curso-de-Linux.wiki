@@ -1,5 +1,20 @@
 # Sistemas Operativos
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Qué es un Sistema Operativo](#que-es-un-sistema-operativo)
+- [Tipos de Sistemas Operativos](#tipos-de-sistemas-operativos)
+- [Qué es un Kernel](#que-es-un-kernel)
+- [Tipos de Kernel](#tipos-de-kernel)
+  - [Monolítico](#monolitico)
+  - [Microkernel](#microkernel)
+  - [Kernel Híbrido](#kernel-hibrido)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 ## Qué es un Sistema Operativo
 
 Un **sistema operativo (SO)** es un conjunto de programas que actúan como

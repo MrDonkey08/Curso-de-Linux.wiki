@@ -1,5 +1,15 @@
 # File Hierarchy Standard (FHS) - Unix-Like
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Estructura de Directorios](#estructura-de-directorios)
+- [Recursos Recomendados](#recursos-recomendados)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 - El **Filesystem Hierarchy Standard (FHS)**, o **Jerarquía Estándar del Sistema
   de Archivos** es una referencia que define las convenciones usadas por los
   sistemas Unix-like. Es popular entre las distribuciones de Linux. Es mantenido

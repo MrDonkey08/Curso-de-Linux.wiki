@@ -1,5 +1,19 @@
 # Optimización y Conversión de Archivos
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Optimización de Archivos](#optimizacion-de-archivos)
+  - [Optimización sin Pérdida (_Lossless_)](#optimizacion-sin-perdida-_lossless_)
+    - [Comandos de Optimización sin Pérdida (_Lossless_)](#comandos-de-optimizacion-sin-perdida-_lossless_)
+  - [Optimización con Pérdida (_Lossy_)](#optimizacion-con-perdida-_lossy_)
+    - [Comandos de Optimización con Pérdida (_Lossy_)](#comandos-de-optimizacion-con-perdida-_lossy_)
+- [Conversión de Archivos](#conversion-de-archivos)
+  - [Comandos de Conversión de Archivos](#comandos-de-conversion-de-archivos)
+
+<!-- tocstop -->
+
 ## Optimización de Archivos
 
 La **optimización de archivos**, conocida también como **compresión de

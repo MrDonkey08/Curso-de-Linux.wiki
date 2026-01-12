@@ -1,5 +1,18 @@
 # Redirección de Output
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [File Descriptors](#file-descriptors)
+- [Redirección del _stdout_](#redireccion-del-_stdout_)
+- [Redirección del _stderr_](#redireccion-del-_stderr_)
+- [Redirección de _stdout_ y _stderr_](#redireccion-de-_stdout_-y-_stderr_)
+- [Descarte de _stdout_ y _stderr_](#descarte-de-_stdout_-y-_stderr_)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 ## File Descriptors
 
 Los **file descriptors** son números enteros que el sistema operativo utiliza

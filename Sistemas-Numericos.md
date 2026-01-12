@@ -1,5 +1,33 @@
 # Sistemas Numéricos
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Qué es un Sistema Numérico](#que-es-un-sistema-numerico)
+  - [Cómo Calcular el Valor Relativo de un Número](#como-calcular-el-valor-relativo-de-un-numero)
+  - [Notación Matemática de los Sistemas Numéricos](#notacion-matematica-de-los-sistemas-numericos)
+- [Sistema Decimal](#sistema-decimal)
+  - [Valor Relativo de un Dígito Decimal](#valor-relativo-de-un-digito-decimal)
+- [Sistema Binario](#sistema-binario)
+  - [Valor Relativo de un Dígito Binario](#valor-relativo-de-un-digito-binario)
+- [Sistema Octal](#sistema-octal)
+  - [Valor Relativo de un Dígito Octal](#valor-relativo-de-un-digito-octal)
+- [Sistema Hexadecimal](#sistema-hexadecimal)
+  - [Valor Relativo de un Dígito Hexadecimal](#valor-relativo-de-un-digito-hexadecimal)
+- [Notaciones de los Sistemas Numéricos en Informática](#notaciones-de-los-sistemas-numericos-en-informatica)
+  - [Notaciones Informáticas de un Número Decimal](#notaciones-informaticas-de-un-numero-decimal)
+  - [Notación Informática de un Número Binario](#notacion-informatica-de-un-numero-binario)
+    - [Más Notaciones Informáticas de un Número Binario](#mas-notaciones-informaticas-de-un-numero-binario)
+  - [Notación Informática de un Número Octal](#notacion-informatica-de-un-numero-octal)
+    - [Más Notaciones Informáticas de un Número Octal](#mas-notaciones-informaticas-de-un-numero-octal)
+  - [Notación Informática de un Número Hexadecimal](#notacion-informatica-de-un-numero-hexadecimal)
+    - [Más Notaciones Informáticas de un Número Hexadecimal](#mas-notaciones-informaticas-de-un-numero-hexadecimal)
+- [Recursos Recomendados](#recursos-recomendados)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 Si bien en Linux no es esencial aprender sobre los sistemas numéricos, considero
 importante aprender sobre ellos al momento de trabajar con archivos o texto,
 especialmente en programación.

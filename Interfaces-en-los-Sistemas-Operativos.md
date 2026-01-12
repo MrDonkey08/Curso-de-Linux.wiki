@@ -1,5 +1,21 @@
 # Interfaces de Usuario en los Sistemas Operativos
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Tipos de Interfaces](#tipos-de-interfaces)
+  - [Interfaz Gráfica de Usuario (GUI)](#interfaz-grafica-de-usuario-gui)
+  - [Interfaz de Línea de Comandos (CLI)](#interfaz-de-linea-de-comandos-cli)
+    - [Terminales](#terminales)
+      - [Terminales Físicas (Históricas)](#terminales-fisicas-historicas)
+        - [Teletipo (TTY)](#teletipo-tty)
+        - [Terminal de Video (VT)](#terminal-de-video-vt)
+      - [Terminales Modernas](#terminales-modernas)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 En los sistemas operativos (SO), una **interfaz de usuario** es simplemente un
 conjunto de programas que permiten a un usuario interactuar y comunicarse con
 una computadora.

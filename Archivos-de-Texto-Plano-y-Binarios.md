@@ -1,5 +1,34 @@
 # Archivos de Texto Plano y Binarios
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Archivos de Texto Plano](#archivos-de-texto-plano)
+  - [Ejemplos de Archivos de Texto Plano](#ejemplos-de-archivos-de-texto-plano)
+    - [Archivos de Configuración](#archivos-de-configuracion)
+    - [Código Fuente de Programas](#codigo-fuente-de-programas)
+    - [Archivos de Marcado de Texto](#archivos-de-marcado-de-texto)
+    - [Archivos con Datos Tabulares](#archivos-con-datos-tabulares)
+    - [Archivos de Texto sin Formato](#archivos-de-texto-sin-formato)
+- [Archivos Binarios](#archivos-binarios)
+  - [Ejemplos de Archivos Binarios](#ejemplos-de-archivos-binarios)
+    - [Instaladores](#instaladores)
+    - [Ejecutables](#ejecutables)
+    - [Gráficos](#graficos)
+    - [Audio](#audio)
+    - [Video](#video)
+    - [Formatos de Texto Enriquecido](#formatos-de-texto-enriquecido)
+    - [Documentos Portables](#documentos-portables)
+    - [Archivos Comprimidos](#archivos-comprimidos)
+    - [Archivos de Archivado](#archivos-de-archivado)
+    - [Archivos de Compresión y Archivado](#archivos-de-compresion-y-archivado)
+    - [Fuentes Tipográficas](#fuentes-tipograficas)
+- [Recursos Recomendados](#recursos-recomendados)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 ## Archivos de Texto Plano
 
 Un **archivo de texto plano** es aquel que al abrirlo en un editor de texto

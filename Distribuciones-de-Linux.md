@@ -1,5 +1,29 @@
 # Distribuciones de Linux
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Qué es una Distribución](#que-es-una-distribucion)
+- [Distribuciones de Linux Populares](#distribuciones-de-linux-populares)
+  - [Debian](#debian)
+  - [Ubuntu](#ubuntu)
+    - [Variantes de Ubuntu](#variantes-de-ubuntu)
+  - [Kali Linux](#kali-linux)
+  - [Red Hat](#red-hat)
+    - [Variantes de Red Hat](#variantes-de-red-hat)
+- [Tipos de Distribuciones](#tipos-de-distribuciones)
+  - [Distribuciones Fáciles](#distribuciones-faciles)
+  - [Distribuciones Avanzadas](#distribuciones-avanzadas)
+  - [Distribuciones Superligeras (<500 MB RAM)](#distribuciones-superligeras-500-mb-ram)
+  - [Distribuciones Ligeras (+1 Gb RAM)](#distribuciones-ligeras-1-gb-ram)
+  - [Distribuciones para la Ciberseguridad](#distribuciones-para-la-ciberseguridad)
+  - [Distribuciones para la Privacidad](#distribuciones-para-la-privacidad)
+  - [Distribuciones para el Gaming](#distribuciones-para-el-gaming)
+  - [Distribuciones Enterprise/Servidores](#distribuciones-enterpriseservidores)
+
+<!-- tocstop -->
+
 ## Qué es una Distribución
 
 Linux es una **familia de sistemas operativos** personalizables llamados

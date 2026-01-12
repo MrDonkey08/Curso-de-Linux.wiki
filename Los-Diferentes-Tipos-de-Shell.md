@@ -1,5 +1,19 @@
 # Los Diferentes Tipos de Shell
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Shells en Linux y Macos](#shells-en-linux-y-macos)
+  - [Predeterminadas](#predeterminadas)
+  - [Alternativas](#alternativas)
+- [Shells en Windows](#shells-en-windows)
+  - [Versiones de Powershell](#versiones-de-powershell)
+  - [Alternativas](#alternativas-1)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 ## Shells en Linux y Macos
 
 ### Predeterminadas

@@ -1,5 +1,25 @@
 # Historia de Linux
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Antecedentes de Linux](#antecedentes-de-linux)
+  - [Los Sistemas Mainframes](#los-sistemas-mainframes)
+    - [Interfaces en los Mainframes](#interfaces-en-los-mainframes)
+      - [Teletipo (TTY)](#teletipo-tty)
+      - [Terminal de Video (VT)](#terminal-de-video-vt)
+  - [El Sistema Operativo Multics](#el-sistema-operativo-multics)
+  - [El Proyecto Unix](#el-proyecto-unix)
+    - [Innovaciones de Unix](#innovaciones-de-unix)
+- [Orígenes de Linux](#origenes-de-linux)
+  - [El Proyecto GNU](#el-proyecto-gnu)
+  - [El Proyecto Linux](#el-proyecto-linux)
+  - [GNU/Linux](#gnulinux)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 ## Antecedentes de Linux
 
 ### Los Sistemas Mainframes

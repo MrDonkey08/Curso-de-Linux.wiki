@@ -1,5 +1,18 @@
 # Rutas Absolutas y Relativas
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Rutas Absolutas](#rutas-absolutas)
+  - [Ejemplos de Rutas Absolutas](#ejemplos-de-rutas-absolutas)
+  - [Ruta Usando `~` (Expansión del Home)](#ruta-usando--expansion-del-home)
+    - [Ejemplos de Rutas Usando `~`](#ejemplos-de-rutas-usando-)
+- [Rutas Relativas](#rutas-relativas)
+  - [Ejemplo de Rutas Relativas](#ejemplo-de-rutas-relativas)
+
+<!-- tocstop -->
+
 ## Rutas Absolutas
 
 En Linux y Unix, una **ruta absoluta** parte del directorio raíz `/` hacia el

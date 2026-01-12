@@ -1,5 +1,25 @@
 # Pipelines
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Filtros](#filtros)
+  - [El Comando `sort`](#el-comando-sort)
+  - [El Comando `uniq`](#el-comando-uniq)
+  - [El Comando `wc`](#el-comando-wc)
+  - [El Comando `grep`](#el-comando-grep)
+  - [El Comando `head`](#el-comando-head)
+  - [El Comando `tail`](#el-comando-tail)
+  - [El Comando `nl`](#el-comando-nl)
+  - [El Comando `cut`](#el-comando-cut)
+    - [Ejemplo 1: Filtrando por Delimitadores](#ejemplo-1-filtrando-por-delimitadores)
+    - [Ejemplo 2: Filtrando por Bytes/Caracteres](#ejemplo-2-filtrando-por-bytescaracteres)
+  - [El Comando `tee`](#el-comando-tee)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 Los **pipelines** son una funcionalidad de los shells que permite enviar el
 _stdout_ de un comando como _stdin_ de otro comando. Esto se efectúa mediante el
 operador pipe `|`:

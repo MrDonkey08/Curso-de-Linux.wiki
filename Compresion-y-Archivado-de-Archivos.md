@@ -1,5 +1,30 @@
 # Compresión y Archivado de Archivos
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Compresión de Archivos](#compresion-de-archivos)
+  - [Compresión con `gzip`](#compresion-con-gzip)
+  - [Compresión con `bzip2`](#compresion-con-bzip2)
+  - [Compresión con `xz`](#compresion-con-xz)
+  - [Más Útilidades de Compresión](#mas-utilidades-de-compresion)
+- [Archivado/Empaquetado de Archivos](#archivadoempaquetado-de-archivos)
+  - [Archivado con `tar`](#archivado-con-tar)
+  - [Opciones Adicionales de `tar`](#opciones-adicionales-de-tar)
+- [Archivado y Compresión](#archivado-y-compresion)
+  - [Archivado y Compresión con tar](#archivado-y-compresion-con-tar)
+    - [Opciones de Compresión](#opciones-de-compresion)
+  - [Archivado y Compresión con `zip`](#archivado-y-compresion-con-zip)
+  - [Archivado y Compresión con `7zip`](#archivado-y-compresion-con-7zip)
+  - [Archivado y Compresión con `rar`](#archivado-y-compresion-con-rar)
+- [Resumen](#resumen)
+  - [Comparación de Formatos de compresión](#comparacion-de-formatos-de-compresion)
+- [Conclusión](#conclusion)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 ## Compresión de Archivos
 
 La **compresión de archivos** consiste en convertir un archivo en uno más

@@ -1,5 +1,19 @@
 # Comandos de Navegación y Gestión de Archivos
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Navegación de Archivos](#navegacion-de-archivos)
+  - [Desplazamiento](#desplazamiento)
+  - [Listado de Archivos](#listado-de-archivos)
+  - [Visualización de Contenido de Archivos](#visualizacion-de-contenido-de-archivos)
+  - [Información sobre Archivos](#informacion-sobre-archivos)
+- [Manipulación de Archivos](#manipulacion-de-archivos)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 ## Navegación de Archivos
 
 ### Desplazamiento

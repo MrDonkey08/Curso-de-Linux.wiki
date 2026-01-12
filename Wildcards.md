@@ -1,5 +1,19 @@
 # Wildcards (Globbing Patterns)
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Qué son los Wildcards](#que-son-los-wildcards)
+- [Patrones Wildcard](#patrones-wildcard)
+- [Wildcards Estándar](#wildcards-estandar)
+- [Clases de Caracteres](#clases-de-caracteres)
+- [Clases POSIX Predefinidas](#clases-posix-predefinidas)
+- [Ejemplos Avanzados](#ejemplos-avanzados)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 ## Qué son los Wildcards
 
 Los **wildcards**, o **globbing patterns** son un conjunto de caracteres que

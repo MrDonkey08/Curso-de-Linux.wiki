@@ -1,5 +1,16 @@
 # Documentación, Búsqueda y Consulta de Comandos
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Documentación de Comandos](#documentacion-de-comandos)
+- [Búsqueda de Comandos](#busqueda-de-comandos)
+- [Consulta de Comandos](#consulta-de-comandos)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 ## Documentación de Comandos
 
 Los comandos desarrollados para sistemas Unix y Unix-like, como Linux, por lo

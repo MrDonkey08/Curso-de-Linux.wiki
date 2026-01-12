@@ -1,5 +1,15 @@
 # Importancia de Linux
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Por Qué Usar Linux (Ventajas)](#por-que-usar-linux-ventajas)
+- [Por Qué No Usar Linux (Desventajas)](#por-que-no-usar-linux-desventajas)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 Linux es el **sistema operativo (SO)** más importante a nivel profesional,
 especialmente en áreas relacionadas con la computación, informática, sistemas y
 a fin. Linux es esencial y de vital importancia en áreas tales como:

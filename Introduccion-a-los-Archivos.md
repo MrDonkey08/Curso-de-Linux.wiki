@@ -1,5 +1,17 @@
 # Introducción a los Archivos
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Tipos de Archivos](#tipos-de-archivos)
+- [Archivos Ocultos](#archivos-ocultos)
+- [Árbol de Sistemas de Archivos](#arbol-de-sistemas-de-archivos)
+- [Directorio Home](#directorio-home)
+  - [Estructura Básica del Directorio Home](#estructura-basica-del-directorio-home)
+
+<!-- tocstop -->
+
 ## Tipos de Archivos
 
 En SO's Unix y Unix-like, como Linux existen varios tipos de archivos, los más

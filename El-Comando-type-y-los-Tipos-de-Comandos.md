@@ -1,5 +1,19 @@
 # El Comando `type` y los Tipos de Comandos
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [El Comando `type`](#el-comando-type)
+- [Tipos de Comandos](#tipos-de-comandos)
+  - [Ejecutables](#ejecutables)
+  - [Funciones de Shell](#funciones-de-shell)
+  - [Alias](#alias)
+  - [Shell Builtin](#shell-builtin)
+- [Referencias](#referencias)
+
+<!-- tocstop -->
+
 ## El Comando `type`
 
 El comando `type` es un comando que, dado el nombre de un comando, devuelve

@@ -1,5 +1,41 @@
 # Variables, Alias y Funciones
 
+## Tabla de Contenidos
+
+<!-- toc -->
+
+- [Variables](#variables)
+  - [Operaciones Básicas de una Variable](#operaciones-basicas-de-una-variable)
+    - [Declaración de Variables](#declaracion-de-variables)
+    - [Uso de Variables](#uso-de-variables)
+    - [Eliminación de Variables](#eliminacion-de-variables)
+  - [Tipos de Variables](#tipos-de-variables)
+    - [Variables Locales](#variables-locales)
+      - [Declaración de Variables Locales](#declaracion-de-variables-locales)
+    - [Variables de Entorno](#variables-de-entorno)
+      - [Declaración de Variables de Entorno](#declaracion-de-variables-de-entorno)
+      - [Visualización de Variables de Entorno](#visualizacion-de-variables-de-entorno)
+- [Alias](#alias)
+  - [Declaración de un Alias](#declaracion-de-un-alias)
+  - [Ejecución de un Alias](#ejecucion-de-un-alias)
+  - [Visualización de Alias](#visualizacion-de-alias)
+  - [Eliminación de Alias](#eliminacion-de-alias)
+- [Funciones](#funciones)
+  - [Operaciones básicas de una función](#operaciones-basicas-de-una-funcion)
+    - [Declaración de Funciones](#declaracion-de-funciones)
+    - [Ejecución de Funciones](#ejecucion-de-funciones)
+    - [Visualización de Funciones](#visualizacion-de-funciones)
+    - [Eliminación de Funciones](#eliminacion-de-funciones)
+  - [Tipos de Funciones](#tipos-de-funciones)
+    - [Funciones Sin parámetros](#funciones-sin-parametros)
+      - [Declaración de una función Sin parámetros](#declaracion-de-una-funcion-sin-parametros)
+    - [Funciones con parámetros](#funciones-con-parametros)
+      - [Declaración de una función con parámetros](#declaracion-de-una-funcion-con-parametros)
+      - [Ejecución de una función con parámetros](#ejecucion-de-una-funcion-con-parametros)
+- [Variables, Alias y Funciones Persistentes](#variables-alias-y-funciones-persistentes)
+
+<!-- tocstop -->
+
 ## Variables
 
 Una **variable** en un shell es una funcionalidad que permite al usuario guardar
