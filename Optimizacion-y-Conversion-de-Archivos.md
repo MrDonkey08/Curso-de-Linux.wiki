@@ -44,11 +44,11 @@ Este tipo de optimización se utiliza en:
 
 #### Comandos de Optimización sin Pérdida (_Lossless_)
 
-| Comando                       | Descripción                                                                 | Ejemplo                         |
-| ----------------------------- | --------------------------------------------------------------------------- | ------------------------------- |
-| `oxipng -o 4 archivo.png`     | Optimiza imágenes PNG eliminando metadatos y aplicando compresión eficiente | `oxipng -o 4 imagen.png`        |
-| `exiftool -all= archivo`      | Elimina todos los metadatos de un archivo (útil para imágenes, PDFs, etc.)  | `exiftool -all= foto.jpg`       |
-| `pdfcpu optimize archivo.pdf` | Optimiza un PDF reduciendo estructura y eliminando redundancia              | `pdfcpu optimize documento.pdf` |
+| Comando                         | Descripción                                                                 | Ejemplo                         |
+| ------------------------------- | --------------------------------------------------------------------------- | ------------------------------- |
+| **oxipng** _-o_ 4 archivo.png   | Optimiza imágenes PNG eliminando metadatos y aplicando compresión eficiente | `oxipng -o 4 imagen.png`        |
+| **exiftool** _-all_= archivo    | Elimina todos los metadatos de un archivo (útil para imágenes, PDFs, etc.)  | `exiftool -all= foto.jpg`       |
+| **pdfcpu optimize** archivo.pdf | Optimiza un PDF reduciendo estructura y eliminando redundancia              | `pdfcpu optimize documento.pdf` |
 
 ### Optimización con Pérdida (_Lossy_)
 
@@ -62,12 +62,12 @@ final.
 
 #### Comandos de Optimización con Pérdida (_Lossy_)
 
-| Comando                                             | Descripción                                                                               | Ejemplo                                        |
-| --------------------------------------------------- | ----------------------------------------------------------------------------------------- | ---------------------------------------------- |
-| `ffmpeg -i entrada.mp4 -b:v 1000k salida.mp4`       | Reduce el bitrate de un video para disminuir su tamaño                                    | `ffmpeg -i video.mp4 -b:v 1000k video_out.mp4` |
-| `magick convert entrada.jpg -quality 70 salida.jpg` | Reduce la calidad de una imagen JPEG (requiere ImageMagick)                               | `convert foto.jpg -quality 70 foto_opt.jpg`    |
-| `jpegoptim --max=80 imagen.jpg`                     | Comprime una imagen JPEG ajustando la calidad máxima                                      | `jpegoptim --max=80 imagen.jpg`                |
-| `pngquant archivo.png`                              | Convierte una imagen PNG a 256 colores, reduciendo tamaño con pérdida de fidelidad visual | `pngquant imagen.png`                          |
+| Comando                                                 | Descripción                                                                               | Ejemplo                                        |
+| ------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| **ffmpeg** _-i_ entrada.mp4 _-b:v_ 1000k salida.mp4     | Reduce el bitrate de un video para disminuir su tamaño                                    | `ffmpeg -i video.mp4 -b:v 1000k video_out.mp4` |
+| **magick convert** entrada.jpg _-quality_ 70 salida.jpg | Reduce la calidad de una imagen JPEG (requiere ImageMagick)                               | `convert foto.jpg -quality 70 foto_opt.jpg`    |
+| **jpegoptim** _-\-max_=80 imagen.jpg`                   | Comprime una imagen JPEG ajustando la calidad máxima                                      | `jpegoptim --max=80 imagen.jpg`                |
+| **pngquant** archivo.png                                | Convierte una imagen PNG a 256 colores, reduciendo tamaño con pérdida de fidelidad visual | `pngquant imagen.png`                          |
 
 ## Conversión de Archivos
 
@@ -87,8 +87,8 @@ otro, por ejemplo:
 
 ### Comandos de Conversión de Archivos
 
-| Comando                            | Descripción                                                                                                 | Ejemplo                             |
-| ---------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------- |
-| `magick entrada salida`            | Convierte el formato de una imagen a otro (requiere instalar ImageMagick)                                   | `magick entrada.png salida.jpg`     |
-| `ffmpeg -i entrada salida`         | Conversión universal de archivos multimedia (e.g., audio, video). También puede cortar, escalar, unir, etc. | `ffmpeg -i entrada.mp4 salida.mp3`  |
-| `pandoc entrada.md -o salida.docx` | Convertidor de texto universal. Convierte entre formatos como Markdown, HTML, LaTeX, Word, PDF, etc.        | `pandoc archivo.md -o archivo.docx` |
+| Comando                                | Descripción                                                                                                 | Ejemplo                             |
+| -------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------- |
+| **magick** entrada salida              | Convierte el formato de una imagen a otro (requiere instalar ImageMagick)                                   | `magick entrada.png salida.jpg`     |
+| **ffmpeg** _-i_ entrada salida         | Conversión universal de archivos multimedia (e.g., audio, video). También puede cortar, escalar, unir, etc. | `ffmpeg -i entrada.mp4 salida.mp3`  |
+| **pandoc** entrada.md _-o_ salida.docx | Convertidor de texto universal. Convierte entre formatos como Markdown, HTML, LaTeX, Word, PDF, etc.        | `pandoc archivo.md -o archivo.docx` |

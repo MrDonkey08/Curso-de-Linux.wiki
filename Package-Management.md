@@ -144,19 +144,19 @@ con las operaciones básicas de cada uno de los _package managers_ más comunes:
 
 ### Operaciones Básicas de Package Managers de Bajo Nivel
 
-| Acción                                                           | dpkg                   | rpm                              |
-| ---------------------------------------------------------------- | ---------------------- | -------------------------------- |
-| Instalar un paquete                                              | `dpkg -i pkg.deb`      | `rpm -i pkg.rpm`                 |
-| Desinstalar un paquete                                           | `dpkg -r pkg`          | `rpm -e pkg`                     |
-| Actualizar un paquete                                            | `dpkg -i pkg.deb`      | `rpm -U pkg.rpm`                 |
-| Listar paquetes instalados                                       | `dpkg -l pattern`      | `rpm -qa pattern`                |
-| Listar el contenido de un paquete local                          | `dpkg -c pkg.deb`      | `rpm -qpl pkg.rpm`               |
-| Listar el contenido del paquete instalado                        | `dpkg -L pkg`          | `rpm -ql pkg`                    |
-| Verificar integridad de paquetes                                 | `dpkg -V pkg`          | `rpm -V pkg`                     |
-| Extraer archivos sin instalar                                    | `dpkg -x pkg.deb dir/` | `rpm2cpio pkg.rpm \| cpio -idmv` |
-| Mostrar información de un paquete                                | `dpkg -I pkg.deb`      | `rpm -qip pkg.rpm`               |
-| Purgar un paquete removido o instalado, incluyendo configuración | `dpkg -P pkg`          | N/A                              |
-| Instalar un nuevo paquete y asumir _yes_ a todas las preguntas   | `dpkg -i --force-all`  | `rpm -i --force`                 |
+| Acción                                                           | dpkg                       | rpm                                      |
+| ---------------------------------------------------------------- | -------------------------- | ---------------------------------------- |
+| Instalar un paquete                                              | **dpkg** _-i_ pkg.deb      | **rpm** _-i_ pkg.rpm                     |
+| Desinstalar un paquete                                           | **dpkg** _-r_ pkg          | **rpm** _-e_ pkg                         |
+| Actualizar un paquete                                            | **dpkg** _-i_ pkg.deb      | **rpm** _-U_ pkg.rpm                     |
+| Listar paquetes instalados                                       | **dpkg** _-l_ pattern      | **rpm** _-qa_ pattern                    |
+| Listar el contenido de un paquete local                          | **dpkg** _-c_ pkg.deb      | **rpm** _-qpl_ pkg.rpm                   |
+| Listar el contenido del paquete instalado                        | **dpkg** _-L_ pkg          | **rpm** _-ql_ pkg                        |
+| Verificar integridad de paquetes                                 | **dpkg** _-V_ pkg          | **rpm** _-V_ pkg                         |
+| Extraer archivos sin instalar                                    | **dpkg** _-x_ pkg.deb dir/ | **rpm2cpio** pkg.rpm \| **cpio** _-idmv_ |
+| Mostrar información de un paquete                                | **dpkg** _-I_ pkg.deb      | **rpm** _-qip_ pkg.rpm                   |
+| Purgar un paquete removido o instalado, incluyendo configuración | **dpkg** _-P_ pkg          | N/A                                      |
+| Instalar un nuevo paquete y asumir _yes_ a todas las preguntas   | **dpkg** _-i --force-all_  | **rpm** _-i --force_                     |
 
 ### Operaciones Básicas de Package Managers de Alto Nivel
 
@@ -171,23 +171,23 @@ con las operaciones básicas de cada uno de los _package managers_ más comunes:
 > - Salida con colores y barras de progreso
 > - Combinación de funcionalidades de `apt-get` y `apt-cache`
 
-| Acción                                                         | APT                                                                | dnf                                          | yum                  | Pacman                                                                                    |
-| -------------------------------------------------------------- | ------------------------------------------------------------------ | -------------------------------------------- | -------------------- | ----------------------------------------------------------------------------------------- |
-| Buscar un paquete                                              | `apt search pkg`                                                   | `dnf search pkg`                             | `yum search pkg`     | `pacman -Ss pkg`                                                                          |
-| Instalar un paquete                                            | `apt install pkg`                                                  | `dnf install pkg`                            | `yum install pkg`    | `pacman -S pkg`                                                                           |
-| Desinstalar un paquete                                         | `apt remove pkg`                                                   | `dnf remove pkg`                             | `yum remove pkg`     | `pacman -R pkg`                                                                           |
-| Actualizar un paquete                                          | `apt install --only-upgrade pkg`                                   | `dnf upgrade pkg`                            | `yum update pkg`     | `pacman -S pkg`                                                                           |
-| Actualizar la base de datos del software                       | `apt update`                                                       | `dnf makecache`                              | `yum makecache`      | `pacman -Sy`                                                                              |
-| Actualizar todos los paquetes                                  | `apt upgrade`                                                      | `dnf upgrade`                                | `yum update`         | `pacman -Syu`                                                                             |
-| Mostrar los paquetes instalados                                | `apt list --installed`                                             | `dnf list --installed`                       | `yum list installed` | `pacman -Q`                                                                               |
-| Mostrar los paquetes actualizables                             | `apt list --upgradable`                                            | `dnf check-update`                           | `yum check-update`   | `pacman -Qu`                                                                              |
-| Mostrar detalles sobre un paquete                              | `apt show pkg`                                                     | `dnf info pkg`                               | `yum info pkg`       | `pacman -Si pkg` (repo)<br>`pacman -Qi pkg` (instalado)                                   |
-| Remover paquetes y sus dependencias                            | `apt autoremove pkg`                                               | `dnf remove pkg`                             | `yum remove pkg`     | `pacman -Rs pkg`                                                                          |
-| Remover paquetes y sus archivos de configuración               | `apt purge pkg`                                                    | N/A                                          | N/A                  | `pacman -Rn pkg`                                                                          |
-| Remover paquetes, dependencias y sus archivos de configuración | `apt autoremove --purge pkg`                                       | N/A                                          | N/A                  | `pacman -Rns pkg`                                                                         |
-| Remover dependencias que ya no son necesarias (_orphaned_)     | `apt autoremove`                                                   | `dnf autoremove`                             | `yum autoremove`     | `pacman -Qdtq \| pacman -Rs -`<br>(`-Qdttq` para remover también dependencias opcionales) |
-| Limpiar todos los cachés locales                               | `apt autoclean` (remueve solo información obsoleta)<br>`apt clean` | `dnf clean all`                              | `yum clean all`      | `pacman -Sc`<br>`pacman -Scc`                                                             |
-| Alternar confirmaciones manuales                               | `apt --yes`                                                        | `dnf --assumeyes` (`-y`)<br>`dnf --assumeno` | `yum -y`             | `pacman --confirm`<br>`pacman --noconfirm`                                                |
+| Acción                                                         | APT                                                                    | dnf                                                      | yum                    | Pacman                                                                                             |
+| -------------------------------------------------------------- | ---------------------------------------------------------------------- | -------------------------------------------------------- | ---------------------- | -------------------------------------------------------------------------------------------------- |
+| Buscar un paquete                                              | **apt search** pkg                                                     | **dnf search** pkg                                       | **yum search** pkg     | **pacman** _-Ss_ pkg                                                                               |
+| Instalar un paquete                                            | **apt install** pkg                                                    | **dnf install** pkg                                      | **yum install** pkg    | **pacman** _-S_ pkg                                                                                |
+| Desinstalar un paquete                                         | **apt remove pkg**                                                     | **dnf remove** pkg                                       | **yum remove** pkg     | **pacman** _-R_ pkg                                                                                |
+| Actualizar un paquete                                          | **apt install** _-\-only-upgrade_ pkg                                  | **dnf upgrade** pkg                                      | **yum update** pkg     | **pacman** _-S_ pkg                                                                                |
+| Actualizar la base de datos del software                       | **apt update**                                                         | **dnf makecache**                                        | **yum makecache**      | **pacman** _-Sy_                                                                                   |
+| Actualizar todos los paquetes                                  | **apt upgrade**                                                        | **dnf upgrade**                                          | **yum update**         | **pacman** _-Syu_                                                                                  |
+| Mostrar los paquetes instalados                                | **apt list** _-\-installed_                                            | **dnf list** _-\-installed_                              | **yum list** installed | **pacman** _-Q_                                                                                    |
+| Mostrar los paquetes actualizables                             | **apt list** _-\-upgradable_                                           | **dnf check-update**                                     | **yum check**-update   | **pacman** _-Qu_                                                                                   |
+| Mostrar detalles sobre un paquete                              | **apt show** pkg                                                       | **dnf info** pkg                                         | **yum info** pkg       | **pacman** _-Si_ pkg (repo)<br>**pacman** _-Qi_ pkg (instalado)                                    |
+| Remover paquetes y sus dependencias                            | **apt autoremove** pkg                                                 | **dnf remove** pkg                                       | **yum remove** pkg     | **pacman** _-Rs_ pkg                                                                               |
+| Remover paquetes y sus archivos de configuración               | **apt purge** pkg                                                      | N/A                                                      | N/A                    | **pacman**-Rn pkg                                                                                  |
+| Remover paquetes, dependencias y sus archivos de configuración | **apt autoremove** _-\-purge_ pkg                                      | N/A                                                      | N/A                    | **pacman**-Rns pkg                                                                                 |
+| Remover dependencias que ya no son necesarias (_orphaned_)     | **apt autoremove**                                                     | **dnf autoremove**                                       | **yum autoremove**     | **pacman** _-Qdtq_ \| **pacman** _-Rs_ <br>(`-Qdttq` para remover también dependencias opcionales) |
+| Limpiar todos los cachés locales                               | **apt autoclean** (remueve solo información obsoleta)<br>**apt clean** | **dnf clean all**                                        | **yum clean all**      | **pacman**-Sc<br>**pacman** _-Scc_                                                                 |
+| Alternar confirmaciones manuales                               | **apt** _-\-yes_                                                       | **dnf** _\[-y \| --assumeyes\]_<br>**dnf** _-\-assumeno_ | **yum** _-y_           | **pacman** _-\-confirm_<br>**pacman** _-\-noconfirm_                                               |
 
 ## Ejemplos Prácticos de Uso de Package Managers
 
