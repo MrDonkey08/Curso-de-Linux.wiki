@@ -7,6 +7,8 @@
 - [Documentación de Comandos](#documentacion-de-comandos)
 - [Búsqueda de Comandos](#busqueda-de-comandos)
 - [Consulta de Comandos](#consulta-de-comandos)
+- [Documentación Adicional del Sistema](#documentacion-adicional-del-sistema)
+  - [Directorios Comunes de Documentación](#directorios-comunes-de-documentacion)
 - [Recursos Recomendados](#recursos-recomendados)
   - [Documentación de Comandos](#documentacion-de-comandos-1)
   - [Más Tipo de Documentación](#mas-tipo-de-documentacion)
@@ -67,6 +69,30 @@ está usando, o dónde se encuentra su ejecutable. Para eso existen:
 | **type** comando    | Indica el tipo del comando: si es interno (_built-in_), función, alias o ejecutable externo | `type ls`      |
 | **which** comando   | Muestra la ruta completa del ejecutable que se ejecutaría (según el `$PATH`)                | `which python` |
 | **whereis** comando | Muestra las ubicaciones del binario, el código fuente y las _man pages_ (si existen)        | `whereis ls`   |
+
+## Documentación Adicional del Sistema
+
+En la mayoría de los sistemas Unix y Unix-like, como Linux, podemos encontrar
+documentación adicional en los directorios `/usr/share/doc` y `/usr/doc`. Esta
+documentación, por lo general, incluye archivos README (e.g., `README.md`,
+`README`, `readme.txt`), archivos de changelog que documentan cambios entre
+versiones, ejemplos de configuración, guías de uso específicas del paquete,
+archivos de licencia y, en algunos casos, documentación completa en formatos
+HTML o PDF.
+
+Toda esta documentación es típicamente usada por administradores de sistemas
+para aprender cómo configurar servicios de software complejo. Sin embargo,
+algunas veces los usuarios comunes pueden encontrar documentación útil.
+
+### Directorios Comunes de Documentación
+
+| Directorio              | Descripción                                                                                                     |
+| ----------------------- | --------------------------------------------------------------------------------------------------------------- |
+| `/usr/share/doc/`       | Ubicación estándar en sistemas modernos (FHS). Contiene documentación de paquetes instalados                    |
+| `/usr/doc/`             | Directorio legacy usado en sistemas antiguos. Algunos sistemas mantienen enlaces simbólicos a `/usr/share/doc/` |
+| `/usr/share/man/`       | Man pages organizadas por sección                                                                               |
+| `/usr/share/info/`      | Documentación en formato Info                                                                                   |
+| `/usr/local/share/doc/` | Documentación de software instalado localmente (no por el gestor de paquetes)                                   |
 
 ## Recursos Recomendados
 
