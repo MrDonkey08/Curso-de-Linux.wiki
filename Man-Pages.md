@@ -23,9 +23,9 @@
 
 ## Qué es un Man Page
 
-Los **manual pages** o simplemente **man pages** ― introducidos por UNIX ― son
-manuales de comandos. Estos _man pages_ son usados para describir las
-funcionalidades de un comando. Proveen una descripción básica de un comando, su
+Los **manual pages** o simplemente **man pages** ―introducidos por UNIX ― son
+manuales de comandos. Estos _man pages_ son usados para describir la
+funcionalidad de un comando. Proveen una descripción básica de un comando, su
 propósito, detalles, opciones disponibles, etc.
 
 > [!NOTE]
@@ -234,5 +234,5 @@ la tabla siguiente:
 - Shotts, W. (2019). Working With Commands. _The Linux Command Line_ (2nd ed.,
   pp. 39-48). No Starch Press.
 
-- NetDevGroup (s.f.). _6.2.4 Man Pages Categorized by Sections_.
+- NetDevGroup (s.f.). _Getting Help_.
   <https://portal.netdevgroup.com/learn/fb477d77-7adb-4d85-8db3-72f500f60315/eng5GheM93/?xid=eyJpZCI6Imx0aTFwMy1sYXVuY2gtZjhiZDFmNTgtNzM4NS00ZmJjLTk2YTgtODc0NmEwMDY3YmVlIiwiY29udGV4dF9pZCI6ImZiNDc3ZDc3LTdhZGItNGQ4NS04ZGIzLTcyZjUwMGY2MDMxNSIsInJvbGUiOiJTIiwidXNlcl9pZCI6IjZiYzBiM2NkYmY1MDRhMTViZDU1NTUyODcwNGFkMjgyIn0:1udtAB:pzr7aYnkXVrQFxh5MvDGcR_NUXal2ev8SHzx_WkO3H8>

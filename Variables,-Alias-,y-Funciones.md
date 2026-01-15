@@ -21,17 +21,17 @@
   - [Visualización de Alias](#visualizacion-de-alias)
   - [Eliminación de Alias](#eliminacion-de-alias)
 - [Funciones](#funciones)
-  - [Operaciones básicas de una función](#operaciones-basicas-de-una-funcion)
+  - [Operaciones Básicas de una Función](#operaciones-basicas-de-una-funcion)
     - [Declaración de Funciones](#declaracion-de-funciones)
     - [Ejecución de Funciones](#ejecucion-de-funciones)
     - [Visualización de Funciones](#visualizacion-de-funciones)
     - [Eliminación de Funciones](#eliminacion-de-funciones)
   - [Tipos de Funciones](#tipos-de-funciones)
-    - [Funciones Sin parámetros](#funciones-sin-parametros)
-      - [Declaración de una función Sin parámetros](#declaracion-de-una-funcion-sin-parametros)
-    - [Funciones con parámetros](#funciones-con-parametros)
-      - [Declaración de una función con parámetros](#declaracion-de-una-funcion-con-parametros)
-      - [Ejecución de una función con parámetros](#ejecucion-de-una-funcion-con-parametros)
+    - [Funciones sin Parámetros](#funciones-sin-parametros)
+      - [Declaración de una Función sin Parámetros](#declaracion-de-una-funcion-sin-parametros)
+    - [Funciones con Parámetros](#funciones-con-parametros)
+      - [Declaración de una Función con Parámetros](#declaracion-de-una-funcion-con-parametros)
+      - [Ejecución de una Función con Parámetros](#ejecucion-de-una-funcion-con-parametros)
 - [Variables, Alias y Funciones Persistentes](#variables-alias-y-funciones-persistentes)
 
 <!-- tocstop -->
@@ -95,7 +95,7 @@ admin@server:~$ variable1='un texto'
 
 Las **variables de entorno**, también conocidas como **variables globales**, son
 aquellas que están disponibles para todos los procesos iniciados desde el shell
-actual, incluidos comandos, scripts y subshells. el sistema puede definir
+actual, incluidos comandos, scripts y subshells. El sistema puede definir
 automáticamente ciertas _variables de entorno_ al iniciar una sesión de usuario
 o abrir una nueva terminal.
 
@@ -194,7 +194,7 @@ Una **función de shell**, es un bloque de código que ejecuta una serie de
 instrucciones o comandos, pudiendo implementar funcionalidades de scripting
 (e.g., condicionales, loops).
 
-### Operaciones básicas de una función
+### Operaciones Básicas de una Función
 
 #### Declaración de Funciones
 
@@ -263,12 +263,12 @@ admin@server:~$ unset -f hola_usuario
 
 ### Tipos de Funciones
 
-#### Funciones Sin parámetros
+#### Funciones sin Parámetros
 
 Una función sin parámetros es aquella que no necesita que se le pase ningún
 argumento
 
-##### Declaración de una función Sin parámetros
+##### Declaración de una Función sin Parámetros
 
 Un ejemplo sencillo de una función sin parámetros es el siguiente:
 
@@ -278,11 +278,11 @@ hola_usuario() {
 }
 ```
 
-#### Funciones con parámetros
+#### Funciones con Parámetros
 
 Una función con parámetros es aquella que necesita que se le pase un argumento
 
-##### Declaración de una función con parámetros
+##### Declaración de una Función con Parámetros
 
 Un ejemplo sencillo de una función con parámetros es el siguiente:
 
@@ -302,7 +302,7 @@ La función previa valida si se proporcionó uno o más parámetros, de ser así
 imprime saludo hacia el usuario (argumentos proporcionados), en caso contrario
 imprime un mensaje de error.
 
-##### Ejecución de una función con parámetros
+##### Ejecución de una Función con Parámetros
 
 Para ejecutar una función con parámetros, es necesario ejecutar la función con
 un número de parámetros válido. Haciendo uso de la función anterior, tenemos los

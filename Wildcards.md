@@ -86,20 +86,20 @@ nombres de archivos que coinciden con el patrón.
 ## Ejemplos Avanzados
 
 ```bash
-# Combinar múltiples Patrones
-# Ejemplo: Lista Archivos Que Inician Con Letra y Terminan Con número
+# Combinar múltiples patrones
+# Ejemplo: lista archivos que inician con letra y terminan con número
 ls [[:alpha:]]*[[:digit:]]
 
-# Usar negación con Rangos
-# Ejemplo: Lista Archivos Que No Inician con minúscula
+# Usar negación con rangos
+# Ejemplo: lista archivos que no inician con minúscula
 ls [!a-z]*
 
-# Expansión de Llaves con Rangos
-# Ejemplo: Crea Test-A-1.Txt, Test-A-2.Txt, Etc.
+# Expansión de llaves con rangos
+# Ejemplo: crea test-a-1.txt, test-a-2.txt, etc.
 touch test-{a..c}-{1..3}.txt
 
-# Clases Dentro de Rangos
-# Ejemplo: Lista Archivos Que Inician con dígito O Letras A-F
+# Clases dentro de rangos
+# Ejemplo: lista archivos que inician con dígito o letras a-f
 ls [[:digit:]a-f]*
 ```
 

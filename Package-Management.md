@@ -21,7 +21,7 @@
   - [1. Instalar un Editor de Texto](#1-instalar-un-editor-de-texto)
   - [2. Buscar Paquetes Relacionados con Desarrollo Web](#2-buscar-paquetes-relacionados-con-desarrollo-web)
   - [3. Actualizar el Sistema Completo](#3-actualizar-el-sistema-completo)
-  - [Ejemplo 4: Instalar un Paquete Local](#ejemplo-4-instalar-un-paquete-local)
+  - [4. Instalar un Paquete Local](#4-instalar-un-paquete-local)
 - [Recursos Recomendados](#recursos-recomendados)
 - [Referencias](#referencias)
 
@@ -41,7 +41,7 @@ herramientas que nos facilitan la _gestión de paquetes_.
 
 Las **dependencias** son otros paquetes de software que un programa necesita
 para funcionar correctamente. Por ejemplo, un reproductor de video puede
-depender de bibliotecas de códecs de audio y video. los gestores de paquetes de
+depender de bibliotecas de códecs de audio y video. Los gestores de paquetes de
 alto nivel resuelven automáticamente estas dependencias, instalando todos los
 componentes necesarios cuando instalas un programa.
 
@@ -234,7 +234,7 @@ sudo dnf upgrade
 sudo pacman -Syu
 ```
 
-### Ejemplo 4: Instalar un Paquete Local
+### 4. Instalar un Paquete Local
 
 ```bash
 # Archivo .deb

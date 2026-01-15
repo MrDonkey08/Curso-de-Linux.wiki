@@ -32,7 +32,7 @@ Esto es posible porque muchos archivos binarios pueden:
 ### Optimización sin Pérdida (_Lossless_)
 
 La **optimización sin pérdida (_lossless_)** es aquella en la cual **no se
-pierde ninguna información del archivo original**. el contenido puede ser
+pierde ninguna información del archivo original**. El contenido puede ser
 reconstruido **exactamente** como estaba antes de ser optimizado.
 
 Este tipo de optimización se utiliza en:

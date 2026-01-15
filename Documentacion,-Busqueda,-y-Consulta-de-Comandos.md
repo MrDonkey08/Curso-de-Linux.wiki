@@ -98,5 +98,5 @@ está usando, o dónde se encuentra su ejecutable. Para eso existen:
 - Shotts, W. (2019). Working With Commands. _The Linux Command Line_ (2nd ed.,
   pp. 38-48). No Starch Press.
 
-- NetDevGroup (s.f.). _6.2.4 Man Pages Categorized by Sections_.
+- NetDevGroup (s.f.). _Getting Help_.
   <https://portal.netdevgroup.com/learn/fb477d77-7adb-4d85-8db3-72f500f60315/eng5GheM93/?xid=eyJpZCI6Imx0aTFwMy1sYXVuY2gtZjhiZDFmNTgtNzM4NS00ZmJjLTk2YTgtODc0NmEwMDY3YmVlIiwiY29udGV4dF9pZCI6ImZiNDc3ZDc3LTdhZGItNGQ4NS04ZGIzLTcyZjUwMGY2MDMxNSIsInJvbGUiOiJTIiwidXNlcl9pZCI6IjZiYzBiM2NkYmY1MDRhMTViZDU1NTUyODcwNGFkMjgyIn0:1udtAB:pzr7aYnkXVrQFxh5MvDGcR_NUXal2ev8SHzx_WkO3H8>

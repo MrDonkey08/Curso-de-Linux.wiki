@@ -31,8 +31,8 @@
 
 ## Archivos de Texto Plano
 
-Un **archivo de texto plano** es aquel que al abrirlo en un editor de texto
-plano (e.g., Bloc de notas, VSCode, Code::Blocks, Vim, Nano) muestra caracteres
+Un **archivo de texto plano** es aquel que, al abrirlo en un editor de texto
+plano (e.g., Bloc de notas, VSCode, Code::Blocks, Vim, Nano), muestra caracteres
 legibles por personas, codificados en esquemas de texto (e.g., ASCII, UTF-8).
 
 > [!TIP]
