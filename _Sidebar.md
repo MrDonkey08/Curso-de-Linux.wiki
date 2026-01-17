@@ -26,6 +26,7 @@
 - [Los Diferentes Tipos de Shell](./Los-Diferentes-Tipos-de-Shell)
 - [Definición y Sintaxis de un Comando](./Definicion-y-Sintaxis-de-un-Comando)
 - [Variables, Alias, y Funciones](./Variables,-Alias-,y-Funciones)
+- [Comandos de Utilidad y Consulta](./Comandos-de-Utilidad-y-Consulta)
 
 ## Manipulación de Archivos y Directorios
 
