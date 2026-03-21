@@ -45,6 +45,10 @@
 - [Redirección de Output](./Redireccion-de-Output)
 - [Pipelines](./Pipelines)
 
+## Búsqueda de Archivos y Texto
+
+- [El Comando `find`](./El-Comando-find)
+
 ## Herramientas Esenciales
 
 - [Package Management](./Package-Management)
