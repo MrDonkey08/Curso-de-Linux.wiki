@@ -49,6 +49,10 @@
 
 - [El Comando `find`](./El-Comando-find)
 
+## Editores de Texto de Terminal
+
+- [Editores de Texto de Terminal](./Editores-de-Texto-de-Terminal)
+
 ## Herramientas Esenciales
 
 - [Package Management](./Package-Management)
