@@ -52,6 +52,7 @@
 ## Editores de Texto de Terminal
 
 - [Editores de Texto de Terminal](./Editores-de-Texto-de-Terminal)
+- [La Familia Vi: Vi, Vim, Neovim](./La-Familia-Vi:-Vi,-Vim,-Neovim)
 
 ## Herramientas Esenciales
 
