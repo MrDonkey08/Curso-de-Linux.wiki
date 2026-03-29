@@ -47,6 +47,7 @@
 
 ## Búsqueda de Archivos y Texto
 
+- [Expresiones Regulares (RegEx)](./RegEx.md)
 - [El Comando `find`](./El-Comando-find)
 
 ## Editores de Texto de Terminal
