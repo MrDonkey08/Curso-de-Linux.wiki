@@ -49,6 +49,7 @@
 
 - [Expresiones Regulares (RegEx)](./RegEx)
 - [El Comando `find`](./El-Comando-find)
+- [El Comando `grep`](./El-Comando-grep)
 
 ## Editores de Texto de Terminal
 
