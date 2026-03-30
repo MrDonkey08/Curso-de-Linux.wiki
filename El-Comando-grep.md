@@ -234,6 +234,17 @@ existen varias alternativas interesantes:
 | [**ugrep**](https://github.com/Genivia/ugrep)                            | `ugrep`    | Drop-in replacement de GNU grep compatible con BRE, ERE y PCRE. Incluye TUI interactiva, búsqueda booleana (AND/OR/NOT), búsqueda difusa (_fuzzy_), y soporte para archivos comprimidos y PDFs       | No           |
 | [**git grep**](https://git-scm.com/docs/git-grep)                        | `git grep` | Variante de `grep` integrada en Git. Busca únicamente en archivos rastreados por el repositorio; no requiere instalación adicional en sistemas con Git                                               | No           |
 
+## Herramientas Adicionales Basadas en `grep`
+
+| Herramienta                                                       | Comando   | Descripción                                                                                                                                                | Preinstalado |
+| ----------------------------------------------------------------- | --------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
+| [**ripgrep-all**](https://github.com/phiresky/ripgrep-all)        | `rga`     | Extensión de `ripgrep` que permite buscar también dentro de PDFs, e-books, documentos de ofimática y archivos comprimidos usando _preprocessors_           | No           |
+| [**pdfgrep**](https://pdfgrep.org/)                               | `pdfgrep` | Herramienta para buscar texto dentro de archivos PDF con sintaxis similar a `grep`; utiliza internamente `poppler` para extraer el texto                   | No           |
+| [**pgrep**](https://man7.org/linux/man-pages/man1/pgrep.1.html)   | `pgrep`   | Busca procesos en ejecución por nombre o patrón (expresiones regulares) y muestra sus **PIDs**; forma parte del paquete `procps` en la mayoría de sistemas | Sí           |
+| [**zgrep**](https://man7.org/linux/man-pages/man1/zgrep.1.html)   | `zgrep`   | Herramienta que permite usar `grep` directamente sobre archivos comprimidos en formato GZIP                                                                | Sí           |
+| [**bzgrep**](https://man7.org/linux/man-pages/man1/bzgrep.1.html) | `bzgrep`  | Variante de `zgrep` para archivos comprimidos en formato BZIP2                                                                                             | Sí           |
+| [**xzgrep**](https://man7.org/linux/man-pages/man1/xzgrep.1.html) | `xzgrep`  | Variante de `zgrep` para archivos comprimidos en formato XZ                                                                                                | Sí           |
+
 ## Recursos Recomendados
 
 - [Beyond grep — Tabla comparativa de herramientas similares a grep](https://beyondgrep.com/feature-comparison/)
