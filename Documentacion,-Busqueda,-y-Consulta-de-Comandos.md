@@ -64,11 +64,14 @@ herramientas:
 Además de ver documentación, también es útil identificar qué tipo de comando se
 está usando, o dónde se encuentra su ejecutable. Para eso existen:
 
-| Comando             | Descripción                                                                                 | Ejemplo        |
-| ------------------- | ------------------------------------------------------------------------------------------- | -------------- |
-| **type** comando    | Indica el tipo del comando: si es interno (_built-in_), función, alias o ejecutable externo | `type ls`      |
-| **which** comando   | Muestra la ruta completa del ejecutable que se ejecutaría (según el `$PATH`)                | `which python` |
-| **whereis** comando | Muestra las ubicaciones del binario, el código fuente y las _man pages_ (si existen)        | `whereis ls`   |
+| Comando                  | Descripción                                                                                      | Ejemplo         |
+| ------------------------ | ------------------------------------------------------------------------------------------------ | --------------- |
+| **type** comando         | Indica el tipo del comando: si es interno (_built-in_), función, alias o ejecutable externo      | `type ls`       |
+| **which** comando        | Muestra la ruta completa del ejecutable que se ejecutaría (según el `$PATH`)                     | `which python`  |
+| **whereis** comando      | Muestra las ubicaciones del binario, el código fuente y las _man pages_ (si existen) del comando | `whereis ls`    |
+| **whereis** _-b_ comando | Muestra la ubicación del binario del comando                                                     | `whereis -b ls` |
+| **whereis** _-m_ comando | Muestra la ubicación de las _man pages_ del comando                                              | `whereis -m ls` |
+| **whereis** _-s_ comando | Muestra la ubicación del binario del comando                                                     | `whereis -s ls` |
 
 ## Documentación Adicional del Sistema
 
@@ -126,3 +129,6 @@ algunas veces los usuarios comunes pueden encontrar documentación útil.
 
 - NetDevGroup (s.f.). _Getting Help_.
   <https://portal.netdevgroup.com/learn/fb477d77-7adb-4d85-8db3-72f500f60315/eng5GheM93/?xid=eyJpZCI6Imx0aTFwMy1sYXVuY2gtZjhiZDFmNTgtNzM4NS00ZmJjLTk2YTgtODc0NmEwMDY3YmVlIiwiY29udGV4dF9pZCI6ImZiNDc3ZDc3LTdhZGItNGQ4NS04ZGIzLTcyZjUwMGY2MDMxNSIsInJvbGUiOiJTIiwidXNlcl9pZCI6IjZiYzBiM2NkYmY1MDRhMTViZDU1NTUyODcwNGFkMjgyIn0:1udtAB:pzr7aYnkXVrQFxh5MvDGcR_NUXal2ev8SHzx_WkO3H8>
+
+- Akamai (s.f.). _whereis Command_. Operating Systems Fundamentals.
+  <https://www.coursera.org/learn/akamai-operating-systems/lecture/CxahC/whereis-command>
