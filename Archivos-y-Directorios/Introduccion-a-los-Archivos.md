@@ -48,7 +48,7 @@ Archivos (FHS)**.
 > [!NOTE]
 >
 > Para una descripción más detallada acerca del FHS, véase
-> [File Hierarchy Standard (FHS) - Unix-Like](./FHS_Unix-Like.md)
+> [File Hierarchy Standard (FHS) - Unix-Like](./FHS_Unix-Like)
 
 ## Directorio Home
 

@@ -4,7 +4,7 @@
 
 Las **Expresiones Regulares**, **RegEx** o _**Regular Expressions**_ son un
 conjunto de caracteres especiales que definen un patrón de texto (similar a los
-[Wildcards](./Wildcards.md)).
+[Wildcards](./Wildcards)).
 
 Las **expresiones regulares** nacieron de la **teoría de la computación**, como
 una manera de normalizar la definición de **lenguajes regulares (lenguajes de

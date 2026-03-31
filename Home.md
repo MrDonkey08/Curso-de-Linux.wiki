@@ -25,7 +25,7 @@ Para aprovechar al máximo este curso, es recomendable tener:
 
 - Conocimientos básicos de informática y manejo de computadoras
 - Una distribución de Linux instalada (física o virtual). Véase
-  [Instalación de Linux](./Instalacion-de-Linux.md)
+  [Instalación de Linux](./Instalacion-de-Linux)
 - Disposición para practicar regularmente en la terminal
 
 ## Cómo Usar Esta Wiki
