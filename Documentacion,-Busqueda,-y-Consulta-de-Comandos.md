@@ -2,19 +2,18 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
-- [Documentación de Comandos](#documentacion-de-comandos)
-- [Búsqueda de Comandos](#busqueda-de-comandos)
+- [Documentación de Comandos](#documentación-de-comandos)
+- [Búsqueda de Comandos](#búsqueda-de-comandos)
 - [Consulta de Comandos](#consulta-de-comandos)
-- [Documentación Adicional del Sistema](#documentacion-adicional-del-sistema)
-  - [Directorios Comunes de Documentación](#directorios-comunes-de-documentacion)
+- [Documentación Adicional del Sistema](#documentación-adicional-del-sistema)
+  - [Directorios Comunes de Documentación](#directorios-comunes-de-documentación)
 - [Recursos Recomendados](#recursos-recomendados)
-  - [Documentación de Comandos](#documentacion-de-comandos-1)
-  - [Más Tipo de Documentación](#mas-tipo-de-documentacion)
+  - [Documentación de Comandos](#documentación-de-comandos-1)
+  - [Más Tipo de Documentación](#más-tipo-de-documentación)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Documentación de Comandos
 

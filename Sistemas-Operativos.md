@@ -2,18 +2,17 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
-- [Qué es un Sistema Operativo](#que-es-un-sistema-operativo)
+- [Qué es un Sistema Operativo](#qué-es-un-sistema-operativo)
 - [Tipos de Sistemas Operativos](#tipos-de-sistemas-operativos)
-- [Qué es un Kernel](#que-es-un-kernel)
+- [Qué es un Kernel](#qué-es-un-kernel)
 - [Tipos de Kernel](#tipos-de-kernel)
-  - [Monolítico](#monolitico)
+  - [Monolítico](#monolítico)
   - [Microkernel](#microkernel)
-  - [Kernel Híbrido](#kernel-hibrido)
+  - [Kernel Híbrido](#kernel-híbrido)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Qué es un Sistema Operativo
 

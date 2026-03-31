@@ -412,7 +412,7 @@ El RFC para personas morales se compone de:
   <https://snov.io/knowledgebase/what-is-a-valid-email-address-format/>
 
 - Torres S., (s.f.). _Gramáticas, Lenguajes y Expresiones Regulares_ \[Archivo
-  de Video\]. Google Drive.
+  de Vídeo\]. Google Drive.
   <https://drive.google.com/file/d/1LenvQhKHKv1xoKbtJyLc3ntyN30CYCSu/view>
 
 - Wikipedia (08 de febrero de 2026). _Clave Única de Registro de Población_.

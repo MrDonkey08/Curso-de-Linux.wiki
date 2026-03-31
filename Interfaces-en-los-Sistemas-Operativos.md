@@ -2,20 +2,19 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
-- [Qué es una Interfaz de Usuario](#que-es-una-interfaz-de-usuario)
+- [Qué es una Interfaz de Usuario](#qué-es-una-interfaz-de-usuario)
 - [Tipos de Interfaces](#tipos-de-interfaces)
-  - [Interfaz Gráfica de Usuario (GUI)](#interfaz-grafica-de-usuario-gui)
-  - [Interfaz de Línea de Comandos (CLI)](#interfaz-de-linea-de-comandos-cli)
+  - [Interfaz Gráfica de Usuario (GUI)](#interfaz-gráfica-de-usuario-gui)
+  - [Interfaz de Línea de Comandos (CLI)](#interfaz-de-línea-de-comandos-cli)
     - [Terminales](#terminales)
-      - [Terminales Físicas (Históricas)](#terminales-fisicas-historicas)
+      - [Terminales Físicas (Históricas)](#terminales-físicas-históricas)
         - [Teletipo (TTY)](#teletipo-tty)
-        - [Terminal de Video (VT)](#terminal-de-video-vt)
+        - [Terminal de Vídeo (VT)](#terminal-de-vídeo-vt)
       - [Terminales Modernas](#terminales-modernas)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Qué es una Interfaz de Usuario
 
@@ -94,9 +93,9 @@ un resultado a través de la terminal o ejecuta tareas en el sistema.
     >
   </div>
 
-###### Terminal de Video (VT)
+###### Terminal de Vídeo (VT)
 
-- **Terminal de video (VT):** terminal que sustituye la impresión en papel por
+- **Terminal de vídeo (VT):** terminal que sustituye la impresión en papel por
   una **pantalla** (monitor). Los comandos y las respuestas se visualizan
   directamente, y se ingresa texto mediante un teclado. Modelos famosos fueron
   las **VT100** de DEC.
@@ -104,7 +103,7 @@ un resultado a través de la terminal o ejecuta tareas en el sistema.
   <div align="center">
     <img
       src="./img/vt.webp"
-      alt="Terminal de video VT100"
+      alt="Terminal de vídeo VT100"
     >
   </div>
 
@@ -112,7 +111,7 @@ un resultado a través de la terminal o ejecuta tareas en el sistema.
 
 - **Terminal virtual:** interfaz integrada en el SO que permite emular múltiples
   sesiones de terminal. Por ejemplo, en sistemas Linux sin entorno gráfico,
-  puedes cambiar entre TTY's presionando `Ctrl` + `Alt` + `F1` hasta `F6`.
+  puedes cambiar entre TTYs presionando `Ctrl` + `Alt` + `F1` hasta `F6`.
 
   <div align="center">
     <img
@@ -138,7 +137,7 @@ un resultado a través de la terminal o ejecuta tareas en el sistema.
   <https://terminaldelinux.com/terminal/introduccion/que-es-terminal/>
 
 - Commit That Line (octubre 11, 2021). _LA TERMINAL: ¿Qué es y para qué sirve?
-  \| Introducción a la terminal Ep. 1_. \[Archivo de video\]. YouTube.
+  \| Introducción a la terminal Ep. 1_. \[Archivo de vídeo\]. YouTube.
   <https://www.youtube.com/watch?v=3xQRR3iNqDQ>
 
 - IONOS (enero 28, 2021). _¿Qué es una interfaz gráfica de usuario (GUI)?_.
@@ -146,5 +145,5 @@ un resultado a través de la terminal o ejecuta tareas en el sistema.
   <https://www.ionos.mx/digitalguide/paginas-web/desarrollo-web/que-es-una-gui/>
 
 - eminwux (abril 29, 2025). _La Transmutación de la Terminal: De la Teletipo al
-  Kernel Linux_. \[Archivo de video\]. YouTube.
+  Kernel Linux_. \[Archivo de vídeo\]. YouTube.
   <https://www.youtube.com/watch?v=xD8p3PNhChE>

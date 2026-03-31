@@ -2,7 +2,7 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
 - [El Comando `type`](#el-comando-type)
 - [Tipos de Comandos](#tipos-de-comandos)
@@ -11,8 +11,7 @@
   - [Alias](#alias)
   - [Shell Builtin](#shell-builtin)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## El Comando `type`
 

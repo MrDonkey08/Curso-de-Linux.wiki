@@ -2,32 +2,31 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
-- [Importancia de los Sistemas Numéricos](#importancia-de-los-sistemas-numericos)
-- [Qué es un Sistema Numérico](#que-es-un-sistema-numerico)
-  - [Cómo Calcular el Valor Relativo de un Número](#como-calcular-el-valor-relativo-de-un-numero)
-  - [Notación Matemática de los Sistemas Numéricos](#notacion-matematica-de-los-sistemas-numericos)
+- [Importancia de los Sistemas Numéricos](#importancia-de-los-sistemas-numéricos)
+- [Qué es un Sistema Numérico](#qué-es-un-sistema-numérico)
+  - [Cómo Calcular el Valor Relativo de un Número](#cómo-calcular-el-valor-relativo-de-un-número)
+  - [Notación Matemática de los Sistemas Numéricos](#notación-matemática-de-los-sistemas-numéricos)
 - [Sistema Decimal](#sistema-decimal)
-  - [Valor Relativo de un Dígito Decimal](#valor-relativo-de-un-digito-decimal)
+  - [Valor Relativo de un Dígito Decimal](#valor-relativo-de-un-dígito-decimal)
 - [Sistema Binario](#sistema-binario)
-  - [Valor Relativo de un Dígito Binario](#valor-relativo-de-un-digito-binario)
+  - [Valor Relativo de un Dígito Binario](#valor-relativo-de-un-dígito-binario)
 - [Sistema Octal](#sistema-octal)
-  - [Valor Relativo de un Dígito Octal](#valor-relativo-de-un-digito-octal)
+  - [Valor Relativo de un Dígito Octal](#valor-relativo-de-un-dígito-octal)
 - [Sistema Hexadecimal](#sistema-hexadecimal)
-  - [Valor Relativo de un Dígito Hexadecimal](#valor-relativo-de-un-digito-hexadecimal)
-- [Notaciones de los Sistemas Numéricos en Informática](#notaciones-de-los-sistemas-numericos-en-informatica)
-  - [Notaciones Informáticas de un Número Decimal](#notaciones-informaticas-de-un-numero-decimal)
-  - [Notación Informática de un Número Binario](#notacion-informatica-de-un-numero-binario)
-    - [Más Notaciones Informáticas de un Número Binario](#mas-notaciones-informaticas-de-un-numero-binario)
-  - [Notación Informática de un Número Octal](#notacion-informatica-de-un-numero-octal)
-    - [Más Notaciones Informáticas de un Número Octal](#mas-notaciones-informaticas-de-un-numero-octal)
-  - [Notación Informática de un Número Hexadecimal](#notacion-informatica-de-un-numero-hexadecimal)
-    - [Más Notaciones Informáticas de un Número Hexadecimal](#mas-notaciones-informaticas-de-un-numero-hexadecimal)
+  - [Valor Relativo de un Dígito Hexadecimal](#valor-relativo-de-un-dígito-hexadecimal)
+- [Notaciones de los Sistemas Numéricos en Informática](#notaciones-de-los-sistemas-numéricos-en-informática)
+  - [Notaciones Informáticas de un Número Decimal](#notaciones-informáticas-de-un-número-decimal)
+  - [Notación Informática de un Número Binario](#notación-informática-de-un-número-binario)
+    - [Más Notaciones Informáticas de un Número Binario](#más-notaciones-informáticas-de-un-número-binario)
+  - [Notación Informática de un Número Octal](#notación-informática-de-un-número-octal)
+    - [Más Notaciones Informáticas de un Número Octal](#más-notaciones-informáticas-de-un-número-octal)
+  - [Notación Informática de un Número Hexadecimal](#notación-informática-de-un-número-hexadecimal)
+    - [Más Notaciones Informáticas de un Número Hexadecimal](#más-notaciones-informáticas-de-un-número-hexadecimal)
 - [Recursos Recomendados](#recursos-recomendados)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Importancia de los Sistemas Numéricos
 
@@ -119,7 +118,7 @@ corriente.
 ![Codificación de la señal binaria usando pulsos regulares](https://w3.ual.es/~vruiz/Docencia/Apuntes/Transmission/01-Senhales_Digitales/ejemplo_senhal_digital.png)
 
 Con estos dos estados es posible codificar cualquier cosa: colores, sonidos,
-texto, imágenes, videos, etc., por ejemplo:
+texto, imágenes, vídeos, etc., por ejemplo:
 
 - Un color RGB tal como (73, 16, 119) su equivalente en binario (número con el
   que trabaja el ordenador) sería `01001001 00010000 01110111`.

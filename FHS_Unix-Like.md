@@ -2,14 +2,13 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
-- [Qué es el File Hierarchy Standard (FHS)](#que-es-el-file-hierarchy-standard-fhs)
+- [Qué es el File Hierarchy Standard (FHS)](#qué-es-el-file-hierarchy-standard-fhs)
 - [Estructura de Directorios](#estructura-de-directorios)
 - [Recursos Recomendados](#recursos-recomendados)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Qué es el File Hierarchy Standard (FHS)
 
@@ -33,7 +32,7 @@ Cloud storage).
 > encuentra instalada el SO. Más adelante en el curso detallaremos sobre
 > particiones.
 
-La mayoría de estos directorios existen en todos los SO's Unix-like y
+La mayoría de estos directorios existen en todos los SOs Unix-like y
 generalmente son usados de la misma manera:
 
 | Directorio        | Descripción                                                                                                                                                                                 |

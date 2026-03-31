@@ -2,23 +2,22 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
 - [Antecedentes de Linux](#antecedentes-de-linux)
   - [Los Sistemas Mainframes](#los-sistemas-mainframes)
     - [Interfaces en los Mainframes](#interfaces-en-los-mainframes)
       - [Teletipo (TTY)](#teletipo-tty)
-      - [Terminal de Video (VT)](#terminal-de-video-vt)
+      - [Terminal de Vídeo (VT)](#terminal-de-vídeo-vt)
   - [El Sistema Operativo Multics](#el-sistema-operativo-multics)
   - [El Proyecto Unix](#el-proyecto-unix)
     - [Innovaciones de Unix](#innovaciones-de-unix)
-- [Orígenes de Linux](#origenes-de-linux)
+- [Orígenes de Linux](#orígenes-de-linux)
   - [El Proyecto GNU](#el-proyecto-gnu)
   - [El Proyecto Linux](#el-proyecto-linux)
   - [GNU/Linux](#gnulinux)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Antecedentes de Linux
 
@@ -43,7 +42,7 @@ instrucciones_ al mainframe y este devolvía un resultado. Entre las diferentes
 terminales dentro de los mainframes se encuentran:
 
 - Teletipo (TTY)
-- Terminal de Video (VT)
+- Terminal de Vídeo (VT)
 
 ##### Teletipo (TTY)
 
@@ -59,9 +58,9 @@ interacción remota con una computadora.
   >
 </div>
 
-##### Terminal de Video (VT)
+##### Terminal de Vídeo (VT)
 
-La **terminal de video (VT)** fue una terminal que sustituyó la TTY: En lugar de
+La **terminal de vídeo (VT)** fue una terminal que sustituyó la TTY: En lugar de
 imprimir la información en papel, la mostraba en una pantalla. Los comandos y
 las respuestas se visualizan directamente, y se ingresa texto mediante un
 teclado. Algunos modelos famosos fueron las **VT100** de DEC.
@@ -69,7 +68,7 @@ teclado. Algunos modelos famosos fueron las **VT100** de DEC.
 <div align="center">
   <img
     src="./img/vt.webp"
-    alt="Terminal de video VT100"
+    alt="Terminal de vídeo VT100"
   >
 </div>
 
@@ -106,7 +105,7 @@ desarrollar un UNIX portable.
 #### Innovaciones de Unix
 
 El SO **UNIX** trajo una serie de características que fueron un pilar
-fundamental para el desarrollo de SO's, entre ellas se encuentran:
+fundamental para el desarrollo de SOs, entre ellas se encuentran:
 
 - **Usuario root:**
   - uid: 0
@@ -128,10 +127,10 @@ fundamental para el desarrollo de SO's, entre ellas se encuentran:
 
 > [!NOTE]
 >
-> Los SO's operativos que adoptan todos los requisitos de las especificaciones
-> de UNIX, se les denomina sistemas UNIX-like y aquellas que han sido
-> certificadas por el **Open Group** se les considera un sistema UNIX. Linux es
-> un sistema UNIX-like.
+> Los SOs operativos que adoptan todos los requisitos de las especificaciones de
+> UNIX, se les denomina sistemas UNIX-like y aquellas que han sido certificadas
+> por el **Open Group** se les considera un sistema UNIX. Linux es un sistema
+> UNIX-like.
 
 ## Orígenes de Linux
 
@@ -156,11 +155,11 @@ de código abierto denominado GNU.
 </div>
 
 El proyecto **GNU** desarrolló muchas de utilidades (herramientas) esenciales
-que se utilizan en los SO's modernos, tales como GCC (compilador de C/C++), Bash
+que se utilizan en los SOs modernos, tales como GCC (compilador de C/C++), Bash
 (shell), Emacs (editor de texto), GDB (debugger), glibc (bibliotecas del
 sistema), GRUB bootloader, etc.
 
-Richard Stallman, había desarrollado todos los componentes del SO's, a excepción
+Richard Stallman, había desarrollado todos los componentes del SOs, a excepción
 del kernel. Como parte del desarrollo del proyecto GNU, Richard Stallman en 1990
 comenzó a desarrollar el proyecto **GNU Hurd**, el cual planteaba desarrollar el
 kernel del proyecto **GNU**.
@@ -203,14 +202,14 @@ importantes de la historia.
 
 ### GNU/Linux
 
-Del proyecto de Linux y GNU nació una familia de SO's operativos llamados
+Del proyecto de Linux y GNU nació una familia de SOs operativos llamados
 **GNU/Linux**, los cuales añaden herramientas del proyecto GNU al kernel de
 Linux, para formar un SO completo. A estos sistemas operativos se les llama
 distribuciones (o distros), o sabores (flavors) de Linux.
 
 > [!NOTE]
 >
-> - El término "Linux" coloquialmente se refiere a los SO's GNU/Linux, pero
+> - El término "Linux" coloquialmente se refiere a los SOs GNU/Linux, pero
 >   técnicamente solo es el kernel.
 > - Usaremos "Linux" para referirnos a los sistemas GNU/Linux de ahora en
 >   adelante.
@@ -226,7 +225,7 @@ distribuciones (o distros), o sabores (flavors) de Linux.
   <https://github.com/MaheshShukla1/Linux-Basic-to-Advanced-Notes/wiki/Introduction-to-Linux-Operating-System>
 
 - Contando Bits (abril 08, 2024). _✅ Curso de LINUX Ubuntu Básico Desde Cero
-  Gratis en Español \[Completo\] 2024_. \[Archivo de video\]. YouTube.
+  Gratis en Español \[Completo\] 2024_. \[Archivo de vídeo\]. YouTube.
   <https://www.youtube.com/watch?v=woLS7yc95j0&list=PLG1hKOHdoXktPkbN_sxqr1fLqDle8wnOh>
 
 - Stallman, R. (s.f.). _The GNU Project_. Recuperado el 30 de marzo de 2025 de
@@ -242,10 +241,10 @@ distribuciones (o distros), o sabores (flavors) de Linux.
   <https://www.coursera.org/learn/linux-and-sql/supplement/wJh3U/more-linux-distributions>
 
 - eimnwux (abril 18, 2025). _Cómo UNIX Sentó las Bases de GNU/Linux_. \[Archivo
-  de video\]. YouTube. <http://www.youtube.com/watch?v=R4znx49SLxA&t=2s>
+  de vídeo\]. YouTube. <http://www.youtube.com/watch?v=R4znx49SLxA&t=2s>
 
 - eimnwux (abril 18, 2025). _Cómo Nació GNU/Linux: Software Libre y una Chispa
-  Explosiva_. \[Archivo de video\]. YouTube.
+  Explosiva_. \[Archivo de vídeo\]. YouTube.
   <https://www.youtube.com/watch?v=Rch039H0SL4>
 
 - _ELI5: What exactly GNU/Linux and what's the difference between them? What is

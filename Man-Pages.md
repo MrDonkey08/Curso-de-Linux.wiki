@@ -2,10 +2,10 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
-- [Qué es un Man Page](#que-es-un-man-page)
-- [Cómo Visualizar los Man Pages](#como-visualizar-los-man-pages)
+- [Qué es un Man Page](#qué-es-un-man-page)
+- [Cómo Visualizar los Man Pages](#cómo-visualizar-los-man-pages)
 - [Secciones dentro de un Man Page](#secciones-dentro-de-un-man-page)
   - [NAME](#name)
   - [SYNOPSIS](#synopsis)
@@ -16,10 +16,9 @@
   - [REPORTING BUGS](#reporting-bugs)
   - [COPYRIGHT](#copyright)
   - [SEE ALSO](#see-also)
-- [Organización de Man Pages por Secciones](#organizacion-de-man-pages-por-secciones)
+- [Organización de Man Pages por Secciones](#organización-de-man-pages-por-secciones)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Qué es un Man Page
 

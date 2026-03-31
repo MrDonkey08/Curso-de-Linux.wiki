@@ -2,19 +2,18 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
-- [Shells en Linux y Macos](#shells-en-linux-y-macos)
+- [Shells en Linux y macOS](#shells-en-linux-y-macos)
   - [Predeterminadas](#predeterminadas)
   - [Alternativas](#alternativas)
 - [Shells en Windows](#shells-en-windows)
   - [Versiones de Powershell](#versiones-de-powershell)
   - [Alternativas](#alternativas-1)
 - [Referencias](#referencias)
+<!--toc:end-->
 
-<!-- tocstop -->
-
-## Shells en Linux y Macos
+## Shells en Linux y macOS
 
 ### Predeterminadas
 
@@ -59,12 +58,12 @@
   completado de archivos y edición de línea de comandos.
 
 - **PowerShell Core:** es una versión multiplataforma de PowerShell que se
-  ejecuta en SO's como Windows, Linux y macOS. A partir de la versión 7.0, se le
+  ejecuta en SOs como Windows, Linux y macOS. A partir de la versión 7.0, se le
   cambió el nombre a simplemente PowerShell.
 
 ## Shells en Windows
 
-- **CMD (Command Prompt) o Símbolo del Sistema:** cMD es la terminal
+- **CMD (Command Prompt) o Símbolo del Sistema:** CMD es la terminal
   predeterminada en versiones antiguas de Windows. Aunque ha sido superado en
   funcionalidad por PowerShell, todavía está presente por razones de
   compatibilidad.
@@ -152,11 +151,11 @@ dual-boot. Esto te permite usar shells en un entorno de Linux en Windows.
   <https://www.youtube.com/watch?v=YUCXzp8n93U>
 
 - ThioJoe (julio 25, 2020). _Windows Powershell vs Command Prompt: What's The
-  Difference Anyway?_. \[Archivo de video\]. YouTube.
+  Difference Anyway?_. \[Archivo de vídeo\]. YouTube.
   <https://www.youtube.com/watch?v=H0gwnFV_SFs>
 
 - TioJoe (septiembre 07, 2022). _Windows PowerShell vs PowerShell Core - What Is
-  It?_. \[Archivo de video\]. YouTube.
+  It?_. \[Archivo de vídeo\]. YouTube.
   <https://www.youtube.com/watch?v=PqHfuaF2EiY>
 
 - Microsoft (junio 28, 2023). _What is PowerShell?_. Recuperado el 04 de

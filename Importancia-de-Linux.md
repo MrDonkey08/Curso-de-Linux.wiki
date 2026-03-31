@@ -2,14 +2,13 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
-- [Áreas en la que Linux Destaca](#areas-en-la-que-linux-destaca)
-- [Por Qué Usar Linux (Ventajas)](#por-que-usar-linux-ventajas)
-- [Por Qué No Usar Linux (Desventajas)](#por-que-no-usar-linux-desventajas)
+- [Áreas en la que Linux Destaca](#áreas-en-la-que-linux-destaca)
+- [Por Qué Usar Linux (Ventajas)](#por-qué-usar-linux-ventajas)
+- [Por Qué No Usar Linux (Desventajas)](#por-qué-no-usar-linux-desventajas)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Áreas en la que Linux Destaca
 
@@ -39,16 +38,16 @@ a fin. Linux es esencial y de vital importancia en áreas tales como:
   control total y libertad sobre el SO. Permite personalizar desde
   configuraciones, aplicaciones, interfaces, atajos, etc.
 
-- **Eficiencia:** linux ha sido construido para ser eficiente, sin gastar
+- **Eficiencia:** Linux ha sido construido para ser eficiente, sin gastar
   recursos adicionales innecesarios, ofreciéndote lo indispensable para
   funcionar correctamente.
 
-- **Seguridad:** linux ha sido construido para ser un sistema seguro. Los
+- **Seguridad:** Linux ha sido construido para ser un sistema seguro. Los
   contribuidores constantemente auditan el código en búsqueda de errores (bugs)
   y vulnerabilidades. Adicionalmente Linux ofrece los sistemas de usuario y de
   archivos (i.e., ext3 y ext4) robustos y seguros, garantizando la autenticación
-  y la accesiblidad. Por último, Linux crea logs para acciones de usuario (e.g.,
-  intentos de inicio de sesión).
+  y la accesibilidad. Por último, Linux crea logs para acciones de usuario
+  (e.g., intentos de inicio de sesión).
 
 - **Dominio en servidores y computación en la nube:** ~96% de los top 1 M sitios
   web usan Linux (ZDNet, 2024)
@@ -69,7 +68,7 @@ a fin. Linux es esencial y de vital importancia en áreas tales como:
   con herramientas tales como WINE, Proton, y Lutris, inclusive llegando a
   superar el rendimiento del juego con respecto a Windows.
 
-- **Curva de aprendizaje:** linux por sí no es difícil, sin embargo, si se
+- **Curva de aprendizaje:** Linux por sí no es difícil, sin embargo, si se
   quiere sacar provecho, es esencial aprender a utilizar la CLI, lo cual tiene
   una curva de aprendizaje mayor respecto a las GUI.
 

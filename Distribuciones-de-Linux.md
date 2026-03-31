@@ -2,27 +2,26 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
-- [Qué es una Distribución](#que-es-una-distribucion)
+- [Qué es una Distribución](#qué-es-una-distribución)
 - [Distribuciones de Linux Populares](#distribuciones-de-linux-populares)
-  * [Debian](#debian)
-  * [Ubuntu](#ubuntu)
-    + [Variantes de Ubuntu](#variantes-de-ubuntu)
-  * [Kali Linux](#kali-linux)
-  * [Red Hat](#red-hat)
-    + [Variantes de Red Hat](#variantes-de-red-hat)
+  - [Debian](#debian)
+  - [Ubuntu](#ubuntu)
+    - [Variantes de Ubuntu](#variantes-de-ubuntu)
+  - [Kali Linux](#kali-linux)
+  - [Red Hat](#red-hat)
+    - [Variantes de Red Hat](#variantes-de-red-hat)
 - [Tipos de Distribuciones](#tipos-de-distribuciones)
-  * [Distribuciones Fáciles](#distribuciones-faciles)
-  * [Distribuciones Avanzadas](#distribuciones-avanzadas)
-  * [Distribuciones Superligeras (<500 MB RAM)](#distribuciones-superligeras-500-mb-ram)
-  * [Distribuciones Ligeras (+1 Gb RAM)](#distribuciones-ligeras-1-gb-ram)
-  * [Distribuciones para la Ciberseguridad](#distribuciones-para-la-ciberseguridad)
-  * [Distribuciones para la Privacidad](#distribuciones-para-la-privacidad)
-  * [Distribuciones para el Gaming](#distribuciones-para-el-gaming)
-  * [Distribuciones Enterprise/Servidores](#distribuciones-enterpriseservidores)
-
-<!-- tocstop -->
+  - [Distribuciones Fáciles](#distribuciones-fáciles)
+  - [Distribuciones Avanzadas](#distribuciones-avanzadas)
+  - [Distribuciones Superligeras (<500 MB RAM)](#distribuciones-superligeras-500-mb-ram)
+  - [Distribuciones Ligeras (+1 Gb RAM)](#distribuciones-ligeras-1-gb-ram)
+  - [Distribuciones para la Ciberseguridad](#distribuciones-para-la-ciberseguridad)
+  - [Distribuciones para la Privacidad](#distribuciones-para-la-privacidad)
+  - [Distribuciones para el Gaming](#distribuciones-para-el-gaming)
+  - [Distribuciones Enterprise/Servidores](#distribuciones-enterpriseservidores)
+  <!--toc:end-->
 
 ## Qué es una Distribución
 
@@ -128,8 +127,8 @@ sus características o propósito.
 | Debian     | Estable, versátil y comunidad sólida. Se adhiere a los printicipios del free software        | -         |
 | Ubuntu     | La distro más popular y con mayor cantidad de software compatible                            | Debian    |
 | Fedora     | Innovadora, para hardware, computación en la nube y contenedores.                            | Red Hat   |
-| Linux Mint | Estable, elegante y eficente. Disponible con el escritorio Cinnamon, Mate y Xfce             | Ubuntu    |
-| MX Linux   | Estable, elegante y eficente. Disponible con el escritorio Xfce, KDE y Fluxbox               | Debian    |
+| Linux Mint | Estable, elegante y eficiente. Disponible con el escritorio Cinnamon, Mate y Xfce            | Ubuntu    |
+| MX Linux   | Estable, elegante y eficiente. Disponible con el escritorio Xfce, KDE y Fluxbox              | Debian    |
 | Deepin     | Seguro, estable y elegante. Desarrollado para otorgar un entorno para la mayoría de usuarios | Ubuntu    |
 | Zorin OS   | Diseñado para transicionar desde Windows/macOS. La versión Pro otorga licencias de software  | Ubuntu    |
 

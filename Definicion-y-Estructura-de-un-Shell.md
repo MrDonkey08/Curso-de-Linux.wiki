@@ -2,14 +2,13 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
-- [Qué es el Shell](#que-es-el-shell)
+- [Qué es el Shell](#qué-es-el-shell)
 - [Bash](#bash)
   - [Prompt](#prompt)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Qué es el Shell
 

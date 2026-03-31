@@ -2,39 +2,38 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
 - [Variables](#variables)
-  - [Operaciones Básicas de una Variable](#operaciones-basicas-de-una-variable)
-    - [Declaración de Variables](#declaracion-de-variables)
+  - [Operaciones Básicas de una Variable](#operaciones-básicas-de-una-variable)
+    - [Declaración de Variables](#declaración-de-variables)
     - [Uso de Variables](#uso-de-variables)
-    - [Eliminación de Variables](#eliminacion-de-variables)
+    - [Eliminación de Variables](#eliminación-de-variables)
   - [Tipos de Variables](#tipos-de-variables)
     - [Variables Locales](#variables-locales)
-      - [Declaración de Variables Locales](#declaracion-de-variables-locales)
+      - [Declaración de Variables Locales](#declaración-de-variables-locales)
     - [Variables de Entorno](#variables-de-entorno)
-      - [Declaración de Variables de Entorno](#declaracion-de-variables-de-entorno)
-      - [Visualización de Variables de Entorno](#visualizacion-de-variables-de-entorno)
+      - [Declaración de Variables de Entorno](#declaración-de-variables-de-entorno)
+      - [Visualización de Variables de Entorno](#visualización-de-variables-de-entorno)
 - [Alias](#alias)
-  - [Declaración de un Alias](#declaracion-de-un-alias)
-  - [Ejecución de un Alias](#ejecucion-de-un-alias)
-  - [Visualización de Alias](#visualizacion-de-alias)
-  - [Eliminación de Alias](#eliminacion-de-alias)
+  - [Declaración de un Alias](#declaración-de-un-alias)
+  - [Ejecución de un Alias](#ejecución-de-un-alias)
+  - [Visualización de Alias](#visualización-de-alias)
+  - [Eliminación de Alias](#eliminación-de-alias)
 - [Funciones](#funciones)
-  - [Operaciones Básicas de una Función](#operaciones-basicas-de-una-funcion)
-    - [Declaración de Funciones](#declaracion-de-funciones)
-    - [Ejecución de Funciones](#ejecucion-de-funciones)
-    - [Visualización de Funciones](#visualizacion-de-funciones)
-    - [Eliminación de Funciones](#eliminacion-de-funciones)
+  - [Operaciones Básicas de una Función](#operaciones-básicas-de-una-función)
+    - [Declaración de Funciones](#declaración-de-funciones)
+    - [Ejecución de Funciones](#ejecución-de-funciones)
+    - [Visualización de Funciones](#visualización-de-funciones)
+    - [Eliminación de Funciones](#eliminación-de-funciones)
   - [Tipos de Funciones](#tipos-de-funciones)
-    - [Funciones sin Parámetros](#funciones-sin-parametros)
-      - [Declaración de una Función sin Parámetros](#declaracion-de-una-funcion-sin-parametros)
-    - [Funciones con Parámetros](#funciones-con-parametros)
-      - [Declaración de una Función con Parámetros](#declaracion-de-una-funcion-con-parametros)
-      - [Ejecución de una Función con Parámetros](#ejecucion-de-una-funcion-con-parametros)
+    - [Funciones sin Parámetros](#funciones-sin-parámetros)
+      - [Declaración de una Función sin Parámetros](#declaración-de-una-función-sin-parámetros)
+    - [Funciones con Parámetros](#funciones-con-parámetros)
+      - [Declaración de una Función con Parámetros](#declaración-de-una-función-con-parámetros)
+      - [Ejecución de una Función con Parámetros](#ejecución-de-una-función-con-parámetros)
 - [Variables, Alias y Funciones Persistentes](#variables-alias-y-funciones-persistentes)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Variables
 

@@ -2,15 +2,14 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
 - [Comandos de Utilidad](#comandos-de-utilidad)
   - [Caracteres de Formato del Comando `date`](#caracteres-de-formato-del-comando-date)
-- [Comandos de Consulta de Información del Usuario](#comandos-de-consulta-de-informacion-del-usuario)
-- [Comandos de Consulta de Información del Sistema](#comandos-de-consulta-de-informacion-del-sistema)
+- [Comandos de Consulta de Información del Usuario](#comandos-de-consulta-de-información-del-usuario)
+- [Comandos de Consulta de Información del Sistema](#comandos-de-consulta-de-información-del-sistema)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Comandos de Utilidad
 

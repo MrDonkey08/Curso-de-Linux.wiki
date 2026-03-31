@@ -40,7 +40,6 @@
       - [Ejemplos de Búsqueda y Reemplazo Avanzados](#ejemplos-de-búsqueda-y-reemplazo-avanzados)
 - [Recursos Recomendados](#recursos-recomendados)
 - [Referencias](#referencias)
-
 <!--toc:end-->
 
 ## Vi
@@ -295,13 +294,13 @@ Una vez seleccionado el texto, se pueden ejecutar los siguientes comandos:
 
 ### Modo Replace
 
-El **modo replace** (reemplazo) permite sobreescribir caracteres sin entrar al
+El **modo replace** (reemplazo) permite sobrescribir caracteres sin entrar al
 modo insert.
 
 | Atajo | Acción                                                       |
 | ----- | ------------------------------------------------------------ |
 | **r** | Reemplaza el carácter bajo el cursor y vuelve al modo normal |
-| **R** | Entra al modo replace: sobreescribe carácter a carácter      |
+| **R** | Entra al modo replace: sobrescribe carácter a carácter       |
 
 > [!NOTE]
 >

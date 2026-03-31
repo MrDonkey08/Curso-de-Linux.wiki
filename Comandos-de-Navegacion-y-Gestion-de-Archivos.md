@@ -2,17 +2,16 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
-- [Navegación de Archivos](#navegacion-de-archivos)
+- [Navegación de Archivos](#navegación-de-archivos)
   - [Desplazamiento](#desplazamiento)
   - [Listado de Archivos](#listado-de-archivos)
-  - [Visualización de Contenido de Archivos](#visualizacion-de-contenido-de-archivos)
-  - [Información sobre Archivos](#informacion-sobre-archivos)
-- [Manipulación de Archivos](#manipulacion-de-archivos)
+  - [Visualización de Contenido de Archivos](#visualización-de-contenido-de-archivos)
+  - [Información sobre Archivos](#información-sobre-archivos)
+- [Manipulación de Archivos](#manipulación-de-archivos)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Navegación de Archivos
 

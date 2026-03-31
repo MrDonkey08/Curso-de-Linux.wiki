@@ -2,10 +2,10 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
-- [Qué es el Package Management](#que-es-el-package-management)
-- [Conceptos Básicos](#conceptos-basicos)
+- [Qué es el Package Management](#qué-es-el-package-management)
+- [Conceptos Básicos](#conceptos-básicos)
   - [Dependencias de Software](#dependencias-de-software)
     - [Tipos de Dependencias](#tipos-de-dependencias)
   - [Paquetes](#paquetes)
@@ -14,18 +14,17 @@
   - [Package Managers de Bajo Nivel](#package-managers-de-bajo-nivel)
   - [Package Managers de Alto Nivel](#package-managers-de-alto-nivel)
 - [Formatos de Paquetes](#formatos-de-paquetes)
-- [Operaciones Básicas](#operaciones-basicas)
-  - [Operaciones Básicas de Package Managers de Bajo Nivel](#operaciones-basicas-de-package-managers-de-bajo-nivel)
-  - [Operaciones Básicas de Package Managers de Alto Nivel](#operaciones-basicas-de-package-managers-de-alto-nivel)
-- [Ejemplos Prácticos de Uso de Package Managers](#ejemplos-practicos-de-uso-de-package-managers)
+- [Operaciones Básicas](#operaciones-básicas)
+  - [Operaciones Básicas de Package Managers de Bajo Nivel](#operaciones-básicas-de-package-managers-de-bajo-nivel)
+  - [Operaciones Básicas de Package Managers de Alto Nivel](#operaciones-básicas-de-package-managers-de-alto-nivel)
+- [Ejemplos Prácticos de Uso de Package Managers](#ejemplos-prácticos-de-uso-de-package-managers)
   - [1. Instalar un Editor de Texto](#1-instalar-un-editor-de-texto)
   - [2. Buscar Paquetes Relacionados con Desarrollo Web](#2-buscar-paquetes-relacionados-con-desarrollo-web)
   - [3. Actualizar el Sistema Completo](#3-actualizar-el-sistema-completo)
   - [4. Instalar un Paquete Local](#4-instalar-un-paquete-local)
 - [Recursos Recomendados](#recursos-recomendados)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Qué es el Package Management
 
@@ -40,8 +39,8 @@ herramientas que nos facilitan la _gestión de paquetes_.
 ### Dependencias de Software
 
 Las **dependencias** son otros paquetes de software que un programa necesita
-para funcionar correctamente. Por ejemplo, un reproductor de video puede
-depender de bibliotecas de códecs de audio y video. Los gestores de paquetes de
+para funcionar correctamente. Por ejemplo, un reproductor de vídeo puede
+depender de bibliotecas de códecs de audio y vídeo. Los gestores de paquetes de
 alto nivel resuelven automáticamente estas dependencias, instalando todos los
 componentes necesarios cuando instalas un programa.
 

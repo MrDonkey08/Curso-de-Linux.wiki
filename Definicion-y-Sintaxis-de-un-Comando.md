@@ -2,17 +2,16 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
-- [Qué es un Comando](#que-es-un-comando)
+- [Qué es un Comando](#qué-es-un-comando)
 - [Sintaxis de un Comando](#sintaxis-de-un-comando)
   - [Nombre del Comando](#nombre-del-comando)
   - [Opciones](#opciones)
   - [Argumentos](#argumentos)
 - [Ejemplo de Comando con Argumentos y Opciones](#ejemplo-de-comando-con-argumentos-y-opciones)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Qué es un Comando
 

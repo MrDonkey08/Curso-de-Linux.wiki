@@ -2,16 +2,15 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
 - [Rutas Absolutas](#rutas-absolutas)
   - [Ejemplos de Rutas Absolutas](#ejemplos-de-rutas-absolutas)
-  - [Ruta Usando `~` (Expansión del Home)](#ruta-usando--expansion-del-home)
-    - [Ejemplos de Rutas Usando `~`](#ejemplos-de-rutas-usando-)
-- [Rutas Relativas](#rutas-relativas)
-  - [Ejemplo de Rutas Relativas](#ejemplo-de-rutas-relativas)
-
-<!-- tocstop -->
+  - [Ruta Usando `~` (Expansión del Home)](#ruta-usando-expansión-del-home)
+    - [Ejemplos de Rutas Usando `~`](#ejemplos-de-rutas-usando)
+- [Rutas Relativas](#rutas-relativas) -
+[Ejemplo de Rutas Relativas](#ejemplo-de-rutas-relativas)
+<!--toc:end-->
 
 ## Rutas Absolutas
 

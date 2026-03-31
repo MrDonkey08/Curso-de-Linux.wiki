@@ -2,17 +2,16 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
-- [Qué son los Wildcards](#que-son-los-wildcards)
+- [Qué son los Wildcards](#qué-son-los-wildcards)
 - [Patrones Wildcard](#patrones-wildcard)
-- [Wildcards Estándar](#wildcards-estandar)
+- [Wildcards Estándar](#wildcards-estándar)
 - [Clases de Caracteres](#clases-de-caracteres)
 - [Clases POSIX Predefinidas](#clases-posix-predefinidas)
 - [Ejemplos Avanzados](#ejemplos-avanzados)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Qué son los Wildcards
 

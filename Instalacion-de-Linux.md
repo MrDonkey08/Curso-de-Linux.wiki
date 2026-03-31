@@ -2,21 +2,20 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
-- [Instalación Nativa (Bare Metal)](#instalacion-nativa-bare-metal)
+- [Instalación Nativa (Bare Metal)](#instalación-nativa-bare-metal)
   - [Dual-Boot/Multi-Boot](#dual-bootmulti-boot)
     - [Dual-Boot/Multi-Boot Layouts](#dual-bootmulti-boot-layouts)
       - [UEFI/GPT](#uefigpt)
       - [BIOS/MBR](#biosmbr)
       - [BIOS/GPT](#biosgpt)
-- [Máquina Virtual (Virtualización)](#maquina-virtual-virtualizacion)
+- [Máquina Virtual (Virtualización)](#máquina-virtual-virtualización)
   - [Hypervisor Tipo 1](#hypervisor-tipo-1)
   - [Hypervisor Tipo 2](#hypervisor-tipo-2)
 - [Live USB/CD](#live-usbcd)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Instalación Nativa (Bare Metal)
 
@@ -27,12 +26,12 @@ Para instalar un SO operativo se requiere crear un medio de instalación, con el
 SO operativo a instalar. Existen varias herramientas para crear medios de
 instalación, tales como las que se muestran en la siguiente tabla:
 
-| Herramienta                                   | Descripción                                                                                                                            | Sistema Operativo (SO)  |
-| --------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
-| [Rufus](https://rufus.ie/)                    | Ofrece opciones adicionales para SO's Windows                                                                                          | Windows                 |
-| [Ventoy](https://www.ventoy.net/)             | Permite un medio multi-boot, es decir, un medio con imágenes (ISO's) de múltiples SO's                                                 | Windows y Linux         |
-| [Balena Etcher](https://etcher.balena.io/)    | Permite crear medios booteables en casi cualquier medio, especialmente tarjetas SD. No soporta la creación de medios para SO's Windows | Windows, Linux, y macOS |
-| [WoeUSB](https://github.com/WoeUSB/WoeUSB-ng) | Permite crear medios booteables de Windows en Linux                                                                                    | Linux                   |
+| Herramienta                                   | Descripción                                                                                                                           | Sistema Operativo (SO)  |
+| --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ----------------------- |
+| [Rufus](https://rufus.ie/)                    | Ofrece opciones adicionales para SOs Windows                                                                                          | Windows                 |
+| [Ventoy](https://www.ventoy.net/)             | Permite un medio multi-boot, es decir, un medio con imágenes (ISOs) de múltiples SOs                                                  | Windows y Linux         |
+| [Balena Etcher](https://etcher.balena.io/)    | Permite crear medios booteables en casi cualquier medio, especialmente tarjetas SD. No soporta la creación de medios para SOs Windows | Windows, Linux, y macOS |
+| [WoeUSB](https://github.com/WoeUSB/WoeUSB-ng) | Permite crear medios booteables de Windows en Linux                                                                                   | Linux                   |
 
 ### Dual-Boot/Multi-Boot
 

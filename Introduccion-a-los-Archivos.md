@@ -2,16 +2,15 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
 - [Tipos de Archivos](#tipos-de-archivos)
 - [Archivos Ocultos](#archivos-ocultos)
-- [Jerarquía del Sistema de Archivos](#jerarquia-del-sistema-de-archivos)
+- [Jerarquía del Sistema de Archivos](#jerarquía-del-sistema-de-archivos)
 - [Directorio Home](#directorio-home)
-  - [Estructura Básica del Directorio Home de un Usuario](#estructura-basica-del-directorio-home-de-un-usuario)
+  - [Estructura Básica del Directorio Home de un Usuario](#estructura-básica-del-directorio-home-de-un-usuario)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Tipos de Archivos
 
@@ -20,7 +19,7 @@ de archivos, los más comunes son:
 
 - **Archivos normales:** comprenden los archivos de texto plano (e.g., código
   fuente, scripts, notas) o binarios (e.g., ejecutables, imágenes, música,
-  videos).
+  vídeos).
 
 - **Archivos de directorio:** también conocidos como solamente directorio o
   carpeta. Estos archivos permiten almacenar cualquier tipo de archivo dentro de
@@ -96,7 +95,7 @@ personales, tales como:
 - `Pictures`
 - `Public`
 - `Templates`
-- `Videos`
+- `Vídeos`
 
 También nos podemos encontrar con directorios de aplicaciones y servicios del
 usuario tales como:

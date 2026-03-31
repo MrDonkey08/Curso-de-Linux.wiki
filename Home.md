@@ -19,7 +19,7 @@ Esta wiki es para cualquier persona que quiera aprender acerca de Linux y
 dominar la terminal y el shell scripting, sin importar su nivel, desde usuarios
 entusiastas hasta avanzados.
 
-## Prerequisitos
+## Prerrequisitos
 
 Para aprovechar al máximo este curso, es recomendable tener:
 

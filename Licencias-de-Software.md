@@ -2,21 +2,20 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
-- [Qué es una Licencia de Software](#que-es-una-licencia-de-software)
-- [Software de Código Abierto y Libre (FOSS)](#software-de-codigo-abierto-y-libre-foss)
+- [Qué es una Licencia de Software](#qué-es-una-licencia-de-software)
+- [Software de Código Abierto y Libre (FOSS)](#software-de-código-abierto-y-libre-foss)
   - [Free Software Foundation (FSF)](#free-software-foundation-fsf)
     - [Licencias de la FSF](#licencias-de-la-fsf)
     - [Otras Licencias de Software Libre (Free Software)](#otras-licencias-de-software-libre-free-software)
   - [La Open Source Initiative (OSI)](#la-open-source-initiative-osi)
-    - [Licencias de Código Abierto (Open Source)](#licencias-de-codigo-abierto-open-source)
+    - [Licencias de Código Abierto (Open Source)](#licencias-de-código-abierto-open-source)
 - [Software Propietario](#software-propietario)
   - [Licencias Propietarias](#licencias-propietarias)
 - [Recursos Recomendados](#recursos-recomendados)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Qué es una Licencia de Software
 

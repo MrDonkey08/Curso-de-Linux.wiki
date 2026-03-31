@@ -2,24 +2,24 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
-- [Optimización de Archivos](#optimizacion-de-archivos)
-  - [Optimización sin Pérdida (_Lossless_)](#optimizacion-sin-perdida-_lossless_)
-    - [Comandos de Optimización sin Pérdida (_Lossless_)](#comandos-de-optimizacion-sin-perdida-_lossless_)
-  - [Optimización con Pérdida (_Lossy_)](#optimizacion-con-perdida-_lossy_)
-    - [Comandos de Optimización con Pérdida (_Lossy_)](#comandos-de-optimizacion-con-perdida-_lossy_)
-- [Conversión de Archivos](#conversion-de-archivos)
-  - [Comandos de Conversión de Archivos](#comandos-de-conversion-de-archivos)
+- [Optimización de Archivos](#optimización-de-archivos)
+  - [Optimización sin Pérdida (_Lossless_)](#optimización-sin-pérdida-lossless)
+    - [Comandos de Optimización sin Pérdida (_Lossless_)](#comandos-de-optimización-sin-pérdida-lossless)
+  - [Optimización con Pérdida (_Lossy_)](#optimización-con-pérdida-lossy)
+    - [Comandos de Optimización con Pérdida (_Lossy_)](#comandos-de-optimización-con-pérdida-lossy)
+- [Conversión de Archivos](#conversión-de-archivos)
+  - [Comandos de Conversión de Archivos](#comandos-de-conversión-de-archivos)
 
-<!-- tocstop -->
+<!--toc:end-->
 
 ## Optimización de Archivos
 
 La **optimización de archivos**, conocida también como **compresión de
 archivos** (no confundir con _archivos comprimidos_ como `.zip`, `.gz`, etc.),
 se refiere a la **reducción del tamaño de un archivo binario** (e.g., imágenes,
-videos o documentos de ofimática) **sin cambiar su formato**.
+vídeos o documentos de ofimática) **sin cambiar su formato**.
 
 Esto es posible porque muchos archivos binarios pueden:
 
@@ -64,7 +64,7 @@ final.
 
 | Comando                                                 | Descripción                                                                               | Ejemplo                                        |
 | ------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ---------------------------------------------- |
-| **ffmpeg** _-i_ entrada.mp4 _-b:v_ 1000k salida.mp4     | Reduce el bitrate de un video para disminuir su tamaño                                    | `ffmpeg -i video.mp4 -b:v 1000k video_out.mp4` |
+| **ffmpeg** _-i_ entrada.mp4 _-b:v_ 1000k salida.mp4     | Reduce el bitrate de un vídeo para disminuir su tamaño                                    | `ffmpeg -i video.mp4 -b:v 1000k video_out.mp4` |
 | **magick convert** entrada.jpg _-quality_ 70 salida.jpg | Reduce la calidad de una imagen JPEG (requiere ImageMagick)                               | `convert foto.jpg -quality 70 foto_opt.jpg`    |
 | **jpegoptim** _-\-max_=80 imagen.jpg`                   | Comprime una imagen JPEG ajustando la calidad máxima                                      | `jpegoptim --max=80 imagen.jpg`                |
 | **pngquant** archivo.png                                | Convierte una imagen PNG a 256 colores, reduciendo tamaño con pérdida de fidelidad visual | `pngquant imagen.png`                          |
@@ -90,5 +90,5 @@ otro, por ejemplo:
 | Comando                                | Descripción                                                                                                 | Ejemplo                             |
 | -------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------- |
 | **magick** entrada salida              | Convierte el formato de una imagen a otro (requiere instalar ImageMagick)                                   | `magick entrada.png salida.jpg`     |
-| **ffmpeg** _-i_ entrada salida         | Conversión universal de archivos multimedia (e.g., audio, video). También puede cortar, escalar, unir, etc. | `ffmpeg -i entrada.mp4 salida.mp3`  |
+| **ffmpeg** _-i_ entrada salida         | Conversión universal de archivos multimedia (e.g., audio, vídeo). También puede cortar, escalar, unir, etc. | `ffmpeg -i entrada.mp4 salida.mp3`  |
 | **pandoc** entrada.md _-o_ salida.docx | Convertidor de texto universal. Convierte entre formatos como Markdown, HTML, LaTeX, Word, PDF, etc.        | `pandoc archivo.md -o archivo.docx` |

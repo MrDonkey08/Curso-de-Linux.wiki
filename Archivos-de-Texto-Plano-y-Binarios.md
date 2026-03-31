@@ -2,12 +2,12 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
 - [Archivos de Texto Plano](#archivos-de-texto-plano)
   - [Ejemplos de Archivos de Texto Plano](#ejemplos-de-archivos-de-texto-plano)
-    - [Archivos de Configuración](#archivos-de-configuracion)
-    - [Código Fuente de Programas](#codigo-fuente-de-programas)
+    - [Archivos de Configuración](#archivos-de-configuración)
+    - [Código Fuente de Programas](#código-fuente-de-programas)
     - [Archivos de Marcado de Texto](#archivos-de-marcado-de-texto)
     - [Archivos con Datos Tabulares](#archivos-con-datos-tabulares)
     - [Archivos de Texto sin Formato](#archivos-de-texto-sin-formato)
@@ -15,19 +15,18 @@
   - [Ejemplos de Archivos Binarios](#ejemplos-de-archivos-binarios)
     - [Instaladores](#instaladores)
     - [Ejecutables](#ejecutables)
-    - [Gráficos](#graficos)
+    - [Gráficos](#gráficos)
     - [Audio](#audio)
-    - [Video](#video)
+    - [Vídeo](#vídeo)
     - [Formatos de Texto Enriquecido](#formatos-de-texto-enriquecido)
     - [Documentos Portables](#documentos-portables)
     - [Archivos Comprimidos](#archivos-comprimidos)
     - [Archivos de Archivado](#archivos-de-archivado)
-    - [Archivos de Compresión y Archivado](#archivos-de-compresion-y-archivado)
-    - [Fuentes Tipográficas](#fuentes-tipograficas)
+    - [Archivos de Compresión y Archivado](#archivos-de-compresión-y-archivado)
+    - [Fuentes Tipográficas](#fuentes-tipográficas)
 - [Recursos Recomendados](#recursos-recomendados)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+  <!--toc:end-->
 
 ## Archivos de Texto Plano
 
@@ -183,7 +182,7 @@ Música y grabaciones de audio:
 | AAC     | `.aac`    |
 | OGG     | `.ogg`    |
 
-#### Video
+#### Vídeo
 
 Grabaciones, clips, películas:
 
@@ -266,7 +265,7 @@ programas (e.g., Arial, Times New Roman):
 - [Texto plano vs texto con formato enriquecido](https://www.linkedin.com/advice/1/what-advantages-disadvantages-using-plain?lang=es&lang=es&originalSubdomain=es)
 - [Códigos ASCII](https://elcodigoascii.com.ar/)
 - [Tablas de ASCII](https://www.ascii-code.com/)
-- [ASCII: Sets de carácteres](https://www.ascii-code.com/character-sets)
+- [ASCII: Sets de caracteres](https://www.ascii-code.com/character-sets)
 - [Formatos UTF](https://www.ibm.com/docs/es/db2-for-zos/13.0.0?topic=unicode-utfs)
 
 ## Referencias

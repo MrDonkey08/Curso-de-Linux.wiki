@@ -2,16 +2,15 @@
 
 ## Tabla de Contenidos
 
-<!-- toc -->
+<!--toc:start-->
 
 - [File Descriptors](#file-descriptors)
-- [Redirección del _stdout_](#redireccion-del-_stdout_)
-- [Redirección del _stderr_](#redireccion-del-_stderr_)
-- [Redirección de _stdout_ y _stderr_](#redireccion-de-_stdout_-y-_stderr_)
-- [Descarte de _stdout_ y _stderr_](#descarte-de-_stdout_-y-_stderr_)
+- [Redirección del _stdout_](#redirección-del-stdout)
+- [Redirección del _stderr_](#redirección-del-stderr)
+- [Redirección de _stdout_ y _stderr_](#redirección-de-stdout-y-stderr)
+- [Descarte de _stdout_ y _stderr_](#descarte-de-stdout-y-stderr)
 - [Referencias](#referencias)
-
-<!-- tocstop -->
+<!--toc:end-->
 
 ## File Descriptors
 
