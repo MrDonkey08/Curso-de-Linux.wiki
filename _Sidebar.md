@@ -59,6 +59,7 @@
 ## Seguridad y Gestión del Sistema
 
 - [Linux como Sistema Multiusuario](./Linux-como-Sistema-Multiusuario)
+- [Introducción a los Usuarios y Grupos](./Introduccion-a-los-Usuarios-y-Grupos)
 
 ## Herramientas Esenciales
 
