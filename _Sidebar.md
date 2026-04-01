@@ -56,6 +56,10 @@
 - [Editores de Texto de Terminal](./Editores-de-Texto-de-Terminal)
 - [La Familia Vi: Vi, Vim, Neovim](./La-Familia-Vi:-Vi,-Vim,-Neovim)
 
+## Seguridad y Gestión del Sistema
+
+- [Linux como Sistema Multiusuario](./Linux-como-Sistema-Multiusuario)
+
 ## Herramientas Esenciales
 
 - [Package Management](./Package-Management)
