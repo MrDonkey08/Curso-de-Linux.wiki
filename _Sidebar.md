@@ -63,6 +63,7 @@
 - [Gestión de Usuarios](./Gestion-de-Usuarios)
 - [Gestión de Grupos](./Gestion-de-Grupos)
 - [Búsqueda de Información de Usuarios y Grupos con `getent`](./Busqueda-de-Informacion-de-Usuarios-y-Grupos-con-getent)
+- [Atributos de Archivos: Permisos y Propiedad de los Archivos](./Atributos-de-Archivos_Permisos-y-Propiedad-de-los-Archivos)
 
 ## Herramientas Esenciales
 
