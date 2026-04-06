@@ -56,13 +56,16 @@
 - [Editores de Texto de Terminal](./Editores-de-Texto-de-Terminal)
 - [La Familia Vi: Vi, Vim, Neovim](./La-Familia-Vi:-Vi,-Vim,-Neovim)
 
-## Seguridad y Gestión del Sistema
+## Gestión de Usuarios y Grupos
 
 - [Linux como Sistema Multiusuario](./Linux-como-Sistema-Multiusuario)
 - [Introducción a los Usuarios y Grupos](./Introduccion-a-los-Usuarios-y-Grupos)
 - [Gestión de Usuarios](./Gestion-de-Usuarios)
 - [Gestión de Grupos](./Gestion-de-Grupos)
 - [Búsqueda de Información de Usuarios y Grupos con `getent`](./Busqueda-de-Informacion-de-Usuarios-y-Grupos-con-getent)
+
+## Propiedad y Permisos
+
 - [Atributos de Archivos: Permisos y Propiedad de los Archivos](./Atributos-de-Archivos_Permisos-y-Propiedad-de-los-Archivos)
 
 ## Herramientas Esenciales
