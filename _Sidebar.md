@@ -66,7 +66,7 @@
 
 ## Propiedad y Permisos
 
-- [Atributos de Archivos: Permisos y Propiedad de los Archivos](./Atributos-de-Archivos_Permisos-y-Propiedad-de-los-Archivos)
+- [Atributos de Archivos: Propiedad y Permisos de los Archivos](./Atributos-de-Archivos_Propiedad-y-Permisos-de-los-Archivos)
 
 ## Herramientas Esenciales
 

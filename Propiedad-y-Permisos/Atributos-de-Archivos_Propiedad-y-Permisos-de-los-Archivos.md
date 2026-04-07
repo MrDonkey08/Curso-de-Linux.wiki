@@ -1,4 +1,4 @@
-# Atributos de Archivos: Permisos y Propiedad de los Archivos
+# Atributos de Archivos: Propiedad y Permisos de los Archivos
 
 ## Tabla de Contenidos
 
