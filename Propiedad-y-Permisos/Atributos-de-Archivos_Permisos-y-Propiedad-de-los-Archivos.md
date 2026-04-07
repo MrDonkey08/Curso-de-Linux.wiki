@@ -49,6 +49,14 @@ siguientes entidades:
 - **Others:** Hace referencia a todos aquellos usuarios y grupos que no son
   propietarios del archivo.
 
+#### Efectos de los Atributos `r`, `w` y `x`
+
+| Atributo | Archivos                                                                                                                                                                                                                                                                                                                                   | Directorios                                                                                             |
+| :------: | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------- |
+|   `r`    | Permite abrir o leer el archivo                                                                                                                                                                                                                                                                                                            | Permite listar el contenido de un directorio si también posee el atributo `x`                           |
+|   `w`    | Permite escribir en el archivo (modificar su contenido) o truncarlo (vaciar su contenido)                                                                                                                                                                                                                                                  | Permite crear, eliminar y renombrar los archivos dentro del directorio si también posee el atributo `x` |
+|   `x`    | Permite que el archivo sea ejecutado como un programa. Para binarios compilados basta con este atributo; para scripts interpretados, se puede ejecutar directamente si se posee un shebang válido (e.g., `#!/bin/bash`), o invocar el intérprete explícitamente (e.g., `python3 script.py`), en cuyo caso solo se requiere el atributo `r` | Permite ingresar al directorio (e.g., `cd directorio`)                                                  |
+
 ## Visualizando los Atributos de Archivos
 
 Para visualizar todos los atributos de un archivo podemos usar el comando
