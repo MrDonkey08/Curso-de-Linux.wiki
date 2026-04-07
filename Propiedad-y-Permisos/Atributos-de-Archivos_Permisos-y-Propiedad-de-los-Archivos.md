@@ -1,5 +1,19 @@
 # Atributos de Archivos: Permisos y Propiedad de los Archivos
 
+## Tabla de Contenidos
+
+<!--toc:start-->
+
+- [Atributos de Archivos: Permisos y Propiedad de los Archivos](#atributos-de-archivos-permisos-y-propiedad-de-los-archivos)
+  - [Qué son los Atributos de Archivos](#qué-son-los-atributos-de-archivos)
+    - [Tipos de Archivos](#tipos-de-archivos)
+    - [File Mode (Permisos del Archivo)](#file-mode-permisos-del-archivo)
+      - [Efectos de los Atributos `r`, `w` y `x`](#efectos-de-los-atributos-r-w-y-x)
+  - [Visualizando los Atributos de Archivos](#visualizando-los-atributos-de-archivos)
+  - [Recursos Recomendados](#recursos-recomendados)
+  - [Referencias](#referencias)
+  <!--toc:end-->
+
 ## Qué son los Atributos de Archivos
 
 En Linux y otros sistemas Unix-like, cada archivo ―sin importar su tipo― tiene
