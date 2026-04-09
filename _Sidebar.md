@@ -62,6 +62,7 @@
 - [Introducción a los Usuarios y Grupos](./Introduccion-a-los-Usuarios-y-Grupos)
 - [Gestión de Usuarios](./Gestion-de-Usuarios)
 - [Gestión de Grupos](./Gestion-de-Grupos)
+- [Gestión de Contraseñas](./Gestion-de-Contrasenias)
 - [Búsqueda de Información de Usuarios y Grupos con `getent`](./Busqueda-de-Informacion-de-Usuarios-y-Grupos-con-getent)
 
 ## Propiedad y Permisos
