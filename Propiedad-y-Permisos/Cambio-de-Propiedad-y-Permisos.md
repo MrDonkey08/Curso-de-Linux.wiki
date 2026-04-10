@@ -151,6 +151,12 @@ En la siguiente tabla se muestran algunos ejemplos de uso de esta notación:
 | `chmod --reference=ARCHIVO_REF ARCHIVO ...` | Copia el _file mode_ desde `ARCHIVO_REF` y lo aplica a los archivos especificados                      | `chmod --reference=/etc/passwd /etc/shadow`                                        |
 | `chmod --from=MODE_ACTUAL MODE ARCHIVO ...` | Modifica el _file mode_ solo en los archivos especificados cuyo modo actual coincida con `MODE_ACTUAL` | `chmod --from=644 755 script.sh`<br>`chmod --from=u=rw,og=r u=rwx,og=rx script.sh` |
 
+> [!NOTE]
+>
+> Solo el usuario propietario del archivo y `root` pueden cambiar los permisos
+> con `chmod`. Otros usuarios con privilegios de superusuario (e.g., miembros de
+> los grupos `sudo` y/o `wheel`) también pueden hacerlo ejecutando `sudo chmod`.
+
 ## Conclusión
 
 `chown` y `chmod` son comandos fundamentales para la administración de acceso en
