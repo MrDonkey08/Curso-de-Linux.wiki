@@ -69,6 +69,7 @@
 
 - [Atributos de Archivos: Propiedad y Permisos de los Archivos](./Atributos-de-Archivos_Propiedad-y-Permisos-de-los-Archivos)
 - [Cambio de Propiedad y Permisos](./Cambio-de-Propiedad-y-Permisos)
+- [Cambio de Identidad y Privilegios](./Cambio-de-Identidad-y-Privilegios)
 
 ## Herramientas Esenciales
 
