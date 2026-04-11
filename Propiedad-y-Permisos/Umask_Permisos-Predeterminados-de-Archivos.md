@@ -51,7 +51,7 @@ operación AND bit a bit (_bitwise conjunction_) entre los permisos base (`D`) y
 el complemento del _file-creation mode mask_ (`M`):
 
 $$
-R = D \ \mathbin{\&} \ (\sim M)
+R = D \ \mathbin{\And} \ (\sim M)
 $$
 
 ### Cálculo del _File Mode_ Predeterminado por Resta
