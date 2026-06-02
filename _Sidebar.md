@@ -72,6 +72,10 @@
 - [`umask`: Permisos Predeterminados de Archivos](./Umask_Permisos-Predeterminados-de-Archivos)
 - [Cambio de Identidad y Privilegios](./Cambio-de-Identidad-y-Privilegios)
 
+## Hardware
+
+- [Componentes de una Computadora](./Componentes-de-una-Computadora)
+
 ## Herramientas Esenciales
 
 - [Package Management](./Package-Management)

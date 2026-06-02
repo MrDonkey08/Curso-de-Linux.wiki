@@ -1,0 +1,540 @@
+# Componentes de una Computadora
+
+## Tabla de Contenidos
+
+<!--toc:start-->
+
+- [Tarjeta Madre](#tarjeta-madre)
+- [Procesador](#procesador)
+  - [CPU (_Central Processing Unit_)](#cpu-central-processing-unit)
+  - [GPU (_Graphics Processing Unit_)](#gpu-graphics-processing-unit)
+  - [APU (_Accelerated Processing Unit_)](#apu-accelerated-processing-unit)
+- [Fuentes de Poder](#fuentes-de-poder)
+- [Buses](#buses)
+  - [Tipos de Buses en la Actualidad](#tipos-de-buses-en-la-actualidad)
+    - [USB (_Universal Serial Bus_)](#usb-universal-serial-bus)
+    - [SATA (_Serial ATA (Advanced Technology Attachment)_)](#sata-serial-ata-advanced-technology-attachment)
+    - [PCIe (_Peripheral Component Interconnect Express_)](#pcie-peripheral-component-interconnect-express)
+- [Memoria RAM](#memoria-ram)
+  - [Memoria DRAM](#memoria-dram)
+    - [Generaciones de DRAM](#generaciones-de-dram)
+    - [Formatos de DRAM](#formatos-de-dram)
+  - [Memoria SRAM](#memoria-sram)
+- [Unidades de Almacenamiento](#unidades-de-almacenamiento)
+  - [Unidades de Disco Duro (HDD)](#unidades-de-disco-duro-hdd)
+    - [Formatos de Disco Duro (HDD)](#formatos-de-disco-duro-hdd)
+    - [Velocidad de Rotación](#velocidad-de-rotación)
+    - [Buses de los Discos Duros](#buses-de-los-discos-duros)
+  - [Unidades de Estado Sólido (SSD)](#unidades-de-estado-sólido-ssd)
+    - [Formatos de Unidades de Estado Sólido (SSD)](#formatos-de-unidades-de-estado-sólido-ssd)
+      - [Formato de 2.5"](#formato-de-25)
+      - [Formato M.2](#formato-m2)
+        - [Dimensiones (Factor de Forma)](#dimensiones-factor-de-forma)
+        - [Interfaz (Tipos de Clave)](#interfaz-tipos-de-clave)
+- [Recursos Recomendados](#recursos-recomendados)
+- [Referencias](#referencias)
+<!--toc:end-->
+
+## Tarjeta Madre
+
+La **tarjeta madre**, **placa madre** o **_motherboard_** es el componente
+encargado de ser el intermediario entre los demás componentes dentro de un
+dispositivo de cómputo, permitiendo una correcta comunicación entre ellos. En la
+tarjeta madre se conectan componentes tales como la **CPU** (_Central Processing
+Unit_), **GPU** (_Graphics Processing Unit_), **RAM** (_Random Access Memory_),
+**HDD**/_**SSD**_ (_Hard Disk Drive_/_Solid State Drive_), etc. Dependiendo del
+dispositivo de cómputo (e.g., computadora de escritorio, laptop, servidor)
+algunos de estos componentes pueden estar integrados en la placa madre
+(soldados), mientras que otros componentes pueden estar conectados mediante un
+conector, ranura o un cable (modular).
+
+<div align="center">
+  <img
+    src="./img/Motherboard.webp"
+    alt="Tarjeta Madre de una PC de Escritorio"
+  >
+</div>
+
+> [!NOTE]
+>
+> - En laptops antiguas las CPU no solían venir soldadas en la placa madre.
+> - En computadoras de escritorio y algunas laptops antiguas las CPU son
+>   modulares.
+> - En computadoras de escritorio, por lo general las RAMs son modulares.
+> - En algunas laptops viene la RAM soldada, en otras modular, y en otras ambas,
+>   tanto soldada como modular.
+> - En la mayoría de dispositivos de cómputo, los dispositivos de almacenamiento
+>   (e.g., HDD/SSD) suelen venir modulares, por lo general usando un bus SATA.
+>   Es raro encontrar dispositivos con almacenamiento soldado.
+
+## Procesador
+
+Los **procesadores** son aquellos componentes encargados de ejecutar las
+instrucciones enviadas a la computadora, con el fin de realizar una tarea. Los
+procesadores ejecutan operaciones lógico-aritméticas y se comunican con el resto
+de componentes.
+
+> [!NOTE]
+>
+> Un _procesador_ puede ser mononúcleo (i.e., solo está compuesto por un núcleo)
+> o multinúcleo (i.e., está compuesto por varios núcleos). Los núcleos modernos
+> también pueden incluir hilos (_threads_), permitiendo ejecución paralela de
+> instrucciones mediante multithreading.
+
+Existen varios tipos de procesadores; los más comunes y esenciales dentro de una
+computadora son:
+
+#### CPU (_Central Processing Unit_)
+
+La **CPU**, o **unidad de procesamiento central**, es un **procesador de
+propósito general**, es decir, sirve para cualquier tipo de tarea. La mayoría de
+programas son ejecutados en este procesador. Las CPUs contienen **registros**
+(memoria SRAM muy rápida integrada en el procesador) y **cachés** multinivel
+(L1, L2, L3) que almacenan temporalmente datos e instrucciones para acelerar la
+ejecución.
+
+<div align="center">
+  <img
+    src="./img/CPUs.webp"
+    alt="CPUs"
+  >
+</div>
+
+#### GPU (_Graphics Processing Unit_)
+
+La **GPU**, o **unidad de procesamiento gráfica**, es un procesador diseñado
+para trabajar con gráficos, es decir, es la encargada de procesar (codificar y
+decodificar) las imágenes/vídeo que se muestran a través de un monitor. La GPU
+también suele ser utilizada para aceleración por hardware, es decir, para
+realizar tareas que involucran un alto grado de paralelismo, debido a que una
+GPU cuenta con muchos más núcleos respecto a una CPU. Las GPUs utilizan memoria
+especializada como **GDDR** (_Graphics Double Data Rate_), diseñada para alto
+ancho de banda en operaciones gráficas.
+
+<div align="center">
+  <img
+    src="./img/GPU.webp"
+    alt="GPU"
+  >
+</div>
+
+#### APU (_Accelerated Processing Unit_)
+
+Una **APU** es una **CPU con gráficos integrados**. Al igual que la GPU
+dedicada, los gráficos integrados permiten procesar imágenes/vídeo, pero
+compartiendo los recursos del procesador principal y la memoria RAM del sistema.
+
+## Fuentes de Poder
+
+La **fuente de poder**, **fuente de alimentación** o **PSU** (_Power Supply
+Unit_) es el componente encargado de convertir la corriente alterna (AC) de la
+red eléctrica en corriente continua (DC) a los voltajes requeridos por los
+componentes del sistema (e.g., 12 V, 5 V, 3.3 V).
+
+Las fuentes de poder también tienen la función de proteger el equipo ante
+sobrevoltajes, fluctuaciones de voltaje y picos eléctricos, garantizando la
+estabilidad y seguridad del sistema.
+
+<div align="center">
+  <img
+    src="./img/PSU.webp"
+    alt="Fuentes de Poder"
+  >
+</div>
+
+## Buses
+
+Un **bus** es una conexión de alta velocidad que permite el intercambio de
+información entre computadoras o componentes dentro de una computadora. La
+tarjeta madre tiene buses que permiten a los componentes comunicarse entre sí y
+a dispositivos conectarse al sistema.
+
+El ancho de banda (expresado en Mbps o Gbps) determina la cantidad máxima de
+datos que puede transmitirse por segundo, mientras que los MT/s determina la
+cantidad de datos
+
+### Tipos de Buses en la Actualidad
+
+En la actualidad existen una gran cantidad de buses; entre los más comunes se
+encuentran:
+
+#### USB (_Universal Serial Bus_)
+
+Utilizado por la mayoría de dispositivos de **E/S** (_Entrada/Salida_).
+
+- **USB 1.0**: ancho de banda máximo de 1.5 Mbps.
+- **USB 1.1**: ancho de banda máximo de 12 Mbps.
+- **USB 2.0**: ancho de banda máximo de 480 Mbps.
+- **USB 3.0 (USB 3.1 Gen 1 / USB 3.2 Gen 1x1)**: ancho de banda máximo de 5
+  Gbps.
+- **USB 3.1 Gen 2 (USB 3.2 Gen 2x1)**: ancho de banda máximo de 10 Gbps.
+- **USB 3.2 Gen 2x2**: ancho de banda máximo de 20 Gbps.
+- **USB4**: ancho de banda máximo de 40 Gbps (basado en Thunderbolt 3).
+- **USB4 2.0**: ancho de banda máximo de 80 Gbps (bidireccional) y 120 Gbps
+  (unidireccional).
+
+#### SATA (_Serial ATA (Advanced Technology Attachment)_)
+
+Interfaces SATA para HDDs y SSDs con de 2.5 y 3.5 pulgadas:
+
+- **SATA I**: ancho de banda máximo de 150 MB/s.
+- **SATA II**: ancho de banda máximo de 300 MB/s.
+- **SATA III**: ancho de banda máximo de 600 MB/s. Es el máximo ancho de banda
+  posible en la interfaz SATA.
+
+Variantes de SATA modernas:
+
+- **mSATA**: (_SATA 3.1_) Diseñado para dispositivos móviles. Utiliza un
+  conector físicamente similar al de PCIe mini, pero eléctricamente es SATA.
+
+- **SATA M.2**: (_SATA 3.2_) Diseñado para reducir el espacio físico. Utiliza el
+  conector M.2 con clave tipo B+M e interfaz eléctrica SATA III (600 MB/s
+  máximo).
+
+- **SATA Express**: (_SATA 3.2_) Combina dos puertos SATA para exponer hasta dos
+  líneas PCIe 3.0, alcanzando un ancho de banda máximo de 2 GB/s. Tuvo escasa
+  adopción debido al auge de NVMe M.2.
+
+#### PCIe (_Peripheral Component Interconnect Express_)
+
+Utilizado por componentes tales como GPU, tarjetas de red y unidades NVMe. Los
+SSDs NVMe utilizan PCIe 3.0 o superior con 4 líneas (PCIe x4).
+
+- **PCIe Gen 1**: 250 MB/s por línea (1 GB/s en x4).
+- **PCIe Gen 2**: 500 MB/s por línea (2 GB/s en x4).
+- **PCIe Gen 3**: 1 GB/s por línea (4 GB/s en x4).
+- **PCIe Gen 4**: 2 GB/s por línea (8 GB/s en x4).
+- **PCIe Gen 5**: 4 GB/s por línea (16 GB/s en x4).
+
+## Memoria RAM
+
+La **memoria RAM**, **memoria principal** o a veces referida simplemente como
+**memoria** es una **memoria volátil** (i.e., pierde su información cuando deja
+de recibir energía) la cual guarda la información de los programas en ejecución.
+
+En general, existen dos tipos de memorias RAM:
+
+- Memoria DRAM
+- Memoria SRAM
+
+<div align="center">
+  <img
+    src="./img/DRAM-vs-SRAM.webp"
+    alt="Memoria DRAM y SRAM"
+  >
+</div>
+
+### Memoria DRAM
+
+La **memoria DRAM** (_Dynamic Random Access Memory_) es aquella memoria que es
+utilizada para guardar los datos de los programas en ejecución. Cuando un
+programa se ejecuta, este se carga en la DRAM junto con sus instrucciones, las
+variables, los datos de entrada, etc.
+
+> [!NOTE]
+>
+> Las memorias DRAM requieren un refresco periódico (ciclos de
+> lectura/escritura) para mantener sus datos, de ahí el término "dinámico". Este
+> mecanismo las hace más densas y baratas comparadas con SRAM.
+
+<div align="center">
+  <img
+    src="./img/DDR.webp"
+    alt="Memoria DRAM"
+  >
+</div>
+
+#### Generaciones de DRAM
+
+Las generaciones de DRAM son estándares definidos por **JEDEC** (_JEDEC Solid
+State Technology Association_) que establecen la arquitectura, voltaje de
+operación, velocidad y características eléctricas de los módulos:
+
+| Generación     | Transmisión (MT/s) | Reloj (MHz) | Voltaje   | Cap. máxima | Pines  |
+| -------------- | ------------------ | ----------- | --------- | ----------- | ------ |
+| DDR1           | 200–400            | 100–200     | 2.5V      | 1GB         | 184    |
+| DDR2           | 400–800            | 200–400     | 1.8V      | 4GB         | 240    |
+| DDR3           | 800–2133           | 400–1066    | 1.5V      | 16GB        | 240    |
+| DDR3L          | 800–2133           | 400–1066    | 1.35V     | 16GB        | 240    |
+| DDR4 (DIMM)    | 1600–3200          | 800–1600    | 1.2V      | 64GB        | 288    |
+| DDR4 (SO-DIMM) | 1600–3200          | 800–1600    | 1.2V      | 32GB        | 260    |
+| DDR4 (LPCAMM)  | 1600–3200          | 800–1600    | 1.2V      | 64GB        | LPCAMM |
+| DDR5 (DIMM)    | 3200–8400          | 1600–4200   | 1.05–1.1V | 128GB       | 288    |
+| DDR5 (SO-DIMM) | 3200–6400          | 1600–3200   | 1.05–1.1V | 64GB        | 260    |
+| DDR5 (LPCAMM)  | 3200–9600          | 1600–4800   | 1.05–1.1V | 128GB       | LPCAMM |
+
+> [!NOTE]
+>
+> Las generaciones de DDR no son compatibles entre sí, ni en conector ni en
+> voltaje. Un módulo DDR4 no puede instalarse en una ranura DDR5 y viceversa.
+> DDR5 introduce características como ECC (_Error-Correcting Code_) integrado en
+> algunos módulos y mejor eficiencia energética.
+
+<div align="center">
+  <img
+    src="./img/DDR_Gens.webp"
+    alt="Generaciones de DDR"
+  >
+</div>
+
+#### Formatos de DRAM
+
+- **DIMM** (_Dual In-line Memory Module_): formato estándar para computadoras de
+  escritorio. Se caracteriza por tener una longitud de 133.35 mm y dos entallas
+  (_notches_) de posicionamiento.
+
+- **SO-DIMM** (_Small Outline Dual In-line Memory Module_): formato estándar
+  para laptops, mini PCs, routers, etc. Son más pequeñas que las DIMM, con una
+  longitud de 67 mm.
+
+- **MicroDIMM** (_Micro Dual In-line Memory Module_): formato ultra-compacto con
+  una longitud de 40-50 mm, usado en dispositivos embebidos, ultra-portátiles y
+  sistemas con espacio muy limitado. Menos común en la actualidad, siendo
+  gradualmente reemplazado por LPCAMM en dispositivos modernos.
+
+  <div align="center">
+    <img
+      src="./img/DDR-Formats.webp"
+      alt="Formatos de DDR"
+    >
+  </div>
+
+- **LPCAMM** (_Low-Power Compression Attached Memory Module_): Nuevo formato
+  modular para laptops y mini PCs, permitiendo la instalación y actualización de
+  memoria RAM sin soldadura. Ofrece mejor densidad que SO-DIMM y se espera que
+  sea el estándar futuro para dispositivos móviles.
+
+  <div align="center">
+    <img
+      src="./img/DRAM_LPCAMM.webp"
+      alt="Formatos LPCAMM"
+    >
+  </div>
+
+### Memoria SRAM
+
+La **memoria SRAM** (_Static Random Access Memory_) es aquel tipo de memoria
+utilizada comúnmente en los **registros** de la CPU (memoria ultra-rápida para
+la ejecución de instrucciones) y la **memoria caché** (memoria intermedia entre
+la DRAM y los registros de la CPU). Es más rápida, más cara y de menor capacidad
+frente a las memorias DRAM.
+
+<div align="center">
+  <img
+    src="./img/SRAM.webp"
+    alt="Memoria SRAM"
+  >
+</div>
+
+La caché de una CPU típicamente se organiza en niveles:
+
+- **L1**: caché más rápida y pequeña (32-128 KB por núcleo), integrada en el
+  núcleo del procesador.
+- **L2**: caché intermedia (256 KB - 1 MB por núcleo), típicamente privada por
+  núcleo.
+- **L3**: caché compartida entre múltiples núcleos (4 MB - 64 MB), con latencia
+  mayor que L1/L2 pero menor que DRAM.
+
+<div align="center">
+  <img
+    src="./img/Cache_Levels.webp"
+    alt="Arquitectura de la Caché de una CPU"
+  >
+</div>
+
+## Unidades de Almacenamiento
+
+Las **unidades de almacenamiento**, **almacenamiento secundario** o conocidos
+comúnmente como discos o discos duros son una memoria **no volátil** (i.e., no
+pierden su información cuando dejan de recibir energía) que permite guardar la
+información de la memoria RAM "permanentemente" a través de archivos. Son más
+baratas y de mayor capacidad, pero menos veloces frente a la memoria RAM.
+
+### Unidades de Disco Duro (HDD)
+
+Las **unidades de disco duro**, **discos duros** o **HDD** (_Hard Disk Drive_)
+son unidades de almacenamiento mecánicas que guardan la información en discos
+magnéticos giratorios. La información es leída y escrita a través de un cabezal
+de lectura/escritura que se desplaza sobre los platos.
+
+<div align="center">
+  <img
+    src="./img/HDD.webp"
+    alt="HDD"
+  >
+</div>
+
+A día de hoy, el disco duro con mayor ancho de banda es el Seagate IronWolf Pro,
+con velocidades de lectura y escritura secuencial de 286.6 MB/s y 279 MB/s
+respectivamente.
+
+<div align="center">
+  <img
+    src="./img/HDD_Seagate-IronWolf-Pro.webp"
+    alt="El mejor disco duro: Seagate IronWolf Pro"
+  >
+</div>
+
+Los discos duros son ideales para guardar datos de acceso poco frecuente o que
+no requieren lectura/escritura rápida (e.g., copias de seguridad, archivos
+multimedia, almacenamiento en frío para data centers).
+
+#### Formatos de Disco Duro (HDD)
+
+- **3.5"**: formato estándar para computadoras de escritorio y servidores. Mayor
+  capacidad y velocidad de rotación. Capacidad típica: 1 TB - 20 TB.
+
+- **2.5"**: formato compacto usado en laptops, servidores compactos y sistemas
+  externos. Capacidad típica: 500 GB - 5 TB.
+
+<div align="center">
+  <img
+    src="./img/HDD_Formats.webp"
+    alt="HDD 3.5 Pulgadas"
+  >
+</div>
+
+#### Velocidad de Rotación
+
+Los discos duros se especifican también por sus RPM (_Revolutions Per Minute_):
+
+- **5400 RPM**: velocidad típica para laptops, genera menos calor y consumo
+  energético.
+- **7200 RPM**: velocidad estándar para PCs de escritorio, mejor rendimiento.
+- **10000 RPM** y **15000 RPM**: velocidades encontradas en servidores y
+  almacenamiento empresarial.
+
+#### Buses de los Discos Duros
+
+Los discos duros históricamente han utilizado varios buses (PATA (e.g.,
+_Parallel ATA_), IDE). En la actualidad, los más utilizados son SATA I, II y
+III, siendo SATA III el más común.
+
+### Unidades de Estado Sólido (SSD)
+
+Las **unidades de estado sólido** o **SSD** (_Solid State Drive_) son unidades
+de almacenamiento que se destacan por ser más rápidas (mayor ancho de banda) y
+menos propensas a fallos que los HDD, ya que no cuentan con piezas mecánicas
+susceptibles al movimiento físico, sino que utilizan memorias flash. Cabe
+destacar que los SSDs, a diferencia de los HDDs, tienen un límite de escritura
+expresado en **TBW** (_Terabytes Written_), lo que determina su tiempo de vida
+útil esperado basado en el ciclo de vida de las celdas flash.
+
+Los SSDs son ideales para sistemas operativos, aplicaciones, datos de acceso
+frecuente y cualquier escenario donde la velocidad y la baja latencia sean
+críticos (e.g., gaming, edición multimedia, bases de datos). Son particularmente
+efectivos como disco de arranque (_boot drive_).
+
+#### Formatos de Unidades de Estado Sólido (SSD)
+
+##### Formato de 2.5"
+
+Mismo factor de forma que los HDD de 2.5". Utilizan el bus SATA III con un ancho
+de banda máximo de 600 MB/s. Capacidad típica: 120 GB - 4 TB.
+
+<div align="center">
+  <img
+    src="./img/SSD_2.5.webp"
+    alt="SSD 2.5 Pulgadas"
+  >
+</div>
+
+> [!NOTE]
+>
+> El formato 2.5" SATA está siendo gradualmente reemplazado por M.2 NVMe debido
+> a su superior rendimiento y densidad.
+
+##### Formato M.2
+
+**M.2** es un formato más compacto que el de 2.5". Los módulos M.2 se definen
+por su **factor de forma** (dimensiones físicas) y su **tipo de clave**
+(interfaz eléctrica).
+
+<div align="center">
+  <img
+    src="./img/NVMe.webp"
+    alt="SSD M.2 NVMe"
+  >
+</div>
+
+###### Dimensiones (Factor de Forma)
+
+El estándar comercial más común es el de 22 mm de ancho. El segundo número
+indica la longitud en milímetros:
+
+| Tipo  | Tamaño      | Interfaz Soportada     | Capacidad Típica | Función Principal                                                                                |
+| ----- | ----------- | ---------------------- | ---------------- | ------------------------------------------------------------------------------------------------ |
+| 2230  | 22 x 30 mm  | SATA, PCIe x2          | 64 GB - 512 GB   | Formato compacto para SSDs de baja capacidad, módulos Wi-Fi/Bluetooth y conexiones inalámbricas. |
+| 2242  | 22 x 42 mm  | SATA, PCIe x2, PCIe x4 | 256 GB - 1 TB    | Formato común de SSDs en Mini-PCs, laptops y sistemas compactos.                                 |
+| 2260  | 22 x 60 mm  | PCIe x4                | 512 GB - 2 TB    | SSDs de alta velocidad y capacidad, poco común en el mercado.                                    |
+| 2280  | 22 x 80 mm  | SATA, PCIe x4          | 256 GB - 4 TB    | El tamaño más común en PCs de escritorio y laptops modernas.                                     |
+| 22110 | 22 x 110 mm | PCIe x4                | 1 TB - 8 TB      | SSDs de alto rendimiento, capacidad máxima; típicamente en servidores.                           |
+
+<div align="center">
+  <img
+    src="./img/M2_Form-Factors.webp"
+    alt="M.2 Factores de Forma"
+  >
+</div>
+
+###### Interfaz (Tipos de Clave)
+
+Para saber si un M.2 es SATA o NVMe, se puede identificar el tipo de muesca en
+el conector, ya que este determina los protocolos soportados:
+
+- **Key B (Socket 2)**: soporta SATA y PCIe x2. Típicamente usado en SSDs SATA
+  M.2. Ancho de banda máximo: 600 MB/s.
+- **Key M (Socket 3)**: soporta PCIe x4 y SATA. Estándar para unidades NVMe de
+  alto rendimiento. Ancho de banda: 4 GB/s (PCIe Gen 3) hasta 16 GB/s (PCIe Gen
+  5).
+- **Key B+M**: tiene muescas en ambas posiciones, ofreciendo compatibilidad con
+  ambos tipos de ranuras. Su velocidad está limitada a PCIe x2.
+
+<div align="center">
+  <img
+    src="./img/M2_Slot-Types.webp"
+    alt="M.2 Tipos de Interfaces"
+  >
+</div>
+
+## Recursos Recomendados
+
+- [Build-Gaming-Computers ― How to Choose a Motherboard for Gaming](http://build-gaming-computers.com/motherboard-faq.html)
+- [Nate Gentile ― ¿¿POR QUÉ TANTAS MEMORIAS??](https://www.youtube.com/watch?v=IwUq0RiUank)
+- [Puget Systems ― Memory Speed Terminology Guide](https://www.pugetsystems.com/blog/2025/09/05/memory-speed-terminology-guide/)
+- [Professional Review ― Qué es un Bus](https://www.profesionalreview.com/2023/05/27/bus-informatica/)
+- [PC builds ― RAM Latency Calculator](https://pc-builds.com/ram-latency/)
+
+## Referencias
+
+- phoenixNap (25 de abril de 2024). _¿Qué es DRAM (memoria dinámica de acceso
+  aleatorio)?_.
+  <https://www.phoenixnap.mx/glosario/memoria-din%C3%A1mica-de-acceso-aleatorio-dram>
+
+- phoenixNap (11 de marzo de 2024). _¿Qué es SRAM (memoria estática de acceso
+  aleatorio)?_.
+  <https://www.phoenixnap.mx/glosario/memoria-est%C3%A1mica-de-acceso-aleatorio-sram>
+
+- Hardzone (03 de septiembre de 2025). _¿Sabes lo que es la memoria RAM de tu
+  PC? Por esto es tan importante_.
+  <https://hardzone.es/reportajes/que-es/memoria-ram-pc>
+
+- IBM (s.f.). _Hard disk drive (HDD) versus Solid-state drive (SSD): What's the
+  difference?_.
+  <https://www.ibm.com/think/topics/hard-disk-drive-vs-solid-state-drive>
+
+- Athow, D. (30 de enero de 2025). _Fastest hard drive 2025_.
+  <https://www.techradar.com/pro/fastest-hard-drives-of-year>
+
+- Crucial (24 de julio de 2025). _PCIe Speeds And Limitations_.
+  <https://www.crucial.com/support/articles-faq-ssd/pcie-speeds-limitations>
+
+- Isaac (27 de mayo de 2023). _¿Sabes qué es un BUS en informática? Te
+  explicamos todos los tipos que existen_.
+  <https://www.profesionalreview.com/2023/05/27/bus-informatica/>
+
+- Bailejos, L. (02 de Febrero de 2026). _Double Data Rate Memory: A Generational
+  Overview of RAM_. <https://www.ninjaone.com/blog/double-data-rate-memory/>
+
+- Editorial Team (19 de diciembre de 2022). _M.2 Slot – What is it?_.
+  <https://computermesh.com/m2-slot-on-the-motherboard-explained/>
