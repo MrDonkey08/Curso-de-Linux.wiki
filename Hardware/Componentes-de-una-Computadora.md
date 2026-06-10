@@ -29,16 +29,19 @@
     - [Formatos de DRAM](#formatos-de-dram)
   - [Memoria SRAM](#memoria-sram)
 - [Unidades de Almacenamiento](#unidades-de-almacenamiento)
-  - [Unidades de Disco Duro (HDD)](#unidades-de-disco-duro-hdd)
-    - [Formatos de Disco Duro (HDD)](#formatos-de-disco-duro-hdd)
-    - [Velocidad de Rotación](#velocidad-de-rotación)
-    - [Buses de los Discos Duros](#buses-de-los-discos-duros)
-  - [Unidades de Estado Sólido (SSD)](#unidades-de-estado-sólido-ssd)
-    - [Formatos de Unidades de Estado Sólido (SSD)](#formatos-de-unidades-de-estado-sólido-ssd)
+  - [Dispositivos de Almacenamiento Internos](#dispositivos-de-almacenamiento-internos)
+    - [Unidades de Disco Duro (HDD)](#unidades-de-disco-duro-hdd)
+      - [Formatos de Disco Duro (HDD)](#formatos-de-disco-duro-hdd)
+      - [Velocidad de Rotación](#velocidad-de-rotación)
+      - [Buses de los Discos Duros](#buses-de-los-discos-duros)
+    - [Unidades de Estado Sólido (SSD)](#unidades-de-estado-sólido-ssd)
       - [Formato de 2.5"](#formato-de-25)
       - [Formato M.2](#formato-m2)
         - [Dimensiones (Factor de Forma)](#dimensiones-factor-de-forma)
         - [Interfaz (Tipos de Clave)](#interfaz-tipos-de-clave)
+  - [Dispositivos de Almacenamiento Externo](#dispositivos-de-almacenamiento-externo)
+    - [Memorias USB](#memorias-usb)
+    - [Tarjetas SD](#tarjetas-sd)
 - [Recursos Recomendados](#recursos-recomendados)
 - [Referencias](#referencias)
 <!--toc:end-->
@@ -254,7 +257,7 @@ a dispositivos conectarse al sistema.
 
 El ancho de banda (expresado en Mbps o Gbps) determina la cantidad máxima de
 datos que puede transmitirse por segundo, mientras que los MT/s determina la
-cantidad de datos
+cantidad de datos.
 
 ### Tipos de Buses en la Actualidad
 
@@ -278,7 +281,7 @@ Utilizado por la mayoría de dispositivos de **E/S** (_Entrada/Salida_).
 
 #### SATA (_Serial ATA (Advanced Technology Attachment)_)
 
-Interfaces SATA para HDDs y SSDs con de 2.5 y 3.5 pulgadas:
+Interfaces SATA para HDDs y SSDs de 2.5 y 3.5 pulgadas:
 
 - **SATA I**: ancho de banda máximo de 150 MB/s.
 - **SATA II**: ancho de banda máximo de 300 MB/s.
@@ -447,13 +450,32 @@ La caché de una CPU típicamente se organiza en niveles:
 
 ## Unidades de Almacenamiento
 
-Las **unidades de almacenamiento**, **almacenamiento secundario** o conocidos
-comúnmente como discos o discos duros son una memoria **no volátil** (i.e., no
-pierden su información cuando dejan de recibir energía) que permite guardar la
-información de la memoria RAM "permanentemente" a través de archivos. Son más
-baratas y de mayor capacidad, pero menos veloces frente a la memoria RAM.
+Las **unidades de almacenamiento** o **dispositivos de almacenamiento** son una
+memoria **no volátil** (i.e., no pierden su información cuando dejan de recibir
+energía) que permite guardar la información de la memoria RAM "permanentemente"
+comúnmente a través de archivos. Son más baratas y de mayor capacidad, pero
+menos veloces frente a la memoria RAM.
 
-### Unidades de Disco Duro (HDD)
+Existen varios dispositivos de almacenamiento tales como HDDs y SSDs internos y
+externos, memorias USB, tarjetas SD, CDs, cintas magnéticas, etc. Estos
+dispositivos de almacenamiento pueden estar conectados a una computadora a
+través de un bus IDE, ATA (PATA o SATA), PCI, USB, entre otros.
+
+Estos dispositivos de almacenamiento pueden ser clasificados en dos categorías:
+dispositivos de almacenamiento internos y externos.
+
+### Dispositivos de Almacenamiento Internos
+
+Los **dispositivos de almacenamiento internos** son todos aquellos que vienen
+instalados en la computadora y que para removerlos es necesario apagar la
+computadora.
+
+> [!NOTE]
+>
+> A los dispositivos internos (e.g., CPU, GPU, RAM, HDD, SSD) se les denomina
+> **cold-plug** porque requieren apagar el equipo para desconectarse.
+
+#### Unidades de Disco Duro (HDD)
 
 Las **unidades de disco duro**, **discos duros** o **HDD** (_Hard Disk Drive_)
 son unidades de almacenamiento mecánicas que guardan la información en discos
@@ -482,7 +504,7 @@ Los discos duros son ideales para guardar datos de acceso poco frecuente o que
 no requieren lectura/escritura rápida (e.g., copias de seguridad, archivos
 multimedia, almacenamiento en frío para data centers).
 
-#### Formatos de Disco Duro (HDD)
+##### Formatos de Disco Duro (HDD)
 
 - **3.5"**: formato estándar para computadoras de escritorio y servidores. Mayor
   capacidad y velocidad de rotación. Capacidad típica: 1 TB - 20 TB.
@@ -497,7 +519,7 @@ multimedia, almacenamiento en frío para data centers).
   >
 </div>
 
-#### Velocidad de Rotación
+##### Velocidad de Rotación
 
 Los discos duros se especifican también por sus RPM (_Revolutions Per Minute_):
 
@@ -507,13 +529,13 @@ Los discos duros se especifican también por sus RPM (_Revolutions Per Minute_):
 - **10000 RPM** y **15000 RPM**: velocidades encontradas en servidores y
   almacenamiento empresarial.
 
-#### Buses de los Discos Duros
+##### Buses de los Discos Duros
 
 Los discos duros históricamente han utilizado varios buses (PATA (e.g.,
 _Parallel ATA_), IDE). En la actualidad, los más utilizados son SATA I, II y
 III, siendo SATA III el más común.
 
-### Unidades de Estado Sólido (SSD)
+#### Unidades de Estado Sólido (SSD)
 
 Las **unidades de estado sólido** o **SSD** (_Solid State Drive_) son unidades
 de almacenamiento que se destacan por ser más rápidas (mayor ancho de banda) y
@@ -528,7 +550,11 @@ frecuente y cualquier escenario donde la velocidad y la baja latencia sean
 críticos (e.g., gaming, edición multimedia, bases de datos). Son particularmente
 efectivos como disco de arranque (_boot drive_).
 
-#### Formatos de Unidades de Estado Sólido (SSD)
+> [!NOTE]
+>
+> El término disco o disco duro técnicamente solo se refiere a los discos duros
+> (HDD), sin embargo, también son comúnmente utilizados para referirse a los
+> unidades de estado sólido (SSD).
 
 ##### Formato de 2.5"
 
@@ -600,6 +626,31 @@ el conector, ya que este determina los protocolos soportados:
   >
 </div>
 
+### Dispositivos de Almacenamiento Externo
+
+Los **dispositivos de almacenamiento externo** son todos aquellos, que no vienen
+instalados en la computadora y que para removerlos es importante desmontarlos
+(_unmount_) para evitar pérdida de datos o corrupción del sistema de archivos.
+
+> [!NOTE]
+>
+> A los dispositivos externos (e.g., memorias USB, monitores, mouse, teclados)
+> se les conoce como **hot-plug** debido a que pueden desconectarse sin apagar
+> el equipo.
+
+#### Memorias USB
+
+Las **memorias USB** también conocidas como **_flash drives_**, **_pendrives_**
+o **_thumb drives_** son todas aquellas memorias flash conectadas a través de un
+puerto USB y/o un puerto tipo C.
+
+#### Tarjetas SD
+
+Las **tarjetas SD** (_Secure Digital_ ) o sus variaciones, **miniSD** o
+**microSD** son una variación de memoria flash que son usadas comúnmente en
+dispositivos como cámaras, reproductores de música y vídeo, celulares, entre
+otros.
+
 ## Recursos Recomendados
 
 - [Geeks for Geeks ― RISC vs CISC](https://www.geeksforgeeks.org/computer-organization-architecture/computer-organization-risc-and-cisc/)
@@ -607,9 +658,11 @@ el conector, ya que este determina los protocolos soportados:
 - [Nate Gentile ― ¿¿POR QUÉ TANTAS MEMORIAS??](https://www.youtube.com/watch?v=IwUq0RiUank)
 - [Puget Systems ― Memory Speed Terminology Guide](https://www.pugetsystems.com/blog/2025/09/05/memory-speed-terminology-guide/)
 - [Professional Review ― Qué es un Bus](https://www.profesionalreview.com/2023/05/27/bus-informatica/)
-- [PC builds ― RAM Latency Calculator](https://pc-builds.com/ram-latency/)-
+- [PC builds ― RAM Latency Calculator](https://pc-builds.com/ram-latency/)
 - [phoenixNap ― x64 vs. x86](https://phoenixnap.com/kb/x64-vs-x86)
 - [stomasys ― RISC-V vs ARM](https://www.stromasys.com/resources/risc-v-vs-arm-processors-comparative-analysis/)
+- [Wikipedia ― External Storage](https://wikipedia.org/wiki/External_storage)
+- [Wikipedia ― SD Card](https://wikipedia.org/wiki/SD_card)
 
 ## Referencias
 
@@ -647,3 +700,6 @@ el conector, ya que este determina los protocolos soportados:
 
 - Marijan B. (18 de diciembre de 2025). _x64 vs. x86: Key Differences
   Explained_. <https://phoenixnap.com/kb/x64-vs-x86>
+
+- NetDevGroup (s.f.). _Understanding Computer Hardware_. Linux Essentials.
+  <https://portal.netdevgroup.com/learn/fb477d77-7adb-4d85-8db3-72f500f60315/3r43CbiEak>
