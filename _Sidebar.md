@@ -75,6 +75,7 @@
 ## Hardware
 
 - [Componentes de una Computadora](./Componentes-de-una-Computadora)
+- [Archivo de Dispositivo (_Device File_)](./Archivo-de-Dispositivo)
 
 ## Herramientas Esenciales
 
