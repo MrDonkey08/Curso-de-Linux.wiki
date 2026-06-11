@@ -72,17 +72,17 @@
 - [`umask`: Permisos Predeterminados de Archivos](./Umask_Permisos-Predeterminados-de-Archivos)
 - [Cambio de Identidad y Privilegios](./Cambio-de-Identidad-y-Privilegios)
 
-## Hardware
-
-- [Componentes de una Computadora](./Componentes-de-una-Computadora)
-- [Archivo de Dispositivo (_Device File_)](./Archivo-de-Dispositivo)
-- [Estructura Lógica de un Dispositivo de Almacenamiento](./Estructura-Logica-de-un-Dispositivo-de-Almacenamiento)
-
 ## Herramientas Esenciales
 
 - [Package Management](./Package-Management)
 - [Compresión y Archivado de Archivos](./Compresion-y-Archivado-de-Archivos)
 - [Optimización y Conversion de Archivos](./Optimizacion-y-Conversion-de-Archivos)
+
+## Hardware
+
+- [Componentes de una Computadora](./Componentes-de-una-Computadora)
+- [Archivo de Dispositivo (_Device File_)](./Archivo-de-Dispositivo)
+- [Estructura Lógica de un Dispositivo de Almacenamiento](./Estructura-Logica-de-un-Dispositivo-de-Almacenamiento)
 
 ## Apéndice
 
