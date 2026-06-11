@@ -84,7 +84,8 @@
 - [Compresión y Archivado de Archivos](./Compresion-y-Archivado-de-Archivos)
 - [Optimización y Conversion de Archivos](./Optimizacion-y-Conversion-de-Archivos)
 
----
+## Apéndice
 
+- [Recursos Recomendados](./Recursos-Recomendados)
 - [Sistemas Numéricos](./Sistemas-Numericos)
 - [Jerarquía Estándar del Sistema de Archivos (FHS) - Unix-like](./FHS_Unix-Like)
