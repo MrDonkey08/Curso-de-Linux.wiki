@@ -1,5 +1,25 @@
 # Device File (Archivos de Dispositivo)
 
+## Tabla de Contenidos
+
+<!--toc:start-->
+
+- [Introducción](#introducción)
+- [_Block Devices_ (Dispositivos de Bloque)](#block-devices-dispositivos-de-bloque)
+  - [Nomenclatura de _Block Devices_](#nomenclatura-de-block-devices)
+    - [IDE y SCSI](#ide-y-scsi)
+      - [_File Type_ (Tipo de Archivo)](#file-type-tipo-de-archivo)
+      - [_Device Order_ (Orden de Dispositivo)](#device-order-orden-de-dispositivo)
+      - [_Partition_ (Partición)](#partition-partición)
+      - [Ejemplos de IDE y SCSI](#ejemplos-de-ide-y-scsi)
+    - [NVMe](#nvme)
+      - [Ejemplos de NVMe](#ejemplos-de-nvme)
+- [Visualización de Block Devices](#visualización-de-block-devices)
+- [Referencias](#referencias)
+<!--toc:end-->
+
+## Introducción
+
 En sistemas operativos Unix-like, un **_device file_** (archivo de dispositivo)
 o **_special file_** (archivo especial) es una interfaz a un _driver_
 (controlador) de un dispositivo que aparece en un sistema de archivos como si

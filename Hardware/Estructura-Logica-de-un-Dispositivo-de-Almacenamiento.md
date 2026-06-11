@@ -1,5 +1,31 @@
 # Estructura Lógica de una Dispositivo de Almacenamiento
 
+## Tabla de Contenidos
+
+<!--toc:start-->
+
+- [Introducción](#introducción)
+- [Particionado](#particionado)
+  - [Particiones](#particiones)
+    - [Tipos de Particiones](#tipos-de-particiones)
+  - [Tablas de Particiones](#tablas-de-particiones)
+    - [MBR vs. GPT](#mbr-vs-gpt)
+  - [Comandos para Visualizar Información de Particionado](#comandos-para-visualizar-información-de-particionado)
+    - [`lsblk` (List Block Devices)](#lsblk-list-block-devices)
+    - [`fdisk -l` (Disk Utility)](#fdisk-l-disk-utility)
+    - [`parted -l` (Partition Editor)](#parted-l-partition-editor)
+- [Sistemas de Archivos](#sistemas-de-archivos)
+  - [Sistemas de Archivos Comunes](#sistemas-de-archivos-comunes)
+  - [Comandos para Visualizar los Sistemas de Archivos de cada Partición](#comandos-para-visualizar-los-sistemas-de-archivos-de-cada-partición)
+    - [`lsblk -f`](#lsblk-f)
+    - [`df -T`](#df-t)
+    - [`blkid`](#blkid)
+    - [`file -s /dev/<partición>`](#file-s-devpartición)
+- [Conclusión](#conclusión)
+- [Recursos Recomendados](#recursos-recomendados)
+- [Referencias](#referencias)
+<!--toc:end-->
+
 ## Introducción
 
 Todos los dispositivo de almacenamiento (HDDs, SSDs, memorias USB, tarjetas
