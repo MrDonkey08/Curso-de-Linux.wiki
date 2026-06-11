@@ -75,6 +75,7 @@
 ## Hardware
 
 - [Componentes de una Computadora](./Componentes-de-una-Computadora)
+- [Estructura Lógica de un Dispositivo de Almacenamiento](./Estructura-Logica-de-un-Dispositivo-de-Almacenamiento)
 - [Archivo de Dispositivo (_Device File_)](./Archivo-de-Dispositivo)
 
 ## Herramientas Esenciales
