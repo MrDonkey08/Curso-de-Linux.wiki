@@ -84,6 +84,13 @@ esperados. La complejidad del código, los problemas de rendimiento en hardware
 limitado, y los constantes retrasos llevaron a que Bell Labs abandonara el
 proyecto en 1969.
 
+<div align="center">
+  <img
+    src="./img/Multics.webp"
+    alt="Sistema Operativo Multics"
+  >
+</div>
+
 ### El Proyecto Unix
 
 **UNIX** fue un proyecto desarrollado en los laboratorios AT&T bell en los 70s.
