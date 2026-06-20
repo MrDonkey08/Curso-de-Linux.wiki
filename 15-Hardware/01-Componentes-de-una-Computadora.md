@@ -648,9 +648,8 @@ el conector, ya que este determina los protocolos soportados:
 
 - **Key B (Socket 2)**: soporta SATA y PCIe x2. Típicamente usado en SSDs SATA
   M.2. Ancho de banda máximo: 600 MB/s.
-- **Key M (Socket 3)**: soporta PCIe x4 y SATA. Estándar para unidades NVMe de
-  alto rendimiento. Ancho de banda: 4 GB/s (PCIe Gen 3) hasta 16 GB/s (PCIe Gen
-  5).
+- **Key M (Socket 3)**: soporta PCIe x4. Estándar para unidades NVMe de alto
+  rendimiento. Ancho de banda: 4 GB/s (PCIe Gen 3) hasta 16 GB/s (PCIe Gen 5).
 - **Key B+M**: tiene muescas en ambas posiciones, ofreciendo compatibilidad con
   ambos tipos de ranuras. Su velocidad está limitada a PCIe x2.
 
