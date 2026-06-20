@@ -11,12 +11,14 @@
     - [GPU (_Graphics Processing Unit_)](#gpu-graphics-processing-unit)
     - [APU (_Accelerated Processing Unit_)](#apu-accelerated-processing-unit)
   - [Arquitecturas de una CPU](#arquitecturas-de-una-cpu)
-    - [CISC (_Complex Instruction Set Computing_)](#cisc-complex-instruction-set-computing)
-      - [Características Principales de CISC](#características-principales-de-cisc)
-      - [Arquitecturas Principales de CISC](#arquitecturas-principales-de-cisc)
-    - [RISC (_Reduced Instruction Set Computing_)](#risc-reduced-instruction-set-computing)
-      - [Características Principales de RISC](#características-principales-de-risc)
-      - [Arquitecturas Principales de RISC](#arquitecturas-principales-de-risc)
+    - [Información Resumida sobre CISC y RISC](#información-resumida-sobre-cisc-y-risc)
+    - [Información Detallada sobre CISC y RISC](#información-detallada-sobre-cisc-y-risc)
+      - [CISC (_Complex Instruction Set Computing_)](#cisc-complex-instruction-set-computing)
+        - [Características Principales de CISC](#características-principales-de-cisc)
+        - [Arquitecturas Principales de CISC](#arquitecturas-principales-de-cisc)
+      - [RISC (_Reduced Instruction Set Computing_)](#risc-reduced-instruction-set-computing)
+        - [Características Principales de RISC](#características-principales-de-risc)
+        - [Arquitecturas Principales de RISC](#arquitecturas-principales-de-risc)
 - [Fuentes de Poder](#fuentes-de-poder)
 - [Buses](#buses)
   - [Tipos de Buses en la Actualidad](#tipos-de-buses-en-la-actualidad)
@@ -144,10 +146,10 @@ compartiendo los recursos del procesador principal y la memoria RAM del sistema.
 ### Arquitecturas de una CPU
 
 Una **arquitectura de CPU** es el diseño que define cómo un procesador ejecuta
-instrucciones y comunica con el resto del sistema. Cada arquitectura establece
-cómo el procesador entiende y ejecuta las instrucciones de los programas
-(mediante el **conjunto de instrucciones** o ISA), cómo organiza su memoria, y
-cuántos datos puede procesar simultáneamente (32-bit, 64-bit, etc.).
+instrucciones y se comunica con el resto del sistema. Cada arquitectura
+establece cómo el procesador entiende y ejecuta las instrucciones de los
+programas (mediante el **conjunto de instrucciones** o ISA), cómo organiza su
+memoria, y cuántos datos puede procesar simultáneamente (32-bit, 64-bit, etc.).
 
 Existen dos clasificaciones principales de arquitecturas de CPU, cada una con
 ventajas y desventajas específicas:
@@ -155,15 +157,48 @@ ventajas y desventajas específicas:
 - CISC (_Complex Instruction Set Computing_)
 - RISC (_Reduced Instruction Set Computing_)
 
-#### CISC (_Complex Instruction Set Computing_)
+#### Información Resumida sobre CISC y RISC
+
+Las arquitecturas **CISC (_Complex Instruction Set Computing_)** son utilizadas
+principalmente en PCs, laptops, servidores y dispositivos embebidos antiguos,
+consolas y, en general, dispositivos de alto rendimiento donde el consumo
+energético no es crítico. Se caracterizan por ser más potentes, pero más
+complejas y de mayor consumo energético frente a RISC. Las arquitecturas
+principales son:
+
+- x86 (32 bits) con fabricantes tales como Intel, AMD y VIA
+- x86_64 (64 bits, retrocompatible con x86) con fabricantes tales como Intel y
+  AMD
+
+Por otra parte, las arquitecturas **RISC (_Reduced Instruction Set Computing_)**
+son utilizadas principalmente en celulares, tablets, algunas PCs y laptops
+modernas (e.g., Apple MacBooks con chips M (M1, M2, M3,...)), dispositivos
+embebidos y servidores modernos, dispositivos "inteligentes" (relojes,
+audífonos, etc.) y, en general, dispositivos de bajo consumo energético. Se
+caracterizan por ser más simples y de menor consumo energético frente a CISC.
+Entre las arquitecturas principales encontramos:
+
+- ARM con fabricantes tales como Apple, Qualcomm, MediaTek, Samsung, etc.
+- RISC-V con fabricantes tales como SiFive, Nuclei, etc.
+
+#### Información Detallada sobre CISC y RISC
+
+> [!NOTE]
+>
+> Esta sección la agrego solo para aquellas personas que tengan conocimiento en
+> arquitecturas de computadoras y aquellas que quieran profundizar un poco más
+> sobre CISC y RISC. No es necesario aprender detalladamente sobre estas
+> arquitecturas.
+
+##### CISC (_Complex Instruction Set Computing_)
 
 La arquitectura **CISC** utiliza **instrucciones complejas** que pueden realizar
 múltiples operaciones en una sola instrucción. Esto permite escribir programas
 que requieren menos instrucciones, pero hace el hardware más complejo.
 
-##### Características Principales de CISC
+###### Características Principales de CISC
 
-- **Casos de uso:** computadoras de escritorio, laptops, servidores, consolas de
+- **Casos de uso**: computadoras de escritorio, laptops, servidores, consolas de
   juegos y otros dispositivos de alto rendimiento donde el consumo energético no
   es crítico.
 - **Instrucciones complejas**: una instrucción puede realizar varias operaciones
@@ -176,34 +211,34 @@ que requieren menos instrucciones, pero hace el hardware más complejo.
 - **Mejor retrocompatibilidad**: nueva arquitectura suele soportar generaciones
   anteriores.
 
-##### Arquitecturas Principales de CISC
+###### Arquitecturas Principales de CISC
 
-| ISA                   | x86                                                                                             | x86_64                                                                                            |
-| --------------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| Fecha de lanzamiento  | Introducido en 1978                                                                             | Introducido en 2000                                                                               |
-| Creador               | Intel                                                                                           | AMD                                                                                               |
-| Fabricantes           | Intel, AMD y VIA                                                                                | Intel y AMD                                                                                       |
-| Origen                | Basados en los procesadores Intel 8086                                                          | Creado como una extensión de la arquitectura x86                                                  |
-| Dispositivos          | PCs, laptos y servidores legacy y dispositivos embebidos antiguos.                              | PCs, laptops, consolas y servidores                                                               |
-| Espacio direccionable | 4 GB                                                                                            | 16 EB                                                                                             |
-| Límite de memoria RAM | 4 GB (actual usable 3.2 GB)                                                                     | 16 mil millones de GB                                                                             |
-| Velocidad             | Más lento y menos poderoso comparado a x86_64                                                   | Permite un procesamiento de conjuntos grandes de enteros; inherentemente más rápido que x86       |
-| Transmisión de datos  | Soporta transmisión paralela de solo 32 bits a través de un bus de 32 bits en una simple pasada | Soporta transmisión paralela de chunks de datos más largos a través de un bus de datos de 64 bits |
-| Almacenamiento        | Utiliza más registros para separar y almacenar los datos                                        | Almacena grandes cantidades de datos con menos registros                                          |
-| Soporte de aplicación | No soporta programas de 64 bits                                                                 | Soporta programas de 32 y 64 bits                                                                 |
-| Soporte de SO         | Windows XP, Vista, 7, 8, Linux                                                                  | Windows XP Professional, Windows Vista, Windows 7, Windows 8, Windows 10, Linux, Mac OS.          |
+| ISA                   | x86                                                                                           | x86_64                                                                                                |
+| --------------------- | --------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| Fecha de lanzamiento  | Introducido en 1978                                                                           | Introducido en 2000                                                                                   |
+| Creador               | Intel                                                                                         | AMD                                                                                                   |
+| Fabricantes           | Intel, AMD y VIA                                                                              | Intel y AMD                                                                                           |
+| Origen                | Basado en los procesadores Intel 8086                                                         | Creado como una extensión de la arquitectura x86                                                      |
+| Dispositivos          | PCs, laptops y servidores legacy, y dispositivos embebidos antiguos                           | PCs, laptops, consolas y servidores                                                                   |
+| Espacio direccionable | 4 GB                                                                                          | 16 EB                                                                                                 |
+| Límite de memoria RAM | 4 GB (usable real: ~3.2 GB, debido a direcciones reservadas para hardware)                    | 16 mil millones de GB                                                                                 |
+| Velocidad             | Más lento y menos poderoso comparado a x86_64                                                 | Permite un procesamiento de conjuntos grandes de enteros; inherentemente más rápido que x86           |
+| Transmisión de datos  | Soporta transmisión paralela de solo 32 bits a través de un bus de 32 bits en una sola pasada | Soporta transmisión paralela de fragmentos de datos más largos a través de un bus de datos de 64 bits |
+| Almacenamiento        | Utiliza más registros para separar y almacenar los datos                                      | Almacena grandes cantidades de datos con menos registros                                              |
+| Soporte de aplicación | No soporta programas de 64 bits                                                               | Soporta programas de 32 y 64 bits                                                                     |
+| Soporte de SO         | Windows XP, Vista, 7, 8, Linux                                                                | Windows XP, Vista, 7, 8, 10, Linux, macOS                                                             |
 
-#### RISC (_Reduced Instruction Set Computing_)
+##### RISC (_Reduced Instruction Set Computing_)
 
 La arquitectura **RISC** utiliza **instrucciones simples** que realizan
 operaciones básicas. Aunque requiere más instrucciones para hacer lo mismo que
 CISC, el hardware es más simple y consume menos energía.
 
-##### Características Principales de RISC
+###### Características Principales de RISC
 
-- **Casos de uso:** smartphones, tablets, algunas laptops modernas (e.g., Apple
-  MacBooks con chips M1/M2/M3), relojes inteligentes y otros dispositivos de
-  bajo consumo energético.
+- **Casos de uso**: smartphones, tablets, algunas laptops modernas (e.g., Apple
+  MacBooks con chips M (M1, M2, M3,...)), relojes inteligentes y otros
+  dispositivos de bajo consumo energético.
 - **Instrucciones simples**: cada instrucción realiza una sola operación
   elemental.
 - **Más instrucciones necesarias**: los programas requieren más instrucciones
@@ -215,7 +250,7 @@ CISC, el hardware es más simple y consume menos energía.
 - **Mejor escalabilidad**: más fácil de mejorar frecuencias de reloj y
   paralelismo.
 
-##### Arquitecturas Principales de RISC
+###### Arquitecturas Principales de RISC
 
 | ISA                   | ARM                                                                         | RISC-V                                                         |
 | --------------------- | --------------------------------------------------------------------------- | -------------------------------------------------------------- |
@@ -223,9 +258,9 @@ CISC, el hardware es más simple y consume menos energía.
 | Creador               | Acorn Computers (ahora ARM Holdings)                                        | UC Berkeley                                                    |
 | Fabricantes           | Múltiples bajo licencia (Apple, Qualcomm, MediaTek, Samsung, etc.)          | En crecimiento (SiFive, Nuclei, etc.)                          |
 | Dispositivos          | Smartphones, tablets, smartwatches, laptops modernas (M1/M2/M3), servidores | Sistemas embebidos, educación, investigación, dispositivos IoT |
-| Espacio direccionable | 32-bit (4 GB) o 64-bit (16 EB) según versión                                | 32-bit o 64-bit configurable                                   |
-| Versiones             | ARMv7, ARMv8, ARMv9 (y posteriores)                                         | RV32I, RV64I, RV128I base + extensiones modulares              |
-| Velocidad             | Muy optimizado; presente en casi todos los dispositivos móviles             | En desarrollo; rendimiento depende de implementación           |
+| Espacio direccionable | 32 bits (4 GB) o 64 bits (16 EB), según versión (AArch64 desde ARMv8)       | 32 bits o 64 bits, configurable                                |
+| Versiones             | ARMv7, ARMv8, ARMv9 (y posteriores)                                         | RV32I, RV64I, RV128I (base) + extensiones modulares            |
+| Velocidad             | Muy optimizado; presente en casi todos los dispositivos móviles             | En desarrollo; rendimiento depende de la implementación        |
 | Consumo energético    | Muy bajo; ideal para dispositivos portátiles                                | Muy bajo; arquitectura diseñada para eficiencia                |
 | Licencia              | Propietaria; requiere pago a ARM Holdings                                   | Open-source; libre de regalías                                 |
 | Compatibilidad        | Versiones posteriores soportan software de versiones anteriores             | Modular; extensiones opcionales según necesidad                |
