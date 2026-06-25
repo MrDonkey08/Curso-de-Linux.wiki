@@ -80,9 +80,14 @@
 
 ## Hardware
 
-- [Componentes de una Computadora](./01-Componentes-de-una-Computadora)
-- [Archivo de Dispositivo (_Device File_)](./02-Archivo-de-Dispositivo)
-- [Estructura Lógica de un Dispositivo de Almacenamiento](./03-Estructura-Logica-de-un-Dispositivo-de-Almacenamiento)
+- [Tarjeta Madre](./01-Tarjeta-Madre)
+- [Procesadores](./02-Procesadores)
+- [Fuente de Poder](./03-Fuente-de-Poder)
+- [Buses](./04-Buses)
+- [Memoria RAM](./05-Memoria-RAM)
+- [Unidades de Almacenamiento](./06-Unidades-de-Almacenamiento)
+- [Archivo de Dispositivo (_Device File_)](./07-Archivo-de-Dispositivo)
+- [Estructura Lógica de un Dispositivo de Almacenamiento](./08-Estructura-Logica-de-un-Dispositivo-de-Almacenamiento)
 
 ## Apéndice
 
