@@ -706,12 +706,11 @@ indica la longitud en milímetros:
 Para saber si un M.2 es SATA o NVMe, se puede identificar el tipo de muesca en
 el conector, ya que este determina los protocolos soportados:
 
-- **Key B (Socket 2)**: soporta SATA y PCIe x2. Típicamente usado en SSDs SATA
-  M.2. Ancho de banda máximo: 600 MB/s.
-- **Key M (Socket 3)**: soporta PCIe x4. Estándar para unidades NVMe de alto
-  rendimiento. Ancho de banda: 4 GB/s (PCIe Gen 3) hasta 16 GB/s (PCIe Gen 5).
-- **Key B+M**: tiene muescas en ambas posiciones, ofreciendo compatibilidad con
-  ambos tipos de ranuras. Su velocidad está limitada a PCIe x2.
+| Clave                | Protocolos soportados | Dispositivos típicos          | Muesca                                       |
+| -------------------- | --------------------- | ----------------------------- | -------------------------------------------- |
+| **Key B (Socket 2)** | SATA                  | SSDs M.2 SATA                 | Tiene una muesca a partir del sexto pin      |
+| **Key M (Socket 3)** | PCIe x4               | SSDs NVMe de alto rendimiento | Tiene una muesca antes del quinto último pin |
+| **Key B+M**          | SATA y PCIe x2        | SSDs M.2 SATA y NVMe          | Tiene las muecas de las claves Key B y Key M |
 
 <div align="center">
   <img
