@@ -137,6 +137,38 @@ conectar componentes tales como GPUs, tarjetas de red y unidades NVMe.
 > típicamente utilizan 1 o 4 pistas (x1/x4), las GPUs 16 (x16) y los SSDs NVMe 4
 > (x4).
 
+## Comandos para la Visualización de Periféricos
+
+### Dispositivos PCI
+
+Para visualizar los periféricos conectados a los buses PCI podemos ejecutar el
+comando `lscpi`:
+
+```console
+$ lspci
+00:00.0 Host bridge: Intel Corporation 440FX - 82441FX PMC [Natoma] (rev 02)
+00:01.0 ISA bridge: Intel Corporation 82371SB PIIX3 ISA [Natoma/Triton II]
+00:01.1 IDE interface: Intel Corporation 82371SB PIIX3 IDE [Natoma/Triton II]
+00:01.3 Bridge: Intel Corporation 82371AB/EB/MB PIIX4 ACPI (rev 03)
+00:02.0 VGA compatible controller: Red Hat, Inc. Virtio 1.0 GPU (rev 01)
+00:03.0 Ethernet controller: Red Hat, Inc. Virtio network device
+00:04.0 Ethernet controller: Red Hat, Inc. Virtio network device
+```
+
+### Dispositivos USB
+
+Para visualizar los periféricos conectados a través de USB podemos ejecutar el
+comando `lsusb`:
+
+```console
+$ lsusb
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+Bus 001 Device 003: ID 04f2:b5e1 Chicony Electronics Co., Ltd HP Wide Vision HD Camera
+Bus 001 Device 005: ID 04f2:b5e2 Chicony Electronics Co., Ltd HP IR Camera
+Bus 001 Device 007: ID 8087:0a2b Intel Corp. Bluetooth wireless interface
+Bus 004 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+```
+
 ## Recursos Recomendados
 
 - [P-Shine ― Differences between Thunderbolt Versions](https://www.pshinecable.com/article/what-the-different-of-thunderbolt-1-thunderbolt-2--thunderbolt-3--thunderbolt-4--and-thunderbolt-5.html)

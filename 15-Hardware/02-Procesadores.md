@@ -207,6 +207,74 @@ CISC, el hardware es más simple y consume menos energía.
 | Licencia              | Propietaria; requiere pago a ARM Holdings                                   | Open-source; libre de regalías                                 |
 | Compatibilidad        | Versiones posteriores soportan software de versiones anteriores             | Modular; extensiones opcionales según necesidad                |
 
+## Comandos para Consultar Información de la CPU
+
+### Arquitecturas de la CPU
+
+Para visualizar la **arquitectura de la CPU** podemos ejecutar el comando
+`arch`, `uname -m` o `uname --machine`:
+
+```console
+$ arch
+x86_64
+$ uname -m
+x86_64
+$ uname --machine
+x86_64
+```
+
+### Información Detallada de la CPU
+
+Para visualizar información detallada de la arquitectura de la CPU, podemos
+ejecutar el comando `lscpu` o `cat /proc/cpuinfo`:
+
+```console
+$ lscpu
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           40 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  2
+On-line CPU(s) list:                     0,1
+Vendor ID:                               GenuineIntel
+Model name:                              QEMU Virtual CPU version 2.5+
+CPU family:                              15
+Model:                                   107
+Thread(s) per core:                      1
+Core(s) per socket:                      2
+Socket(s):                               1
+[output omitido]
+$ cat /proc/cpuinfo
+processor       : 0
+vendor_id       : GenuineIntel
+cpu family      : 15
+model           : 107
+model name      : QEMU Virtual CPU version 2.5+
+stepping        : 1
+microcode       : 0x1
+cpu MHz         : 1991.998
+cache size      : 16384 KB
+physical id     : 0
+siblings        : 2
+core id         : 0
+cpu cores       : 2
+[output omitido]
+```
+
+### Temperatura de la CPU
+
+Para visualizar la temperatura de los núcleos del procesador, podemos hacer uso
+del comando `sensors` y `grep` de la siguiente manera:
+
+```console
+sensors | grep "^Core"
+```
+
+> [!NOTE]
+>
+> En caso de no tener la herramienta `sensors` pueden instalarla mediante el
+> paquete `lm-sensors` (o `lm_sensors`).
+
 ## Recursos Recomendados
 
 - [Geeks for Geeks ― RISC vs CISC](https://www.geeksforgeeks.org/computer-organization-architecture/computer-organization-risc-and-cisc/)

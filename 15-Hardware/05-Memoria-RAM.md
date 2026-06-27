@@ -149,6 +149,65 @@ La caché de una CPU típicamente se organiza en niveles:
   >
 </div>
 
+## Comandos para la Visualización de Memoria del Sistema
+
+### Visualización de Memoria Física y Virtual (swap)
+
+Para visualizar la memoria RAM disponible tanto física como virtual (swap)
+podemos ejecutar el comando `free`:
+
+```console
+$ free
+               total        used        free      shared  buff/cache   available
+Mem:          984032      234128      620704        4812      269296      749904
+Swap:        1090556           0     1090556
+```
+
+Como podemos observar el sistema cuenta con `984032` bytes de memoria RAM
+(`Mem`) y `1090556` de memoria virtual (`swap`).
+
+Alternativamente podemos añadir la opción `-b`, `-k`, `-m` o `-g` para
+visualizar la memoria en bytes, kibibytes, mebibytes o la opción `-h` para
+mostrar cada cantidad en su formato de bytes más apropiado:
+
+```console
+$ free -m
+               total        used        free      shared  buff/cache   available
+Mem:             960         229         605           4         263         731
+Swap:           1064           0        1064
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           960Mi       220Mi       613Mi       4.7Mi       263Mi       739Mi
+Swap:          1.0Gi          0B       1.0Gi
+```
+
+La **memoria swap**, en esencia, es un espacio de una memoria secundaria (e.g.,
+HDD, SSD) el cual es configurado para ser usado como memoria principal, es
+decir, como si fuese RAM. Esto es útil para cuando la memoria RAM se agota e
+inclusive puede permitir a una computadora hibernar.
+
+> [!NOTE]
+>
+> A diferencia de suspender, hibernar permite al equipo entrar a un modo de
+> reposo en el cual no agota energía. Logra esto a través de almacenar la
+> información de la memoria principal (e.g., RAM) dentro de una memoria
+> secundaria (e.g., un SSD), permitiendo al equipo apagar completamente el
+> equipo.
+
+### Visualización de Dispositivos y Archivos swap
+
+La memoria **swap** puede estar definida en archivos swap o particiones swap;
+para visualizarlos podemos ejecutar el comando `swapon`:
+
+```console
+$ swapon
+NAME      TYPE      SIZE USED PRIO
+/dev/sda5 partition 1.1G   1M   -2
+```
+
+En este caso podemos observar que tenemos la partición `/dev/sda5` (partición 5
+del dispositivo `/dev/sda`) configurada como partición swap.
+
 ## Recursos Recomendados
 
 - [Nate Gentile ― ¿¿POR QUÉ TANTAS MEMORIAS??](https://www.youtube.com/watch?v=IwUq0RiUank)
