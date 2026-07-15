@@ -94,6 +94,7 @@
 - [Introducción a los Procesos](./01-Introduccion-a-los-Procesos)
 - [Inspección de Procesos](./02-Inspeccion-de-Procesos)
 - [Gestión de Jobs](./03-Gestion-de-Jobs)
+- [Gestión de Procesos](./04-Gestion-de-Procesos)
 
 ## Apéndice
 
