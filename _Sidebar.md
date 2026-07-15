@@ -89,6 +89,10 @@
 - [Archivo de Dispositivo (_Device File_)](./07-Archivo-de-Dispositivo)
 - [Estructura Lógica de un Dispositivo de Almacenamiento](./08-Estructura-Logica-de-un-Dispositivo-de-Almacenamiento)
 
+## Gestión de Procesos, Jobs y Servicios
+
+- [Introducción a los Procesos](./01-Introduccion-a-los-Procesos)
+
 ## Apéndice
 
 - [Recursos Recomendados](./Recursos-Recomendados)
