@@ -92,6 +92,7 @@
 ## Gestión de Procesos, Jobs y Servicios
 
 - [Introducción a los Procesos](./01-Introduccion-a-los-Procesos)
+- [Inspección de Procesos](./02-Inspeccion-de-Procesos)
 
 ## Apéndice
 
